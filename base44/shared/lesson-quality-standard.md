@@ -189,6 +189,11 @@ across every subject, curriculum and qualification level.
 - Next: verify no entity was missed by diffing the entity directory against the
   batches above; re-audit any entity whose rules diverge from the template.
 
+## Course status: CCEA A2 Health and Social Care (Units A2 1 to A2 7 - Complete, 7 lessons)
+- Qualification: CCEA GCE Health and Social Care (2016 specification), A2 Single and Double Award (`6aaafa7a3307a5d991baded9`).
+- Units: A2 1 Applied Research (internal portfolio), A2 2 Body Systems and Physiological Disorders (internal portfolio: circulatory and respiratory systems, pulse/BP/breathing/PEFR around exercise, holistic disorder study), A2 3 Providing Services (compulsory 2-hour pre-release exam), A2 4 Public Health and Health Promotion (internal portfolio including practical activity planning, delivery and evaluation), A2 5 Supporting the Family (internal portfolio), A2 6 Understanding Human Behaviour (2-hour exam option: 5 perspectives, therapies, socio-economic factors), and A2 7 Human Nutrition and Health (2-hour exam option: macro/micronutrients, DRVs, life-stage nutrition, clinical disorders, allergies/coeliac/intolerances, eating disorders, food safety/HACCP).
+- Assets and scripts: 21 Canvas-rendered PNG diagrams in `public/lesson-assets/ccea-a2-hsc/` (`scripts/ccea-a2-hsc/render-l1..l7.cjs`), 105 authored lesson pages across `scripts/ccea-a2-hsc/l1..l4-pages-*.cjs` and `src/scripts/ccea-a2-hsc/l5..l7-pages-*.cjs`, and 7 ten-question unit quizzes in `src/scripts/ccea-a2-hsc/quizzes.cjs`.
+
 ## App conventions
 - Course: GCSE Single Award Science (CCEA) — 15 substantive pages per lesson,
   exam-style practice with hidden answers, misconception callouts, custom
