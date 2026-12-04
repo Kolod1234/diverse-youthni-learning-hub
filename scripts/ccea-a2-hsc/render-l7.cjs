@@ -117,41 +117,41 @@ function foodSafety4Cs() {
   text(x, 'Critical temperature control ladder', 282, 160, { size: 20, bold: true, color: DARK });
 
   const temps = [
-    ['100 C', 'Boiling water: kills vegetative bacteria (some bacterial spores survive).', RED, '#fee2e2'],
-    ['>= 75 C', 'Core cooking & reheating target (for at least 30s; 75 C in NI/Scotland FSA guidance): destroys Salmonella, E. coli & Listeria.', RED, '#ffedd5'],
-    ['>= 63 C', 'Hot-holding minimum on hospital/care-home trolleys.', AMBER, '#fef3c7'],
-    ['5 C to 63 C', 'THE DANGER ZONE: rapid binary fission of bacteria (optimum 37 C human body temp). Limit time here!', RED, '#fecaca'],
-    ['0 C to 5 C', 'Refrigerator storage: slows bacterial multiplication sharply (note: Listeria can still grow slowly!).', BLUE, '#dbeafe'],
-    ['<= -18 C', 'Deep-freeze storage: bacteria dormant (not killed; resume multiplying if thawed in danger zone).', PURPLE, '#ede9fe'],
+    ['100 C', 'Boiling water: kills vegetative bacteria (some spores survive).', RED, '#fee2e2'],
+    ['>= 75 C', 'Core cooking & reheating target (30s in NI FSA guidance): kills Salmonella, E. coli & Listeria.', RED, '#ffedd5'],
+    ['>= 63 C', 'Hot-holding minimum on hospital and care-home trolleys.', AMBER, '#fef3c7'],
+    ['5 C to 63 C', 'DANGER ZONE: rapid bacterial binary fission (peak at 37 C). Minimise time here!', RED, '#fecaca'],
+    ['0 C to 5 C', 'Fridge storage: slows bacterial growth sharply (note: Listeria still grows slowly).', BLUE, '#dbeafe'],
+    ['<= -18 C', 'Freezer storage: bacteria dormant (not killed; multiply if thawed in danger zone).', PURPLE, '#ede9fe'],
   ];
-  let ty = 194;
+  let ty = 192;
   temps.forEach(t => {
     box(x, 76, ty, 412, 92, { fill: t[3], stroke: t[2], lw: 2 });
     text(x, t[0], 138, ty + 46, { size: 17, bold: true, color: t[2] });
-    wrap(x, t[1], 202, 474, ty + 24, { size: 13.5, lh: 18.5, color: DARK });
+    wrap(x, t[1], 202, 474, ty + 24, { size: 13.5, lh: 18, color: DARK });
     ty += 98;
   });
 
   // Top-right: FSA 4Cs
-  box(x, 536, 124, 858, 304, { fill: '#ecfdf5', stroke: '#86efac', lw: 2 });
-  text(x, 'The Food Standards Agency "4Cs" in care kitchens', 965, 158, { size: 20, bold: true, color: GREEN });
+  box(x, 536, 124, 858, 314, { fill: '#ecfdf5', stroke: '#86efac', lw: 2 });
+  text(x, 'The Food Standards Agency "4Cs" in care kitchens', 965, 154, { size: 20, bold: true, color: GREEN });
   const fourCs = [
-    ['1. Cleaning', 'Wash hands with warm soapy water (20s; alcohol gel does NOT kill norovirus), sanitise food-contact surfaces (BS EN 1276) and clean as you go.'],
-    ['2. Cooking', 'Cook poultry, minced/rolled meat and reheated meals thoroughly to >=75 C core temperature verified with a sanitised digital probe thermometer.'],
-    ['3. Chilling', 'Cool cooked food within 90 minutes, keep fridges at 0 to 5 C with daily temperature logs, and strictly obey legal Use-By dates (safety) vs Best-Before (quality).'],
-    ['4. Cross-contamination', 'Store raw meat on bottom fridge shelf below ready-to-eat food; use colour-coded boards (Red raw meat, Blue raw fish, Yellow cooked meat, Green salad/fruit, White bakery/dairy, Brown veg).'],
+    ['1. Cleaning', 'Wash hands with warm soapy water (20s; alcohol gel misses norovirus), sanitise surfaces (BS EN 1276) and clean as you go.'],
+    ['2. Cooking', 'Cook poultry, minced meat and reheated meals to >=75 C core temperature verified with a sanitised digital probe.'],
+    ['3. Chilling', 'Cool cooked food within 90 min, keep fridges at 0 to 5 C with daily logs, and obey legal Use-By dates vs Best-Before.'],
+    ['4. Cross-contamination', 'Keep raw meat on bottom fridge shelf; use colour-coded boards (Red raw meat, Blue raw fish, Yellow cooked, Green salad, White dairy).'],
   ];
   fourCs.forEach((c, i) => {
     const px = i % 2 === 0 ? 558 : 976;
-    const py = i < 2 ? 186 : 304;
-    box(x, px, py, 396, 108, { fill: '#ffffff', stroke: '#bbf7d0', lw: 1.5 });
+    const py = i < 2 ? 180 : 306;
+    box(x, px, py, 396, 118, { fill: '#ffffff', stroke: '#bbf7d0', lw: 1.5 });
     text(x, c[0], px + 16, py + 24, { size: 16, bold: true, color: GREEN, align: 'left' });
     wrap(x, c[1], px + 16, px + 380, py + 48, { size: 13, lh: 17.5 });
   });
 
   // Bottom-right: Key Foodborne Pathogens table
-  box(x, 536, 448, 858, 346, { fill: '#eff6ff', stroke: '#93c5fd', lw: 2 });
-  text(x, 'Five high-yield foodborne pathogens for Unit A2 7', 965, 480, { size: 20, bold: true, color: BLUE });
+  box(x, 536, 454, 858, 340, { fill: '#eff6ff', stroke: '#93c5fd', lw: 2 });
+  text(x, 'Five high-yield foodborne pathogens for Unit A2 7', 965, 484, { size: 20, bold: true, color: BLUE });
   const bugs = [
     ['Salmonella & Campylobacter:', 'Raw/undercooked poultry, raw eggs, unpasteurised milk. Fever, severe abdominal cramps, diarrhoea & vomiting (12 to 72 hrs).'],
     ['Escherichia coli O157:', 'Undercooked beef burgers, unwashed salad, raw milk. Bloody diarrhoea; risks fatal Haemolytic Uraemic Syndrome (kidney failure) in young children & frail older adults.'],

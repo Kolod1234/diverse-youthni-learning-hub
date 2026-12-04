@@ -11,13 +11,13 @@ function niHscArchitecture() {
   sub2(x, 'Integrated health and social care under the Health and Social Care (Reform) Act (NI) 2009 and 2022 SPPG reform');
 
   // Top tier: Department of Health + SPPG + PHA
-  box(x, 310, 120, 828, 134, { fill: '#eff6ff', stroke: BLUE, lw: 3 });
-  text(x, 'Department of Health (NI) + Strategic Planning and Performance Group (SPPG)', 724, 152, { size: 20, bold: true, color: BLUE });
+  box(x, 260, 118, 928, 148, { fill: '#eff6ff', stroke: BLUE, lw: 3 });
+  text(x, 'Department of Health (NI) + Strategic Planning and Performance Group (SPPG)', 724, 148, { size: 20, bold: true, color: BLUE });
   wrap(x, 'Sets legislation, strategic policy (Delivering Together; Making Life Better) and overall HSC funding. Since April 2022, SPPG inside the Department replaced the former Health and Social Care Board to plan, commission and hold Trusts accountable alongside the Public Health Agency (PHA) and Area Integrated Partnership Boards.',
-    336, 1112, 184, { size: 15, lh: 21, align: 'center' });
+    290, 1158, 178, { size: 14.5, lh: 20, align: 'center' });
 
   // Middle tier: 3 delivery sectors
-  const cols = [54, 515, 976], PW = 418, PY = 310, PH = 278;
+  const cols = [54, 515, 976], PW = 418, PY = 314, PH = 278;
   const delivery = [
     ['Statutory HSC Trusts (x6)', BLUE,
       'Five geographical integrated Trusts (Belfast, Northern, South Eastern, Southern, Western) plus the NI Ambulance Service (NIAS) and GP Primary Care.',
@@ -37,9 +37,9 @@ function niHscArchitecture() {
     wrap(x, d[3], px + 22, px + PW - 22, y + 14, { size: 15.5, lh: 22, color: DARK });
   });
 
-  arrow(x, 520, 256, 263, 306, { color: BLUE, lw: 3.5 });
-  arrow(x, 724, 256, 724, 306, { color: BLUE, lw: 3.5 });
-  arrow(x, 928, 256, 1185, 306, { color: BLUE, lw: 3.5 });
+  arrow(x, 520, 268, 263, 310, { color: BLUE, lw: 3.5 });
+  arrow(x, 724, 268, 724, 310, { color: BLUE, lw: 3.5 });
+  arrow(x, 928, 268, 1185, 310, { color: BLUE, lw: 3.5 });
 
   // Bottom tier: Independent Regulation & Advocacy
   box(x, 54, 634, 650, 178, { fill: '#fef2f2', stroke: '#fca5a5', lw: 2.5 });
