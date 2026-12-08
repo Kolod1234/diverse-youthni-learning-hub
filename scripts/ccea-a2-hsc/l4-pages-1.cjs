@@ -1,25 +1,25 @@
 /*
- * CCEA A2 Health & Social Care — Unit A2 4: Public Health and Health Promotion
- * Pages 1 to 8 of 15. Internally assessed portfolio including planning, delivering
- * and evaluating an original health promotion activity.
+ * CCEA A2 Health & Social Care - Unit A2 4: Public Health and Health Promotion
+ * Pages 1 to 11 of 22. Concepts, prevention levels, models/approaches, NI priorities,
+ * health inequalities, PHA/Making Life Better, NI campaign critiques and HBM.
  */
 const { checkpoint, figure, callout, practice } = require('./lesson-markup.cjs');
 
 module.exports = [
   {
     order: 1,
-    title: 'Welcome to Unit A2 4: public health, health promotion and your practical portfolio',
-    content: `
-<p>Suppose a surgeon in Belfast performs thirty coronary bypass operations a year, saving thirty lives one operating table at a time. Meanwhile, clean-air legislation, the 2006 indoor smoking ban, school HPV vaccination and community stop-smoking workshops prevent <em>thousands</em> of people ever needing that operating table in the first place. That upstream population focus is the heart of <strong>public health and health promotion</strong>.</p>
+    title: 'Welcome to Unit A2 4: upstream public health and your practical portfolio',
+    content: String.raw`
+<p>Suppose a cardiothoracic surgeon in Belfast performs thirty coronary bypass operations a year, saving thirty lives one operating table at a time. Meanwhile, clean-air legislation, Northern Ireland's 2006 indoor smoking ban, school HPV vaccination and community stop-smoking workshops prevent <em>thousands</em> of citizens ever needing that operating table in the first place. That upstream population focus is the heart of <strong>public health and health promotion</strong>.</p>
 <h4>Assessment structure and specification map for Unit A2 4</h4>
-<p>CCEA Unit A2 4 is an <strong>internally assessed portfolio</strong> (optional for Single Award; compulsory for Double Award). What makes Unit A2 4 uniquely practical and rewarding is that you do not just write essays about government campaigns: you <strong>plan, carry out and evaluate a real small-scale health promotion activity</strong> with a chosen target group (such as a nursery handwashing session, a Year 10 vaping-awareness workshop, or an older-adult hydration and falls session).</p>
-<p>Your portfolio covers five connected CCEA sections:</p>
+<p>CCEA Unit A2 4 is an <strong>internally assessed portfolio</strong> (optional for Single Award; compulsory for Double Award). What makes Unit A2 4 uniquely practical is that you both investigate regional public health policy <em>and</em> <strong>plan, deliver and evaluate your own real small-scale health promotion activity</strong> with a chosen target group.</p>
+<p>Across our 22 pages, we cover all five CCEA portfolio sections in full specification depth:</p>
 <ol>
-<li><strong>Public health and health promotion in Northern Ireland:</strong> historical milestones, current health priorities, socio-economic inequalities, strategic policy (<em>Making Life Better</em>) and roles of statutory/voluntary bodies led by the <strong>Public Health Agency (PHA)</strong>.</li>
-<li><strong>Approaches and models of health promotion:</strong> analysing national/regional campaigns using recognised theoretical frameworks (Ewles and Simnett's five approaches; Tannahill's model).</li>
-<li><strong>Planning a health promotion activity:</strong> epidemiological rationale, target-group profile, SMART objectives, methods/resources, permissions, safeguarding and risk assessment.</li>
-<li><strong>Preparing to evaluate the activity:</strong> designing baseline/post-test and feedback tools <em>before</em> delivery.</li>
-<li><strong>Carrying out and evaluating the activity:</strong> delivering effectively, analysing process and outcome data against SMART objectives, and recommending improvements.</li>
+<li><strong>Public health and health promotion in Northern Ireland:</strong> definitions, historical origins, current epidemiological priorities, socio-economic inequalities, <em>Making Life Better</em> and multi-agency roles led by the <strong>Public Health Agency (PHA)</strong>.</li>
+<li><strong>Approaches and models of health promotion:</strong> Ewles &amp; Simnett's five approaches, Fear Arousal, Tannahill's model, Beattie's typology, Becker's Health Belief Model, Prochaska &amp; DiClemente's Stages of Change, and critical evaluation of real NI campaigns.</li>
+<li><strong>Planning a health promotion activity:</strong> rationale, target-group profile, SMART objectives, age-matched methods/resources, permissions, safeguarding and formal risk assessment.</li>
+<li><strong>Preparing to evaluate the activity:</strong> designing baseline/post-test and process/observer tools <em>before</em> delivery.</li>
+<li><strong>Carrying out and evaluating the activity:</strong> inclusive delivery, quantitative/qualitative evaluation and justified improvements.</li>
 </ol>` +
     checkpoint(
       'What practical component must every candidate carry out and evidence inside their CCEA Unit A2 4 portfolio?',
@@ -34,22 +34,32 @@ module.exports = [
 
   {
     order: 2,
-    title: 'Core concepts, historical origins and levels of prevention',
-    content: `
-<p>Before evaluating modern campaigns, define your core terms with textbook precision so your portfolio introduction stands out immediately.</p>
-<h4>Defining health, public health and health promotion</h4>
+    title: 'Defining health, public health and the WHO Ottawa Charter (1986)',
+    content: String.raw`
+<p>Open Section 1 of your portfolio with authoritative, critically evaluated definitions rather than everyday dictionary meanings:</p>
 <ul>
-<li><strong>Health (WHO, 1948):</strong> "a state of complete physical, mental and social well-being and not merely the absence of disease or infirmity" (holistic, though critics such as Seedhouse note "complete" is idealistic for people living productively with controlled asthma or disability).</li>
-<li><strong>Public health (Acheson, 1988):</strong> "the science and art of preventing disease, prolonging life and promoting health through the organised efforts of society", encompassing clean water, sanitation, food safety, vaccination, screening and tackling poverty.</li>
-<li><strong>Health promotion (WHO Ottawa Charter, 1986):</strong> "the process of enabling people to increase control over, and to improve, their health" through five action areas: building healthy public policy, creating supportive environments, strengthening community action, developing personal skills and reorienting health services.</li>
-</ul>
-<h4>From 19th-century cholera pumps to three levels of prevention</h4>
-<p>Modern public health began in the Victorian industrial cities when <strong>Edwin Chadwick (1842)</strong> linked filthy overcrowded slums to short life expectancy, leading to the landmark <strong>Public Health Act 1848</strong> (sewers, clean water boards), and <strong>Dr John Snow (1854)</strong> mapped cholera deaths around London's Broad Street water pump, founding <strong>epidemiology</strong> (the study of disease distribution and determinants in populations). As infectious killers receded in the 20th century via clean water, antibiotics and childhood vaccination (the <strong>epidemiological transition</strong>), chronic non-communicable diseases linked to smoking, diet, alcohol, inactivity and mental distress became the dominant challenge.</p>
-<p>Quick check: make sure you can distinguish the <strong>three levels of disease prevention</strong> cleanly:</p>
+<li><strong>Health (World Health Organization, 1948):</strong> <em>"a state of complete physical, mental and social well-being and not merely the absence of disease or infirmity."</em> Praise its holistic recognition of mental and social dimensions alongside biology, while noting <strong>David Seedhouse's (1986)</strong> critique that the word <em>"complete"</em> is utopian: someone managing well-controlled asthma or a wheelchair user working full-time would be labelled "unhealthy" under a literal reading, whereas Seedhouse defines health pragmatically as having the <em>foundations for achievement</em> of realistic personal potential!</li>
+<li><strong>Public Health (Sir Donald Acheson, 1988):</strong> <em>"the science and art of preventing disease, prolonging life and promoting health through the organised efforts of society"</em>, spanning collective infrastructure (sanitation, food law, clean air), clinical protection (vaccination, screening) and tackling poverty.</li>
+<li><strong>Health Promotion (WHO Ottawa Charter, 1986):</strong> <em>"the process of enabling people to increase control over, and to improve, their health"</em> across <strong>five action areas</strong>: (1) building healthy public policy (smoke-free laws, sugar levy); (2) creating supportive physical/social environments; (3) strengthening community action; (4) developing personal skills (health literacy); and (5) reorienting health services upstream from acute cure toward prevention.</li>
+</ul>` +
+    practice(
+      'Contrast a purely negative/biomedical definition of health ("not having an illness") with the WHO (1948) holistic definition, and state one limitation of the WHO definition.',
+      '<p>A negative biomedical definition views health narrowly as the absence of diagnosed physical pathology or symptoms, overlooking severe loneliness, poor housing or anxiety. Conversely, the WHO (1948) definition is positive and holistic, integrating physical, mental and social well-being. Its primary limitation (highlighted by Seedhouse and Huber) is that demanding "complete" well-being across all three domains simultaneously is unrealistic in an ageing population where millions live fulfilling, independent lives alongside stable chronic conditions.</p>'
+    )
+  },
+
+  {
+    order: 3,
+    title: 'Historical milestones and Primary, Secondary and Tertiary disease prevention',
+    content: String.raw`
+<p>How did public health evolve from cleaning Victorian open sewers to tackling teenage vaping and obesity today? Trace the historical arc and the three clinical levels of prevention:</p>
+<h4>From sanitary reform to the epidemiological transition</h4>
+<p>In industrialising 19th-century cities, infectious epidemics (cholera, typhoid, tuberculosis, scarlet fever) killed half of working-class children before age five. <strong>Edwin Chadwick's (1842)</strong> report proved filthy overcrowded slums drove premature mortality, leading to the <strong>Public Health Act 1848</strong> (clean piped water, municipal sewers, refuse collection). In <strong>1854, Dr John Snow</strong> plotted Soho cholera deaths on a street map to pinpoint the contaminated Broad Street water pump before germ theory was even accepted, founding modern <strong>epidemiology</strong>! Across the 20th century, sanitation, mass childhood immunisation, antibiotics and the 1948 NHS triggered the <strong>epidemiological transition</strong>: infectious killers receded in the UK, replaced by chronic <strong>non-communicable diseases (NCDs)</strong> — cardiovascular disease, cancers, Type 2 diabetes, COPD and mental ill-health — shaped by lifestyle and socio-economic inequality.</p>
+<h4>Distinguishing Primary, Secondary and Tertiary prevention</h4>
 <ul>
-<li><strong>Primary prevention:</strong> preventing disease <em>before</em> it ever starts in healthy people (childhood MMR/HPV immunisation, folic acid before pregnancy, smoke-free laws).</li>
-<li><strong>Secondary prevention:</strong> early detection and prompt intervention at a pre-clinical stage via <strong>population screening</strong> (cervical smear/HPV test, breast mammography, bowel FIT kit, newborn blood-spot heel prick, AAA ultrasound) to improve survival.</li>
-<li><strong>Tertiary prevention:</strong> managing an established chronic condition (cardiac rehabilitation post-MI, diabetic retinal/foot care, pulmonary rehab in COPD) to prevent complications, disability and readmission.</li>
+<li><strong>Primary prevention:</strong> acts <em>before biological onset</em> to stop disease ever starting in healthy individuals (MMR, HPV and RSV immunisations; pre-conception folic acid; 2006 indoor smoking ban; fluoridated toothpaste).</li>
+<li><strong>Secondary prevention:</strong> detects asymptomatic or pre-clinical disease <em>early</em> via <strong>population screening</strong> so prompt treatment halts progression and improves survival (cervical HPV/smear screening ages 25–64; breast mammography ages 50–70; bowel FIT home kit ages 60–74; newborn blood-spot heel-prick test; abdominal aortic aneurysm ultrasound at 65).</li>
+<li><strong>Tertiary prevention:</strong> clinical rehabilitation and self-management in <em>established</em> chronic disease to prevent complications, relapse or disability (Phase 3 cardiac rehab post-MI; annual diabetic retinal/foot checks; pulmonary rehab in COPD).</li>
 </ul>` +
     practice(
       'Classify each of the following Northern Ireland initiatives as Primary, Secondary or Tertiary prevention and explain why: (a) PHA bowel cancer FIT home-testing kit for adults aged 60 to 74; (b) Year 9 school HPV vaccination; (c) Phase 3 cardiac rehabilitation exercise classes after coronary stenting.',
@@ -58,20 +68,17 @@ module.exports = [
   },
 
   {
-    order: 3,
-    title: 'Theoretical frameworks: Ewles and Simnett five approaches and Tannahill',
-    content: `
-<p>In Section 2 of your A2 4 portfolio, CCEA requires you to apply recognised theoretical models of health promotion to real campaigns and later justify which approach underpins your own activity. Study the five-column master framework below.</p>` +
+    order: 4,
+    title: 'Theoretical frameworks 1: Ewles & Simnett five approaches and Tannahill',
+    content: String.raw`
+<p>In Section 2 of Unit A2 4, you analyse regional campaigns and justify your own activity using recognised health-promotion theory. Study Ewles and Simnett's five approaches alongside Tannahill's three overlapping spheres in the master diagram below.</p>` +
     figure(
       'hsc-a24-approaches-models.png',
-      'Five-column diagram comparing Ewles and Simnett five approaches to health promotion: Medical/Preventive, Behaviour Change, Educational, Empowerment and Social Change, showing aims, methods, Northern Ireland examples, strengths and limitations, above a band linking them to Tannahill three overlapping spheres.',
-      'Ewles and Simnett (and Naidoo and Wills) five approaches to health promotion, paired with Tannahill (1985) three overlapping spheres. Diagram drawn for this course.'
-    ) + `
-<h4>Evaluating why major campaigns blend multiple approaches</h4>
-<p>Pause and test your insight. Why did reducing adult smoking in Northern Ireland from over 30% in the 1990s to ~13 to 14% today require <em>all five</em> approaches working together rather than leaflets alone?</p>
-<p>Because an <strong>educational</strong> leaflet explaining lung cancer tar faces the <strong>Knowledge-Attitude-Practice (KAP) gap</strong>: heavily addicted or stressed smokers already <em>know</em> smoking harms health! Adding <strong>social change</strong> laws (<em>Smoking (NI) Order 2006</em> banning smoking in workplaces/pubs, plain olive-green standardised packaging, tobacco taxation, banning proxy/under-18 sales), <strong>medical</strong> Nicotine Replacement Therapy on free NI prescriptions, <strong>behaviour-change</strong> mass-media adverts (PHA <em>Stop Smoking NI</em>) and <strong>empowerment</strong> 1-to-1 pharmacy/community quit coaches tackled biological addiction, social norms and personal confidence simultaneously.</p>
-<p><strong>CCEA specification spotlight: the Fear Arousal approach.</strong> Alongside medical, social change, educational, behaviour change and empowerment models, CCEA explicitly requires you to describe and evaluate <strong>fear arousal</strong>: deliberately highlighting severe, graphic or frightening consequences (such as diseased lung photography on cigarette packs or hard-hitting Northern Ireland road-safety collisions) to provoke anxiety that motivates protective action. <em>Strength:</em> cuts rapidly through complacency and captures public attention. <em>Limitation:</em> high fear without practical self-efficacy triggers <strong>defensive avoidance, denial or reactance</strong> ("switching off" or feeling judged), so fear arousal only works ethically and effectively when paired with an immediate, accessible support route.</p>
-<p>You can also reference <strong>Beattie's (1991) typology</strong>, which plots interventions along two axes: <em>mode of intervention</em> (authoritative/top-down expert-led vs negotiated/bottom-up participatory) and <em>focus</em> (individual vs collective/societal), yielding four quadrants: <strong>Health Persuasion</strong> (top-down + individual), <strong>Legislative Action</strong> (top-down + collective), <strong>Personal Counselling</strong> (bottom-up + individual) and <strong>Community Development</strong> (bottom-up + collective).</p>` +
+      'Clean 2D textbook diagram comparing the five Ewles and Simnett approaches (Medical/Preventive, Behaviour Change, Educational, Empowerment, Social Change) above Tannahill three overlapping spheres (Health Education, Disease Prevention, Health Protection).',
+      'Figure 4.1: Ewles and Simnett (and Naidoo and Wills) five approaches paired with Tannahill (1985) model of health promotion.'
+    ) + String.raw`
+<h4>Why effective campaigns combine multiple approaches</h4>
+<p>Relying on an <strong>Educational</strong> leaflet alone hits the <strong>Knowledge-Attitude-Practice (KAP) gap</strong>: knowing that smoking or sugary drinks harm health rarely overcomes nicotine addiction, shift-work exhaustion or cheap junk-food pricing! Notice how <strong>Tannahill's (1985)</strong> three overlapping circles — <strong>Health Education</strong> (building knowledge/attitudes), <strong>Disease Prevention</strong> (immunisation, screening, NRT prescribing) and <strong>Health Protection</strong> (legal, fiscal and environmental controls making healthy choices easy) — show why multi-pronged campaigns achieve lasting population shifts.</p>` +
     checkpoint(
       'The UK Soft Drinks Industry Levy ("sugar tax") and Northern Ireland 2006 ban on smoking in enclosed workplaces primarily exemplify which Ewles and Simnett health promotion approach?',
       [
@@ -84,114 +91,153 @@ module.exports = [
   },
 
   {
-    order: 4,
-    title: 'Epidemiology, health inequalities and Northern Ireland priorities',
-    content: `
-<p>Good health promotion starts with <strong>epidemiological data</strong>: measuring <strong>mortality</strong> (death rates, infant mortality, premature under-75 mortality), <strong>morbidity</strong> (illness prevalence and incidence) and <strong>healthy life expectancy</strong> across age, sex, geography and deprivation deciles.</p>
-<h4>Current public health priorities in Northern Ireland</h4>
-<p>Data from NISRA, the Northern Ireland Health Survey and Public Health Agency surveillance highlight persistent priorities across the province:</p>
-<ul>
-<li><strong>Mental health, self-harm and suicide:</strong> Northern Ireland experiences high rates of mental ill-health (linked to socio-economic deprivation and transgenerational conflict trauma) and suicide, particularly among men aged 20 to 49 in deprived areas, addressed via the cross-departmental <strong><em>Protect Life 2</em></strong> strategy and Lifeline 24/7 crisis helpline.</li>
-<li><strong>Overweight, obesity and physical inactivity:</strong> roughly two-thirds (~65%) of NI adults and over one in four children are overweight or obese, driving Type 2 diabetes, hypertension and joint disease, targeted by <strong><em>A Fitter Future for All</em></strong> and PHA <strong><em>Choose to Live Better</em></strong>.</li>
-<li><strong>Tobacco, youth vaping and substance/alcohol misuse:</strong> while adult smoking fell, smoking remains more than double in the most deprived quintile compared with the least deprived, youth e-cigarette (vape) uptake surged among secondary pupils, and alcohol-specific mortality hit record levels, addressed by <strong><em>Preventing Harm, Empowering Recovery</em></strong>.</li>
-<li><strong>Sexual health, oral health in children and screening/immunisation uptake:</strong> NI children have historically experienced higher rates of general-anaesthetic dental extractions than GB peers (addressed via <em>Happy Smiles</em> supervised nursery toothbrushing), while PHA works to protect MMR and HPV vaccine coverage against online misinformation.</li>
-</ul>
-<h4>Explaining socio-economic health inequalities (Black, Acheson &amp; Marmot)</h4>
-<p>Why do residents in the 20% most deprived wards of Belfast or Derry enjoy roughly <strong>12 to 14 fewer years of Healthy Life Expectancy</strong> than residents in affluent suburbs five miles away? Reject simplistic cultural blame: <strong>structural/material explanations</strong> (Black Report 1980; Acheson 1998; Marmot Reviews 2010/2020) prove that low income, fuel poverty, damp housing, insecure shift work, chronic HPA cortisol stress and fewer safe green spaces vs dense fast-food/off-licence outlets cumulatively wear down health across the life course.</p>` +
-    practice(
-      'Explain why an individual behaviour-change leaflet urging families to "buy fresh salmon, berries and gym memberships" risks failing and widening health inequalities in a deprived Northern Ireland ward.',
-      '<p>Affluent households already possess the disposable income, car access to large supermarkets, cooking equipment and leisure time to act on the leaflet quickly, improving their health further. Conversely, low-income families facing fuel and food poverty in "food deserts" rely on cheap calorie-dense foods to prevent hunger and cannot afford gym fees; telling them to buy expensive foods without tackling income or food prices induces guilt ("victim-blaming"), achieves minimal behaviour change among those in greatest need, and widens the socio-economic health gap (the inverse care/prevention law).</p>'
-    )
-  },
-
-  {
     order: 5,
-    title: 'Stage 3a: selecting your A2 4 activity, target group and SMART objectives',
-    content: `
-<p>Now let us switch directly to designing your own practical health promotion activity for Sections 3, 4 and 5 of your portfolio! Choosing a manageable, well-matched target group is half the battle.</p>
-<h4>Matching topic, setting and group size</h4>
-<p>Select a coherent group of roughly <strong>8 to 20 participants</strong> in an accessible, supervised setting where you can obtain written host permission: for example, Primary 2 pupils (dental hygiene / <em>Happy Smiles</em> toothbrushing or sun safety), Year 9 or Year 10 pupils (hidden nicotine/vaping harms, energy drinks and sleep, or cyber-wellbeing), sixth-form students (testicular/breast self-awareness, sexual health signposting or exam-stress hygiene), a Sure Start parent group (safe weaning / sugar swaps), or an older-adults community club (hydration and home falls prevention).</p>
-<h4>Writing crystal-clear SMART objectives</h4>
-<p>Pause and compare two student objectives:</p>
+    title: 'Theoretical frameworks 2: Fear Arousal and Beattie four-quadrant typology',
+    content: String.raw`
+<p>Two additional theoretical lenses explicitly rewarded by CCEA give your Section 2 campaign critique real analytical bite: the <strong>Fear Arousal</strong> approach and <strong>Alan Beattie's (1991)</strong> structural typology.</p>
+<h4>1. Evaluating the Fear Arousal ("shock tactics") approach</h4>
+<p>Fear arousal deliberately presents graphic, distressing consequences of risky behaviour — such as Northern Ireland's hard-hitting DOE/DFI road-safety collision adverts, diseased lung/gum photographs on plain cigarette packs, or intensive-care testimonies — to provoke acute emotional anxiety so viewers abandon dangerous habits.</p>
 <ul>
-<li><em>Weak objective:</em> "To teach Year 10 pupils about the dangers of vaping." (Vague, unmeasurable, no target percentage, no timeframe!)</li>
-<li><em>Top-band SMART objective:</em> "By the end of the 30-minute interactive session, at least <strong>85% of the 16 Year 10 participants</strong> will accurately identify <strong>at least three physiological or addiction risks of nicotine vapes</strong> on the post-activity check sheet (compared with baseline)."</li>
+<li><strong>Strengths:</strong> cuts dramatically through media clutter and public apathy, creating memorable emotional salience and sparking family/peer conversation.</li>
+<li><strong>Limitations (ethical &amp; psychological):</strong> psychological research (Janis &amp; Feshbach; Witte's Extended Parallel Process Model) proves an <strong>inverted-U relationship</strong>: if fear is extreme while <em>perceived self-efficacy</em> is low ("I can never quit nicotine"), audiences engage in <strong>defensive avoidance, denial, habituation ("switching the channel") or psychological reactance</strong>, and graphic imagery can trigger acute distress in bereaved viewers or children. Fear arousal only works when paired immediately with an empowering, practical action route!</li>
 </ul>
-<p>Every objective must be <strong>Specific</strong> (exact knowledge/skill), <strong>Measurable</strong> (quantified $\%$ target tested via your evaluation sheet), <strong>Achievable</strong> (realistic within 25 to 40 minutes), <strong>Relevant/Realistic</strong> (matched to NI PHA priorities and participant age), and <strong>Time-bound</strong> (achieved by the close of the session). Set <strong>3 to 4 SMART objectives</strong> covering cognitive understanding ("identify three risks"), practical skill ("calculate hidden teaspoons of sugar on a drink label") and signposting ("name two trusted NI support services").</p>` +
-    checkpoint(
-      'Which of the following health promotion objectives for a 25-minute Primary 3 session on oral health meets all five SMART criteria?',
-      [
-        { label: 'To eliminate all tooth decay across Northern Ireland over the next decade', correct: false, feedback: 'Not quite. Eliminating tooth decay across NI over ten years is neither achievable nor measurable from one 25-minute classroom session.' },
-        { label: 'To make children care more about brushing their teeth properly', correct: false, feedback: 'Not quite. "Care more" and "properly" are vague, unquantified and have no timeframe or measurement method.' },
-        { label: 'By the end of the 25-minute session, at least 80% of the 15 Primary 3 pupils will demonstrate 2-minute circular brushing on the giant teeth model and circle three low-sugar snacks on the picture worksheet', correct: true, feedback: 'Exactly right! It specifies the exact skills, quantifies the 80% pass threshold and measurement tools, suits 7-year-olds realistically, and sets a 25-minute timeframe.' },
-        { label: 'To hand out toothbrushes to everyone', correct: false, feedback: 'Not quite. Handing out toothbrushes describes your facilitator task rather than a measurable learning outcome for the participants.' }
-      ]
+<h4>2. Beattie's (1991) Four-Quadrant Typology</h4>
+<p>Beattie crosses <em>Mode of Intervention</em> (<strong>Authoritative / top-down expert-led</strong> vs <strong>Negotiated / bottom-up participatory</strong>) against <em>Focus</em> (<strong>Individual</strong> vs <strong>Collective / societal</strong>): (1) <strong>Health Persuasion</strong> (authoritative + individual: GP/advert telling you to cut salt); (2) <strong>Legislative Action</strong> (authoritative + collective: seatbelt law, vape age ban); (3) <strong>Personal Counselling</strong> (negotiated + individual: motivational interviewing quit coach); and (4) <strong>Community Development</strong> (negotiated + collective: local estate residents co-creating a community allotment/walking group).</p>` +
+    practice(
+      'Using psychological concepts, explain why a graphic shock poster showing rotten teeth or blackened lungs may fail to change teenager behaviour if used on its own without practical support.',
+      '<p>High fear arousal without practical self-efficacy triggers <strong>defensive avoidance and denial</strong>: teenagers either tune out the disturbing image to reduce emotional discomfort, display adolescent <strong>optimistic bias</strong> ("That only happens to 60-year-olds, not me"), or exhibit reactance against feeling lectured. Pairing moderate, honest risk awareness with accessible, non-judgemental practical tools (free NRT/quit app or affordable sugar swaps) prevents defensive shutdown.</p>'
     )
   },
 
   {
     order: 6,
-    title: 'Stage 3b: choosing methods, resources, communication and risk assessment',
-    content: `
-<p>A 30-minute PowerPoint lecture read off dense slides bores teenagers to tears and baffles five-year-olds! Top-band A2 4 plans blend <strong>three or four active, multi-sensory methods</strong> justified explicitly against your target group's cognitive, literacy and sensory stage.</p>
-<h4>Tailoring methods and resources to your audience</h4>
+    title: 'Epidemiology and current Northern Ireland public health priorities',
+    content: String.raw`
+<p>Public health planners allocate funding using <strong>epidemiology</strong>: tracking <strong>mortality</strong> (crude/age-standardised death rates, premature under-75 mortality, infant mortality), <strong>morbidity</strong> (disease incidence and prevalence) and <strong>Healthy Life Expectancy</strong> via NISRA, the NI Cancer Registry and the continuous <em>Health Survey Northern Ireland</em>.</p>
+<h4>Five headline public health priorities in Northern Ireland</h4>
 <ul>
-<li><strong>Early years / Primary (ages 4 to 8):</strong> short attention spans (5 to 8 minute chunks), concrete thinking and emerging reading. Use giant demonstration models (oversized teeth + toothbrush, UV glitter-bug handwashing lamp), puppets/storybooks, simple sorting games (happy tooth vs sad tooth food basket), catchy 2-minute songs and colourful sticker take-home charts for parents. Avoid small choking-hazard props or scary disease photos!</li>
-<li><strong>Adolescents (ages 12 to 18):</strong> sensitive to patronising "preaching" and peer embarrassment. Use anonymous interactive myth-vs-fact quizzes, tactile shock-value demos (measuring actual teaspoons of sugar into clear cups beside popular energy drinks, or cost-per-year calculators for disposable vapes), short scenario dilemma cards in pairs, and discreet wallet/QR signposting cards they can slip into a blazer pocket without losing face.</li>
-<li><strong>Older adults (65+):</strong> rich life experience, possible presbyopia (print leaflets in <strong>minimum 14 to 16pt sans-serif high-contrast font</strong> on matte paper!) or mild presbycusis (face the group in a quiet room, speak clearly without shouting/elderspeak, check seated comfort, lighting and accessible toilet proximity).</li>
-</ul>
-<h4>Permissions, safeguarding and formal Risk Assessment</h4>
-<p>Include in your portfolio plan: (1) formal written gatekeeper permission from the host headteacher/day-centre manager (and parental opt-in/information letters for school pupils, checking allergies before any fruit-tasting!); (2) safeguarding rule that the host teacher/worker remains present throughout (never work alone behind closed doors with children or vulnerable adults, and take <strong>zero photographs showing participants' faces</strong>!); and (3) a structured <strong>Risk Assessment table</strong> identifying hazards (trailing projector cables, food allergens, UV lamp eye exposure, emotional distress triggered by mental-health/body-image topics), who might be harmed, preventative controls and residual low risk.</p>` +
-    practice(
-      'You are planning a healthy-breakfast and hidden-sugars activity including a smoothie tasting for a class of 18 Year 8 pupils. Identify three specific hazards for your risk assessment and state the exact control measure for each.',
-      '<p><strong>1. Food allergy / anaphylaxis hazard:</strong> Smoothie ingredients (berries, dairy milk, oats, cross-contact nuts) could trigger an IgE allergic reaction. <em>Control:</em> Obtain written allergy/intolerance records from school and parents 1 week in advance, exclude all nut/high-risk allergens, display a full 14-allergen ingredient card, make tasting optional, and ensure school first-aider/EpiPen protocol is on standby. <strong>2. Electrical / blender blade &amp; spillage hazard:</strong> Sharp blender blades, trailing lead or spilt liquid causing slips. <em>Control:</em> Pre-blend smoothies or operate a PAT-tested blender strictly behind a presenter table out of pupil reach, tape cables away from walkways, and keep paper towels ready. <strong>3. Psychological / eating-disorder sensitivity:</strong> Discussing calories or body weight can distress vulnerable adolescents. <em>Control:</em> Frame messages positively around energy, concentration and dental health rather than weight/dieting, and signpost pastoral support.</p>'
-    )
-  },
-
-  {
-    order: 7,
-    title: 'Stage 4: preparing to evaluate your activity BEFORE delivery',
-    content: `
-<p>Why does CCEA give <strong>Preparing to evaluate</strong> its own dedicated heading in Unit A2 4 before you even step into the room? Study the six-stage cycle below, focusing on Stage 4.</p>` +
-    figure(
-      'hsc-a24-activity-planning-cycle.png',
-      'Six-panel practical cycle for Unit A2 4: epidemiological rationale, setting SMART objectives, designing methods and risk assessment, preparing pre/post evaluation tools before delivery, delivering the activity inclusively, and evaluating process plus impact.',
-      'The complete Unit A2 4 practical health promotion workflow. Notice why Stage 4 designs matched baseline (pre) and post-activity checks alongside observer testimony before delivery begins. Diagram drawn for this course.'
-    ) + `
-<h4>Process evaluation versus Impact/Outcome evaluation</h4>
-<p>Examiners distinguish three levels of evaluation; designing tools for the first two guarantees top marks:</p>
-<ol>
-<li><strong>Process evaluation</strong> ("How well did the delivery run?"): assesses timing, venue suitability, resource clarity, group engagement, audibility and inclusivity. Measured using a <strong>participant satisfaction section</strong> (rating clarity, enjoyment and leaflet usefulness on 1-to-5 scales + open box "How could I improve this session?") AND a <strong>structured Witness/Observer Checklist</strong> completed live by the supervising teacher or youth worker scoring your communication, pace and rapport.</li>
-<li><strong>Impact evaluation</strong> ("Did knowledge, attitudes or skills improve immediately?"): measured objectively by administering a brief, anonymous <strong>Pre-Activity Baseline Check</strong> (4 to 5 quick questions matched 1-to-1 to your SMART objectives) at minute 1, and an identical <strong>Post-Activity Check</strong> at minute 28! If mean knowledge jumps from $42\\%$ pre-session to $91\\%$ post-session, you have hard quantitative proof your educational approach worked.</li>
-<li><strong>Long-term outcome evaluation</strong> ("Did morbidity or sustained behaviour change 6 months later?"): impossible to measure inside a one-off school coursework window! Naming this distinction honestly in Section 5 ("While 88% stated an intention to cut energy drinks, self-reported immediate intention does not prove sustained 6-month behaviour change") earns top evaluative credit.</li>
-</ol>` +
+<li><strong>1. Mental health, self-harm and suicide prevention:</strong> NI carries ~20 to 25% higher mental ill-health prevalence than England (shaped by deprivation and conflict legacy) and high male suicide rates (ages 20–54), addressed via <strong><em>Protect Life 2</em></strong>, the Regional Trauma Network, Lifeline 24/7 crisis counselling and <em>Minding Your Head</em>.</li>
+<li><strong>2. Overweight, obesity and physical inactivity:</strong> ~65% of NI adults and ~26% of children are overweight or obese, driving Type 2 diabetes, hypertension and cancers, addressed via <strong><em>A Fitter Future for All</em></strong> and PHA <strong><em>Choose to Live Better</em></strong>.</li>
+<li><strong>3. Tobacco, youth vaping and alcohol/substance harm:</strong> adult smoking fell to ~13–14% overall yet remains >24% in deprived wards; disposable adolescent e-cigarette (vaping) uptake surged sharply, alongside record NI alcohol-specific deaths, targeted by <strong><em>Preventing Harm, Empowering Recovery</em></strong> and UK tobacco/vapes legislation.</li>
+<li><strong>4. Childhood dental caries &amp; immunisation protection:</strong> NI children have historically faced higher hospital dental extractions than GB peers (targeted by <em>Happy Smiles</em> supervised nursery fluoride brushing), while PHA campaigns protect MMR, HPV, Pertussis and RSV uptake against vaccine hesitancy.</li>
+<li><strong>5. Sexual health and early cancer screening uptake:</strong> rising STI diagnoses in 16-to-24s (addressed via free SH:24 home postal testing and GUM clinics) and boosting bowel/cervical/breast screening uptake in deprived areas.</li>
+</ul>` +
     checkpoint(
-      'Why is pairing a short Pre-Activity Baseline Quiz with a matched Post-Activity Quiz superior to only asking participants at the end "Did you feel you learned a lot today (Yes/No)?"',
+      'Which Northern Ireland cross-departmental strategy specifically coordinates suicide and self-harm prevention alongside the 24/7 Lifeline crisis service?',
       [
-        { label: 'Because participants never tick "Yes" on polite feedback sheets', correct: false, feedback: 'Not quite. Participants usually tick "Yes" out of politeness (acquiescence/gratitude bias), even if they already knew the facts beforehand or misunderstood key points.' },
-        { label: 'Because comparing baseline and post-test scores measures actual objective knowledge gain directly against each SMART objective rather than subjective politeness', correct: true, feedback: 'Exactly right! Without a pre-test baseline, high post-session scores might simply reflect prior knowledge, and "Did you learn a lot?" measures subjective satisfaction rather than verified understanding.' },
-        { label: 'Because CCEA forbids asking participants whether they enjoyed the session', correct: false, feedback: 'Not quite. Asking about enjoyment and clarity is valuable process evaluation alongside objective pre/post impact testing.' },
-        { label: 'Because pre/post quizzes prove 10-year reduction in hospital admissions', correct: false, feedback: 'Not quite. Pre/post quizzes measure short-term cognitive/attitudinal impact, whereas 10-year hospital reductions would be long-term outcome evaluation.' }
+        { label: 'Protect Life 2', correct: true, feedback: 'Exactly right! Protect Life 2 is Northern Ireland\'s regional suicide prevention strategy targeting high-risk groups and deprived communities alongside Lifeline (0808 808 8000).' },
+        { label: 'Happy Smiles', correct: false, feedback: 'Not quite. Happy Smiles is the PHA early-years oral-health toothbrushing programme.' },
+        { label: 'UNOCINI', correct: false, feedback: 'Not quite. UNOCINI is the statutory children\'s social-care assessment framework.' },
+        { label: 'NISAT', correct: false, feedback: 'Not quite. NISAT is the Single Assessment Tool for older adults.' }
       ]
     )
   },
 
   {
-    order: 8,
-    title: 'Stage 5: delivering effectively, analysing evaluation data and recommending improvements',
-    content: `
-<p>On delivery day, you put your communication and facilitation skills into action. Let us trace what strong delivery looks like and how to write up Section 5 analytically afterwards.</p>
-<h4>Effective communication and real-time adaptability during delivery</h4>
+    order: 7,
+    title: 'Socio-economic health inequalities in NI: Black, Acheson, Marmot and the 14-year gap',
+    content: String.raw`
+<p>NISRA's <em>Health Inequalities Annual Report</em> reveals one of the starkest facts in Northern Ireland society: while overall life expectancy differs by ~7 years for men and ~5 years for women between the 20% most deprived and 20% least deprived neighbourhoods (NIMDM), the gap in <strong>Healthy Life Expectancy</strong> (years lived in good health free from limiting disability) yawns to roughly <strong>12 to 14 years</strong> (~53 years in most deprived vs ~67 years in least deprived areas)!</p>
+<h4>Explaining why deprivation shortens healthy life (Black 1980; Acheson 1998; Marmot 2010/2020)</h4>
 <ul>
-<li><strong>Setting the climate:</strong> arrive 15 minutes early to arrange seating (a horseshoe or small cabaret tables encourage discussion far better than exam rows!), test AV/props, welcome participants warmly, introduce yourself and establish brief ground rules (respecting opinions, no personal disclosures pressured, confidential questions box).</li>
-<li><strong>Verbal and non-verbal skill:</strong> vary vocal tone, avoid reading from notes, use open body posture and eye contact around the whole room, use inclusive non-judgemental language (never shaming a smoker or vaper!), check understanding with open prompts, and praise contributions.</li>
-<li><strong>Demonstrating adaptability:</strong> things rarely go $100\\%$ to script in live care settings! Perhaps fire-drill overrun trims your slot from 30 minutes to 22 minutes, or a quieter pupil hesitates to speak aloud. Recording in your reflective log how you calmly condensed one slide while protecting the hands-on demo and post-quiz proves genuine practitioner skill.</li>
-</ul>
-<h4>Evaluating every element systematically in Section 5</h4>
-<p>Structure your final evaluation clearly: (1) <strong>Achievement of each SMART objective</strong> (tabulate pre- vs post-test percentages, e.g. Objective 1 rose from $31\\%$ to $94\\%$, met; Objective 3 reached $75\\%$ vs $85\\%$ target, partially met, and explain <em>why</em>); (2) <strong>Critique of planning, methods, resources and timing</strong> supported by participant quotes and host-observer ratings; (3) <strong>Self-evaluation of your own communication and leadership</strong>; and (4) <strong>Concrete, justified improvements</strong> if you ran the campaign again (for example extending from 25 to 40 minutes, adding a short peer-led role-play to hit Objective 3, and running a 4-week follow-up check to assess retention).</p>` +
+<li><strong>Material and structural explanation (dominant evidence):</strong> low wages, benefit inadequacy, fuel poverty, cold damp mouldy housing (triggering child asthma), hazardous manual/shift jobs, chronic HPA-axis cortisol stress, scarce safe green parks and dense clusters of fast-food, betting and off-licence outlets directly damage cardiovascular, respiratory and mental health from the womb onward.</li>
+<li><strong>Cultural/behavioural explanation (secondary, shaped by structure!):</strong> higher rates of smoking, processed-food reliance and lower screening attendance occur in deprived wards, yet sociologists show these are coping responses to chronic hardship and high cost of fresh food rather than mere "ignorance".</li>
+<li><strong>The Inverse Care &amp; Prevention Law (Tudor Hart, 1971):</strong> without targeted outreach, affluent, health-literate citizens snap up generic leaflets and screening slots fastest, accidentally <em>widening</em> the inequality gap unless interventions apply <strong>proportionate universalism</strong> (universal access scaled with extra intensity like Sure Start in deprived wards)!</li>
+</ul>` +
     practice(
-      'After delivering a 25-minute Year 10 vaping workshop ($N = 16$), Objective 1 ("85% identify 3 chemical/nicotine harms") jumped from 38% pre-test to 94% post-test, whereas Objective 3 ("80% name two free NI cessation/support services") reached only 63% (10/16). The observer noted the final signposting slide was rushed in the last 90 seconds before the bell. Write a concise Level 4 evaluation and improvement paragraph.',
-      '<p><strong>Model paragraph:</strong> Quantitative pre/post comparison confirms that Objective 1 was fully exceeded, with accurate identification of three vaping harms rising by 56 percentage points from 38% (6/16) at baseline to 94% (15/16) post-session, demonstrating that the tactile nicotine-equivalence bottle visual and myth-buster game engaged visual and kinaesthetic learners effectively. Conversely, Objective 3 was only partially met at 63% (10/16 against the 80% target). Triangulating this shortfall with the host teacher observation checklist explains the cause: interactive pair discussion overran by four minutes, compressing the final Stop Smoking NI and Childline signposting slide into the closing 90 seconds as pupils packed bags. To improve future delivery, timekeeping prompts should cap the pair task at six minutes, and physical wallet-sized QR signposting cards should be distributed midway through the session and reinforced via a 60-second retrieval question before the post-test.</p>'
+      'Explain why an individual behaviour-change leaflet urging families to "buy fresh salmon, berries and gym memberships" risks failing and widening health inequalities in a deprived Northern Ireland ward.',
+      '<p>Affluent households already possess the disposable income, car access to large supermarkets, cooking equipment and leisure time to act on the leaflet quickly, improving their health further. Conversely, low-income families facing fuel and food poverty rely on cheap calorie-dense foods to prevent hunger and cannot afford gym fees; telling them to buy expensive foods without tackling income or food prices induces guilt ("victim-blaming"), achieves minimal behaviour change among those in greatest need, and widens the socio-economic health gap.</p>'
+    )
+  },
+
+  {
+    order: 8,
+    title: 'Public Health Agency (PHA), Making Life Better and multi-agency roles',
+    content: String.raw`
+<p>Because hospitals treat only ~15 to 20% of what determines population health, Northern Ireland's overarching strategic framework — <strong><em>Making Life Better</em></strong> — embeds "health in all policies" across Stormont departments, local councils and charities, coordinated operationally by the <strong>Public Health Agency (PHA)</strong>. Study the governance and inequalities diagram below.</p>` +
+    figure(
+      'hsc-a24-ni-public-health.png',
+      'Clean 2D textbook diagram showing the Public Health Agency four pillars on the left and Northern Ireland deprivation gap (~67 vs ~53 healthy years) plus the six Making Life Better themes on the right.',
+      'Figure 4.2: Statutory functions of the Public Health Agency (PHA) and cross-departmental action under Making Life Better.'
+    ) + String.raw`
+<h4>Distinct contributions across agencies</h4>
+<ul>
+<li><strong>Public Health Agency (PHA):</strong> four statutory pillars — (1) <em>Health Protection</em> (surveillance &amp; outbreak control of meningitis, TB, measles, foodborne illness); (2) <em>Health Improvement</em> (commissioning regional smoking, obesity, mental-health and sexual-health hubs); (3) <em>Population Screening</em> (QA of breast, cervical, bowel, diabetic eye and AAA screening); and (4) <em>Service Development &amp; Safety</em>.</li>
+<li><strong>11 Local Councils:</strong> Environmental Health Officers enforce food safety, air pollution, private rental dampness and underage vape/tobacco test-purchasing, while running leisure centres (GP Exercise Referral) and green parks.</li>
+<li><strong>Community Pharmacies (<em>Living Well</em> service), GPs, Health Visitors &amp; Schools:</strong> opportunistic "Making Every Contact Count" advice, free NRT/BP checks, childhood vaccinations and school Personal Development / Free School Meals.</li>
+<li><strong>Voluntary sector (Cancer Focus NI, NICHS, Action Mental Health, Aware NI, Brook NI, Healthy Living Centres):</strong> trusted peer-led outreach into rural, Traveller, newcomer and deprived estates.</li>
+</ul>` +
+    practice(
+      'Explain two distinct ways a local Council in Northern Ireland contributes to public health and disease prevention outside HSC hospitals.',
+      '<p>First, Council <strong>Environmental Health Officers</strong> protect population health legally (health protection / social change) by inspecting restaurants and care kitchens under the <em>Food Safety (NI) Order 1991</em>, remedying private-sector housing dampness, and conducting test-purchase stings to block illegal underage vape and cigarette sales. Second, Councils promote active healthy living and mental well-being by running community leisure centres (including subsidised GP Exercise Referral schemes), safe parks and local Community Planning partnerships.</p>'
+    )
+  },
+
+  {
+    order: 9,
+    title: 'Critical campaign evaluation 1: PHA Stop Smoking NI and youth vaping control',
+    content: String.raw`
+<p>In Section 2 of your A2 4 portfolio, you evaluate real health-promotion campaigns in depth. Let us examine two complementary Northern Ireland campaigns across Pages 9 and 10 so you have rich evidence at your fingertips.</p>
+<h4>Case Campaign 1: PHA "Stop Smoking NI" (stopsmokingni.info) &amp; Vaping Response</h4>
+<ul>
+<li><strong>Epidemiological rationale &amp; targets:</strong> tobacco remains the single largest preventable cause of premature death in NI (~2,200 deaths/year), concentrated in routine/manual workers, mental-health service users and pregnant smokers, alongside rapid adolescent uptake of sweet-flavoured nicotine vapes.</li>
+<li><strong>Multi-model integration:</strong> blends <strong>Behaviour Change</strong> (TV/radio/digital testimonials, bus-stop prompts, online savings calculator), <strong>Medical</strong> (free Nicotine Replacement Therapy patches, gum, lozenges and inhalators dispensed at 500+ NI community pharmacies and GP surgeries), <strong>Empowerment</strong> (free 12-week 1-to-1 specialist behavioural quit coaching + carbon-monoxide breath-monitor biofeedback for pregnant women), <strong>Educational</strong> (PHA post-primary vaping toolkit for teachers/parents) and <strong>Social Change</strong> (2006 indoor ban, plain packaging, high excise tax, disposable-vape ban and generational tobacco legislation).</li>
+<li><strong>Critical evaluation:</strong> combining behavioural coaching + dual NRT quadruples quit success compared with "cold turkey" (~50%+ 4-week CO-validated quit rate in NI pharmacy services!); however, 12-month relapse remains high (~70–75%) where chronic financial stress, partner smoking and deprived social norms persist, and illicit unregulated vape imports challenge enforcement.</li>
+</ul>` +
+    checkpoint(
+      'Why does the PHA Stop Smoking NI service achieve markedly higher quit rates than mass-media television adverts or cigarette-pack health warnings alone?',
+      [
+        { label: 'Because pharmacy Stop Smoking advisers fine patients £200 if they relapse', correct: false, feedback: 'Not quite. Support is completely non-judgemental, voluntary and free.' },
+        { label: 'Because it pairs mass-media cues to action with free pharmacological Nicotine Replacement Therapy (tackling physical withdrawal) AND 12 weeks of 1-to-1 behavioural empowerment coaching (tackling habit triggers)', correct: true, feedback: 'Exactly right! Combining biological withdrawal relief, personal coping skills and supportive legislative environments overcomes the KAP gap.' },
+        { label: 'Because nobody in Northern Ireland experiences nicotine addiction anymore', correct: false, feedback: 'Not quite. Nicotine is highly addictive, which is precisely why combined NRT + behavioural support outperforms leaflets alone.' },
+        { label: 'Because TV adverts are banned from mentioning free pharmacies', correct: false, feedback: 'Not quite. PHA adverts actively signpost viewers to participating local community pharmacies.' }
+      ]
+    )
+  },
+
+  {
+    order: 10,
+    title: 'Critical campaign evaluation 2: Choose to Live Better, Take 5 and Care in the Sun',
+    content: String.raw`
+<p>Compare three further flagship Northern Ireland campaigns across nutrition, mental health and cancer prevention:</p>
+<ul>
+<li><strong>PHA <em>Choose to Live Better</em> (Obesity &amp; Healthy Weight):</strong> targets NI's 65% adult overweight rate via non-stigmatising <strong>Educational</strong> and <strong>Behaviour-Change</strong> micro-swaps — teaching waist-circumference self-checks ($>94\text{ cm}$ men, $>80\text{ cm}$ women visceral risk), traffic-light label reading, portion control and over 80 budget-friendly family recipes. <em>Evaluation:</em> practical, shame-free recipes avoid clinical jargon, yet healthy food price inflation and ubiquitous takeaway/HFSS promotions ("obesogenic environment") limit population weight loss unless backed by stronger fiscal/planning <strong>Social Change</strong>.</li>
+<li><strong>PHA <em>Minding Your Head</em> &amp; <em>Take 5 Steps to Wellbeing</em></strong> (<em>Connect, Be Active, Take Notice, Keep Learning, Give</em>, paired with Lifeline): universal asset-based <strong>Educational + Empowerment</strong> mental-health promotion delivered through schools, libraries, workplaces, GAA/sports clubs and <em>Living Well</em> pharmacies. <em>Evaluation:</em> de-stigmatises everyday mental-health conversations and reaches young men in sports clubs who avoid clinics, though it cannot substitute for timely statutory psychiatry/CBT when waiting lists bottleneck acute care.</li>
+<li><strong>PHA &amp; Cancer Focus NI <em>Care in the Sun</em>:</strong> tackles skin cancer (nearly one-third of all NI cancer diagnoses despite cloudy skies!) via schools/outdoor-worker UV forecasts, shade/SPF 30+ guidance and the <em>Keeping Well</em> mobile van, plus statutory <strong>Social Change</strong> via the <em>Sunbeds Act (NI) 2011</em> banning under-18 sunbed use!</li>
+</ul>` +
+    checkpoint(
+      'When evaluating the Public Health Agency "Take 5 Steps to Wellbeing" (Connect, Be Active, Take Notice, Keep Learning, Give) partnered with local GAA and community clubs, which strength and limitation pair is most accurate?',
+      [
+        { label: 'Strength: prescribes antidepressants directly; Limitation: illegal in schools', correct: false, feedback: 'Not quite. Take 5 is a non-medical, universal mental-wellbeing framework actively encouraged in NI schools and sports clubs.' },
+        { label: 'Strength: accessible, non-stigmatising universal skills embedded in trusted community settings; Limitation: cannot substitute for clinical psychiatric care or resolve structural poverty on its own', correct: true, feedback: 'Exactly right! Embedding positive mental-health habits inside everyday sports and community hubs reaches men and young people who avoid clinics, while honest evaluation notes its limits in acute illness or severe socio-economic hardship.' },
+        { label: 'Strength: guarantees zero suicide within 30 days; Limitation: costs £500 per participant', correct: false, feedback: 'Not quite. Take 5 resources are free to the public and contribute to long-term resilience alongside Protect Life 2 clinical crisis services.' },
+        { label: 'Strength: uses fear-arousing shock images; Limitation: only targets over-80s', correct: false, feedback: 'Not quite. Take 5 uses positive, asset-based empowerment/educational messaging across all age groups.' }
+      ]
+    )
+  },
+
+  {
+    order: 11,
+    title: 'Psychological barriers 1: Becker Health Belief Model (1974)',
+    content: String.raw`
+<p>Why do intelligent citizens leave bowel-screening FIT kits unopened on the hall table or continue vaping despite knowing nicotine is addictive? Integrating two psychological models of behaviour change across Pages 11 and 12 lifts both your campaign evaluations and your own activity planning into Band 4.</p>
+<h4>Marshall Becker's Health Belief Model (HBM, 1974; Rosenstock)</h4>
+<p>HBM predicts that an individual will adopt a preventative health behaviour only when five cognitive appraisals align:</p>
+<ol>
+<li><strong>Perceived susceptibility:</strong> <em>"How likely am I personally to develop this problem?"</em> (Adolescents frequently display <strong>optimistic bias / unrealistic invulnerability</strong>, assuming strokes, lung disease or melanoma only strike elderly strangers!).</li>
+<li><strong>Perceived severity:</strong> <em>"How serious would the medical, social or financial consequences be if I got it?"</em></li>
+<li><strong>Perceived benefits:</strong> <em>"Will taking this action genuinely protect me or save me money/stress?"</em></li>
+<li><strong>Perceived barriers (often the decisive blocker!):</strong> embarrassment (cervical smear or STI check), fear of bad news, physical discomfort, cost, or lack of childcare/time off work.</li>
+<li><strong>Cues to action + Self-efficacy (Bandura):</strong> an internal symptom or external prompt (GP text message, friend's diagnosis, your interactive A2 4 workshop!) combined with personal confidence (<em>"I actually know how to do this swap!"</em>).</li>
+</ol>` +
+    checkpoint(
+      'According to Becker Health Belief Model, why do graphic 40-year-away lung-cancer warnings often fail with 14-year-old vapers or smokers compared with highlighting immediate financial cost, breathlessness in sport and nicotine dependence?',
+      [
+        { label: 'Because 14-year-olds cannot read printed words on packaging', correct: false, feedback: 'Not quite. Adolescents read packaging easily; the issue is low perceived immediate susceptibility (adolescent optimistic bias).' },
+        { label: 'Because adolescents show low perceived susceptibility to distant old-age disease (optimistic bias), whereas immediate financial, fitness and addiction impacts feel personally relevant right now', correct: true, feedback: 'Exactly right! Distant 40-year consequences feel abstract to teenagers, whereas losing £25 a week pocket money or breathless performance on Saturday football raises immediate perceived salience and susceptibility.' },
+        { label: 'Because lung cancer is not a serious medical condition', correct: false, feedback: 'Not quite. Perceived severity is high, but perceived personal susceptibility in adolescence feels remote.' },
+        { label: 'Because the Health Belief Model states cues to action never work', correct: false, feedback: 'Not quite. HBM explicitly highlights targeted cues to action matched to the audience perceived barriers and susceptibility.' }
+      ]
     )
   }
 ];

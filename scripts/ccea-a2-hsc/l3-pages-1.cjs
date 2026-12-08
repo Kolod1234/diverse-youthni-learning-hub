@@ -1,24 +1,24 @@
 /*
- * CCEA A2 Health & Social Care — Unit A2 3: Providing Services
- * Pages 1 to 8 of 15. Compulsory 2-hour external exam based on CCEA pre-release case study.
+ * CCEA A2 Health & Social Care - Unit A2 3: Providing Services
+ * Pages 1 to 11 of 22. Compulsory 2-hour external exam based on CCEA pre-release case study.
  */
 const { checkpoint, figure, callout, practice } = require('./lesson-markup.cjs');
 
 module.exports = [
   {
     order: 1,
-    title: 'Welcome to Unit A2 3: the compulsory pre-release examination',
-    content: `
-<p>Every single CCEA A2 Health and Social Care candidate, whether entered for Single Award or Double Award, sits the <strong>Unit A2 3 (Providing Services)</strong> examination. Worth a major share of your overall A-Level grade, this is a <strong>2-hour external written paper (100 to 120 marks across three compulsory multi-part questions)</strong> built around a <strong>CCEA pre-release case study</strong> issued several weeks before the exam.</p>
-<p>Pause and reflect on why CCEA uses a pre-release material. Each exam series focuses on one specific <strong>client group</strong> (such as older people with dementia, children and young people with complex needs, adults with mental ill-health, adults with learning disabilities, or people with physical/sensory disabilities). In the weeks before your exam, you research how services in Northern Ireland are funded, regulated, planned and delivered for that exact client group so you walk into the exam hall ready to apply real policies, statutes, practitioners and voluntary organisations rather than writing vague generalities.</p>
-<h4>Six specification pillars of Unit A2 3</h4>
+    title: 'Welcome to Unit A2 3: mastering the compulsory pre-release examination',
+    content: String.raw`
+<p>Every single CCEA A2 Health and Social Care candidate, whether entered for Single Award or Double Award, sits the <strong>Unit A2 3 (Providing Services)</strong> examination. Worth 30% of the Single Award A Level (and 15% of the Double Award), this is a <strong>2-hour external written paper</strong> structured around three compulsory multi-part questions based on a <strong>CCEA pre-release case study</strong> issued several weeks before the exam.</p>
+<p>Pause and reflect on why CCEA uses pre-release material. Each exam series spotlights one specific <strong>client group</strong> (such as older people living with dementia, children and young people with complex needs, adults with mental ill-health, adults with learning disabilities, or people with physical/sensory disabilities). In the weeks before your exam, you investigate how services in Northern Ireland are funded, regulated, planned and delivered for that exact client group so you enter the exam hall ready to apply real statutes, policies, practitioners and voluntary organisations rather than writing vague generalities.</p>
+<h4>Six specification pillars across our 22 pages</h4>
 <ol>
-<li><strong>Effects of legislation and policy</strong> on service provision (from the Beveridge Welfare State to current NI acts and strategies).</li>
-<li><strong>Meeting individual needs</strong> across statutory, voluntary, private and informal sectors via the <strong>care planning cycle</strong>.</li>
+<li><strong>Effects of legislation and policy</strong> on service provision (from the 1948 Welfare State to Bengoa, <em>Delivering Together</em> and current NI statutes).</li>
+<li><strong>Mixed economy of care</strong> across statutory, voluntary, private and informal sectors.</li>
+<li><strong>Assessing PIES needs and the Care Planning Cycle</strong> (UNOCINI and NISAT).</li>
 <li><strong>Overcoming barriers to accessing services</strong> for vulnerable individuals and carers.</li>
-<li><strong>Differing roles and responsibilities</strong> of health, social care and early years practitioners.</li>
-<li><strong>Working effectively in multidisciplinary and multi-agency teams</strong>.</li>
-<li><strong>Quality assurance mechanisms</strong> (RQIA, NISCC/NMC/GMC/HCPC, PCC, clinical governance, supervision and complaints).</li>
+<li><strong>Practitioner roles and Multidisciplinary Teamworking (MDTs)</strong>.</li>
+<li><strong>Quality assurance and Self-Directed Support</strong> (RQIA, NISCC/NMC/GMC/HCPC, PCC, clinical governance and Direct Payments).</li>
 </ol>` +
     checkpoint(
       'How is CCEA Unit A2 3 (Providing Services) assessed, and who must take it?',
@@ -33,96 +33,184 @@ module.exports = [
 
   {
     order: 2,
-    title: 'Origins of the Welfare State, demographic pressures and strategic policy',
-    content: `
-<p>To understand why Northern Ireland's Health and Social Care (HSC) system looks the way it does today, step back to 1942. Sir William Beveridge published his landmark <strong>Beveridge Report (1942)</strong> proposing a comprehensive "cradle to grave" Welfare State funded through general taxation and National Insurance to defeat <strong>Five Giant Evils</strong>: <em>Want</em> (poverty), <em>Disease</em>, <em>Ignorance</em> (lack of education), <em>Squalor</em> (slum housing) and <em>Idleness</em> (unemployment). Following the National Health Service Act 1946 in Great Britain and the <strong>Health Services Act (NI) 1948</strong>, healthcare became universal and <strong>free at the point of delivery based on clinical need, not ability to pay</strong>.</p>
+    title: 'Origins of the Beveridge Welfare State and modern demographic pressures',
+    content: String.raw`
+<p>To understand why Northern Ireland's Health and Social Care (HSC) system is structured and funded the way it is today, step back to wartime Britain in 1942. Sir William Beveridge published his landmark <strong>Beveridge Report (1942)</strong> proposing a universal "cradle to grave" Welfare State funded through general taxation and National Insurance to defeat <strong>Five Giant Evils</strong>: <em>Want</em> (poverty), <em>Disease</em>, <em>Ignorance</em> (lack of education), <em>Squalor</em> (slum housing) and <em>Idleness</em> (unemployment). Following the NHS Act 1946 in Great Britain and the <strong>Health Services Act (NI) 1948</strong>, healthcare became universal, comprehensive and <strong>free at the point of delivery based on clinical need, not ability to pay</strong>.</p>
 <h4>Why is a system designed in 1948 under acute strain today?</h4>
-<p>Quick check: think of three ways Northern Ireland's population and medical care today differ dramatically from 1948.</p>
 <ul>
-<li><strong>Ageing population and multimorbidity:</strong> people live decades longer (life expectancy rose from ~66 in 1948 to ~80 today), meaning far higher prevalence of dementia, frailty, stroke, COPD and complex social-care packages, while the working-age taxpayer ratio shrinks.</li>
-<li><strong>Medical inflation and rising public expectations:</strong> robotic surgery, biologic cancer/autoimmune drugs, genomic medicine and MRI/PET scanners save lives that were untreatable in 1948, but cost billions.</li>
-<li><strong>Structural hospital duplication and waiting lists:</strong> Northern Ireland's historic patchwork of small local acute hospitals struggled to staff specialist rotas safely.</li>
-</ul>
-<h4>Current Northern Ireland reform policies you must cite</h4>
-<p>Professor Rafael Bengoa's landmark review <strong><em>Systems, Not Structures: Changing Health and Social Care</em> (2016)</strong> and the Department of Health 10-year vision <strong><em>Health and Wellbeing 2026: Delivering Together</em></strong> set the blueprint for modernising NI care: shifting care out of hospital wards into community <strong>Multidisciplinary Teams (MDTs) inside GP Federations</strong>, centralising specialist elective surgery hubs so planned operations are not cancelled every winter, co-producing services with patients, and rolling out the <strong>Integrated Care System NI (ICS NI)</strong> alongside the public-health framework <strong><em>Making Life Better</em></strong>.</p>` +
+<li><strong>Demographic ageing and multimorbidity:</strong> average UK/NI life expectancy rose from ~66 years in 1948 to ~80 years today, with the fastest percentage growth in the <strong>85+ "oldest old"</strong> cohort. Living longer brings complex chronic multimorbidity (dementia alongside heart failure, diabetes and frailty), escalating demand for hospital beds and domiciliary packages while the ratio of working-age taxpayers to pensioners shrinks.</li>
+<li><strong>Medical technology and pharmaceutical inflation:</strong> in 1948 medicine relied largely on basic nursing, penicillin and simple surgery; today biologic immunotherapies, robotic surgery, NICU intensive care, MRI/PET imaging and joint replacements transform survival at massive per-patient cost.</li>
+<li><strong>Rising citizen expectations and workforce shortages:</strong> an informed public rightly expects rapid diagnostics and person-centred choice, while global nursing, medical and social-care vacancies inflate expensive agency staffing bills.</li>
+</ul>` +
     practice(
-      '(a) Name the Five Giant Evils identified by the Beveridge Report (1942). (b) Explain two ways Northern Ireland ageing demographic creates financial and operational pressures on HSC services, linking to the Bengoa (2016) reforms.',
-      '<p>(a) Want, Disease, Ignorance, Squalor and Idleness. (b) First, rapid growth in the over-75 and over-85 cohorts increases chronic multimorbidity (such as dementia alongside heart failure and mobility loss), driving up emergency A&amp;E admissions and delayed hospital discharges ("bed blocking") while patients await domiciliary care packages. Second, escalating demand for state-funded nursing-home placements, Attendance Allowance and community nursing stretches finite Department of Health budgets. Bengoa (2016) and <em>Delivering Together</em> address this by shifting investment upstream into preventative GP-based Multidisciplinary Teams and "Hospital at Home" reablement services to keep older people independent at home.</p>'
+      'Name the Five Giant Evils identified in the Beveridge Report (1942) and explain two reasons why Beveridge\'s original assumption that healthcare spending would fall once a "backlog of disease" was cleared proved mistaken.',
+      '<p><strong>Five Giant Evils:</strong> Want, Disease, Ignorance, Squalor and Idleness. <strong>Two reasons spending rose instead of falling:</strong> First, curing acute infectious killers enabled people to survive into their eighties and nineties, creating a vast new caseload of long-term degenerative conditions (dementia, COPD, osteoarthritis, stroke) requiring decades of ongoing care. Second, continuous medical innovation continually invented expensive new life-prolonging treatments (organ transplants, chemotherapy, stents) that did not exist in 1948, raising both clinical scope and public expectations.</p>'
     )
   },
 
   {
     order: 3,
-    title: 'Northern Ireland HSC governance and key legislation',
-    content: `
-<p>Northern Ireland is unique within the UK because health and social care have been structurally <strong>integrated</strong> since the <strong>Health and Personal Social Services (NI) Order 1972</strong> rather than split between NHS trusts and local councils as in England. Study the up-to-date governance diagram below carefully, especially the <strong>April 2022 closure of the former Health and Social Care Board (HSCB)</strong>!</p>` +
-    figure(
-      'hsc-a23-ni-hsc-architecture.png',
-      'Three-tier governance chart of Northern Ireland Health and Social Care showing Department of Health and SPPG plus PHA at the top, Statutory HSC Trusts, Voluntary/Third Sector and Private/Informal sectors in the middle, and RQIA, PCC and workforce regulators at the bottom.',
-      'Current Northern Ireland HSC governance. Note that since April 2022, commissioning functions formerly held by the HSCB transferred into the Strategic Planning and Performance Group (SPPG) within the Department of Health. Diagram drawn for this course.'
-    ) + `
-<h4>Seven high-yield statutes to match to your pre-release client group</h4>
-<p>In the Unit A2 3 exam, quoting English-only laws (like the Care Act 2014 or Equality Act 2010, which largely does <em>not</em> apply in NI!) loses accuracy marks. Use exact <strong>Northern Ireland legislation</strong>:</p>
+    title: 'Reforming Northern Ireland care: Bengoa (2016) and Delivering Together',
+    content: String.raw`
+<p>Northern Ireland faces the longest elective hospital waiting lists in the UK alongside winter Emergency Department pressures. In exam answers on policy reform, cite Northern Ireland's specific strategic transformation documents rather than generic UK headlines!</p>
+<h4>Key Northern Ireland strategic reform policies</h4>
 <ul>
-<li><strong>Health and Social Care (Reform) Act (NI) 2009</strong> (amended by the <strong>Health and Social Care Act (NI) 2022</strong>): established the modern five geographical HSC Trusts (Belfast, Northern, South Eastern, Southern, Western) + NIAS, the Public Health Agency (PHA) and Patient and Client Council (PCC), with the 2022 Act dissolving the HSCB and transferring planning/commissioning to the Department of Health's <strong>Strategic Planning and Performance Group (SPPG)</strong>.</li>
-<li><strong>Children (NI) Order 1995:</strong> paramountcy principle (child's welfare is paramount), parental responsibility, duty on Trusts to safeguard "children in need" (Article 18, including disabled children!) and investigate significant harm (Article 66).</li>
-<li><strong>Disability Discrimination Act 1995 (DDA)</strong> &amp; <strong>Special Educational Needs and Disability (NI) Order 2005 (SENDO):</strong> prohibits discrimination and mandates <strong>reasonable adjustments</strong> (ramps, accessible formats, auxiliary aids) so disabled users can access services and education.</li>
-<li><strong>Human Rights Act 1998:</strong> incorporates ECHR rights into UK/NI law, notably Article 2 (right to life), Article 3 (freedom from inhuman or degrading treatment in care homes/hospitals), Article 5 (liberty) and Article 8 (respect for private and family life).</li>
-<li><strong>Section 75 of the Northern Ireland Act 1998:</strong> statutory equality duty requiring public authorities (all HSC Trusts!) to promote equality of opportunity across nine categories (age, disability, race, religion, political opinion, sex, marital status, sexual orientation, dependants).</li>
-<li><strong>Carers and Direct Payments Act (NI) 2002:</strong> gives unpaid carers a legal right to an independent <strong>Carer's Assessment</strong> and enables eligible service users/carers to receive cash <strong>Direct Payments</strong> instead of Trust-arranged care so they can employ their own personal assistants flexibly.</li>
-<li><strong>Mental Health (NI) Order 1986</strong> &amp; <strong>Mental Capacity Act (NI) 2016:</strong> governs compulsory detention/assessment when mental disorder poses grave risk, while the pioneering 2016 Act presumes capacity unless proven otherwise, requires Best Interests decisions and introduces Deprivation of Liberty Safeguards (DoLS).</li>
+<li><strong><em>Transforming Your Care</em> (Compton Review, 2011):</strong> first proposed shifting resources from over-reliance on acute hospital beds toward community and home-based care ("home as the hub of care").</li>
+<li><strong>The Bengoa Report — <em>Systems, Not Structures: Changing Health and Social Care</em> (2016):</strong> chaired by international health expert Professor Rafael Bengoa, concluding that Northern Ireland's 1948 hospital configuration was clinically and financially unsustainable and needed radical service reconfiguration rather than Endless bureaucratic renaming.</li>
+<li><strong><em>Health and Wellbeing 2026: Delivering Together</em> (Department of Health, 2016) &amp; <em>Integrated Care System NI (ICS NI)</em>:</strong> the 10-year strategic blueprint implementing Bengoa through four practical shifts: (1) embedding <strong>Primary Care Multidisciplinary Teams</strong> (first-contact physiotherapists, mental health practitioners, social workers and pharmacists) directly inside GP Federations; (2) creating protected <strong>regional elective care / day-case surgical centres</strong> (such as Lagan Valley and Omagh) so winter flu admissions do not cancel hip or cataract operations; (3) scaling up <strong>Hospital at Home / Acute Care at Home</strong> and reablement teams; and (4) <strong>co-production</strong>, designing services in equal partnership with patients and unpaid carers.</li>
 </ul>` +
-    callout('misconception', 'Outdated HSCB trap & Equality Act 2010 trap:', 'older textbooks still say "the Health and Social Care Board (HSCB) commissions care" or cite Britain\'s Equality Act 2010. In NI exams, write "the Department of Health\'s Strategic Planning and Performance Group (SPPG, which replaced the HSCB in 2022)" and cite the Disability Discrimination Act 1995 and Section 75 of the Northern Ireland Act 1998!') +
     checkpoint(
-      'Which Northern Ireland law gives an unpaid family carer the statutory right to their own assessment of support needs AND allows eligible service users to receive funds to arrange their own personal care?',
+      'What was the central strategic recommendation of Professor Rafael Bengoa\'s 2016 review ("Systems, Not Structures") and the Department of Health\'s "Delivering Together" strategy?',
       [
-        { label: 'The Equality Act 2010', correct: false, feedback: 'Not quite. The Equality Act 2010 primarily applies in Great Britain rather than Northern Ireland, and does not govern NI Direct Payments.' },
-        { label: 'The Carers and Direct Payments Act (NI) 2002', correct: true, feedback: 'Exactly right! The Carers and Direct Payments Act (NI) 2002 entitles informal carers to a statutory Carer Assessment and empowers users/carers to take Direct Payments (Self-Directed Support) for flexible, personalised care.' },
-        { label: 'The Food Safety (NI) Order 1991', correct: false, feedback: 'Not quite. The Food Safety (NI) Order 1991 regulates food hygiene rather than social-care Direct Payments.' },
-        { label: 'The Health Services Act (NI) 1948 alone', correct: false, feedback: 'Not quite. Direct Payments and independent Carer Assessments were introduced decades later via the Carers and Direct Payments Act (NI) 2002.' }
+        { label: 'Closing all GP surgeries so every patient attends a local Emergency Department', correct: false, feedback: 'Not quite. Bengoa argued the exact opposite: strengthening primary and community Multidisciplinary Teams so fewer people ever need Emergency Department admission.' },
+        { label: 'Shifting care upstream into GP-based community Multidisciplinary Teams, co-producing care with service users, and separating protected regional elective surgical hubs from acute emergency hospitals', correct: true, feedback: 'Exactly right! Moving preventative care into communities and ring-fencing elective surgical hubs tackles both chronic disease and Northern Ireland\'s waiting lists.' },
+        { label: 'Privatising all five Northern Ireland HSC Trusts', correct: false, feedback: 'Not quite. Both Bengoa and Delivering Together explicitly reaffirmed universal tax-funded care free at the point of need.' },
+        { label: 'Splitting health trusts away from social care councils like England', correct: false, feedback: 'Not quite. Northern Ireland\'s integrated health and social care model is retained and deepened under ICS NI.' }
       ]
     )
   },
 
   {
     order: 4,
-    title: 'Meeting individual needs: statutory, voluntary, private and informal sectors',
-    content: `
-<p>No single sector could meet every Physical, Intellectual, Emotional and Social (PIES) need in Northern Ireland on its own. Instead, Northern Ireland operates a <strong>mixed economy of care</strong> across four interlocking sectors. Examiners frequently ask you to evaluate the contribution, funding and limitations of each sector for your pre-release client group.</p>
-<h4>Comparing the four care sectors</h4>
+    title: 'Northern Ireland HSC governance: DoH, SPPG, PHA and the six HSC Trusts',
+    content: String.raw`
+<p>Unlike England (where NHS Trusts deliver healthcare while local councils deliver social care), Northern Ireland has operated structurally <strong>integrated Health and Social Care</strong> since 1972. Study the current governance hierarchy below, taking special care over the <strong>April 2022 abolition of the former Health and Social Care Board (HSCB)</strong>!</p>` +
+    figure(
+      'hsc-a23-ni-hsc-architecture.png',
+      'Clean 2D governance chart of Northern Ireland Health and Social Care showing Department of Health (including SPPG) and Public Health Agency at top, Statutory HSC Trusts, Voluntary and Private/Informal providers in the middle, and RQIA, PCC and workforce regulators below.',
+      'Figure 3.1: Current Northern Ireland HSC governance structure following the Health and Social Care Act (NI) 2022.'
+    ) + String.raw`
+<h4>Roles of the core statutory bodies</h4>
 <ul>
-<li><strong>Statutory sector (HSC Trusts, GP practices, Education Authority):</strong> funded predominantly through general taxation and National Insurance via the NI block grant. Provides acute emergency and specialist hospital care, statutory child and adult safeguarding, community nursing, allied health therapies and Care Management. <em>Strengths:</em> universal legal entitlement, clinical accountability and free medical care at the point of need. <em>Limitations:</em> severe budgetary deficits, tight eligibility thresholds ("critical and substantial" need) and lengthy waiting lists.</li>
-<li><strong>Voluntary / Community (Third) sector (e.g. Praxis Care, Mencap NI, Age NI, MindWise, Cedar Foundation, Barnardo's NI):</strong> not-for-profit charities funded by a mix of <strong>SPPG/Trust service-level contracts</strong>, National Lottery/philanthropic grants, charity shops and public donations. <em>Strengths:</em> pioneering, flexible, non-stigmatising, strong service-user voice, peer befriending and specialist advocacy gaps statutory clinics miss. <em>Limitations:</em> precarious short-term grant cycles, heavy reliance on volunteers, and uneven geographical ("postcode lottery") availability.</li>
-<li><strong>Private (independent commercial) sector (e.g. private nursing/residential care homes, private domiciliary agencies, private physiotherapy/dentistry, day nurseries):</strong> businesses operating to generate a profit, funded either by HSC Trust commissioned beds/hours or out-of-pocket fees/insurance (means-tested residential care charges apply where capital exceeds statutory limits). <em>Strengths:</em> supplies over 80% of Northern Ireland's residential/nursing beds, faster elective access if self-funding, and consumer choice. <em>Limitations:</em> profit motive can pressure staffing ratios or wage levels, fee increases risk home closures, and self-funded services exclude low-income citizens.</li>
-<li><strong>Informal sector (family, partners, friends, neighbours, faith communities):</strong> unpaid care driven by affection and kinship duty. <em>Strengths:</em> 24/7 continuity, emotional warmth, cultural familiarity and saving the public purse billions annually. <em>Limitations:</em> lack of clinical lifting/nursing training, physical injury, financial hardship and emotional burnout without respite.</li>
+<li><strong>Department of Health (DoH NI):</strong> led by the Health Minister; sets legislation, overall HSC budget allocation and strategic policy. Inside the DoH sits the <strong>Strategic Planning and Performance Group (SPPG)</strong> (which replaced the former HSCB in April 2022 under the <em>Health and Social Care Act (NI) 2022</em>), responsible for planning, commissioning and monitoring services across NI.</li>
+<li><strong>Public Health Agency (PHA):</strong> created under the <em>HSC (Reform) Act (NI) 2009</em>; leads health protection (infectious outbreaks), population screening, immunisation, health-improvement campaigns and tackling inequalities.</li>
+<li><strong>Six statutory HSC Trusts:</strong> five geographical integrated providers — <strong>Belfast</strong>, <strong>Northern</strong>, <strong>South Eastern</strong>, <strong>Southern</strong> and <strong>Western HSC Trusts</strong> (running acute hospitals, community nursing, mental health, social work and care management) — plus the regional <strong>Northern Ireland Ambulance Service (NIAS) HSC Trust</strong>.</li>
 </ul>` +
-    practice(
-      'Using older adults living with dementia as an example, explain how statutory, voluntary, private and informal providers work together in one integrated care package.',
-      '<p>A statutory HSC Trust Memory Clinic psychiatrist and Community Psychiatric Nurse diagnose the dementia and a Trust social worker completes a Single Assessment. The <strong>informal</strong> daughter lives nearby, providing daily breakfast, reassurance and companionship. Through a Trust-funded contract, a <strong>private</strong> domiciliary care agency visits twice daily to assist safely with bathing, continence and blister-pack medication. Twice a week, a <strong>voluntary</strong> Alzheimer Society NI "Singing for the Brain" group and Age NI day service provide cognitive stimulation for the parent and peer support plus a vital break for the daughter.</p>'
-    )
+    callout('misconception', 'Never lose marks on outdated HSCB or GB terminology:', 'do not write "NHS Trusts", "Clinical Commissioning Groups" or say "the HSCB currently commissions care". Write "HSC Trusts" and "the Department of Health\'s Strategic Planning and Performance Group (SPPG, which replaced the HSCB in 2022)".')
   },
 
   {
     order: 5,
-    title: 'Assessing holistic PIES needs and the Care Planning Cycle',
-    content: `
-<p>When a vulnerable individual enters health or social care, staff must never jump straight to a one-size-fits-all solution. Instead, practitioners follow the five-stage <strong>Care Planning Cycle</strong> to assess and meet holistic <strong>Physical, Intellectual, Emotional and Social (PIES)</strong> needs alongside cultural, spiritual and communication preferences.</p>
-<h4>Mapping PIES needs accurately to a client group</h4>
-<p>Pause and practise: suppose your pre-release case study features a 38-year-old adult recovering from a severe spinal cord injury. Can you name one specific need in each PIES domain?</p>
+    title: 'Core Northern Ireland legislation 1: Children Order, DDA, SENDO and Section 75',
+    content: String.raw`
+<p>In Unit A2 3, you are regularly asked to explain how specific legislation protects the rights of your pre-release client group. Remember: Britain's <em>Equality Act 2010</em> and <em>Care Act 2014</em> do <strong>not</strong> apply in Northern Ireland! Master these four foundational NI equality and child statutes first:</p>
 <ul>
-<li><strong>Physical:</strong> pressure-area skin care, neurogenic bladder/bowel management, pain control, wheelchair posture, physiotherapy and accessible wet-room home adaptations.</li>
-<li><strong>Intellectual:</strong> clear accessible information about prognosis and medication, vocational retraining or assistive computer technology to return to remote work.</li>
-<li><strong>Emotional:</strong> psychological adjustment to loss of mobility, grief/body-image counselling, preserving dignity and autonomy during intimate personal care, and empowering self-efficacy.</li>
-<li><strong>Social:</strong> accessible community transport, maintaining partner/parenting roles, peer mentorship via Spinal Injuries Association / Disability Action, and preventing isolation at home.</li>
+<li><strong>Children (NI) Order 1995:</strong> places the <strong>paramountcy principle</strong> (child's welfare is paramount) at the heart of all decisions; defines <strong>Parental Responsibility</strong>; obliges HSC Trusts under <strong>Article 18</strong> to safeguard and provide family/disability support to <em>"children in need"</em> (explicitly including disabled children!) in partnership with parents; and mandates <strong>Article 66</strong> child-protection investigations where significant harm is suspected.</li>
+<li><strong>Disability Discrimination Act 1995 (DDA):</strong> makes it unlawful for clinics, hospitals, employers or shops in Northern Ireland to treat a disabled person less favourably, and requires service providers to make <strong>reasonable adjustments</strong> (wheelchair ramps, accessible toilets, BSL/ISL interpreters, large-print/Easy-Read letters, flexible appointment lengths).</li>
+<li><strong>Special Educational Needs and Disability (NI) Order 2005 (SENDO)</strong> (updated by the <em>SEND Act (NI) 2016</em>): extends disability anti-discrimination and reasonable-adjustment duties into schools, nurseries and further/higher education colleges alongside Education Authority Statements/Personal Learning Plans.</li>
+<li><strong>Section 75 of the Northern Ireland Act 1998:</strong> imposes a binding statutory duty on all public authorities (every HSC Trust, DoH, PHA, Education Authority and council) to screen policies via Equality Impact Assessments and promote equality of opportunity across <strong>nine protected categories</strong>: religious belief, political opinion, racial group, age, marital status, sexual orientation, sex, disability, and persons with or without dependants (vital for unpaid carers!).</li>
+</ul>` +
+    practice(
+      'Explain two concrete "reasonable adjustments" an HSC Trust outpatient clinic must provide under the Disability Discrimination Act 1995 for an adult with a learning disability and dual sensory loss.',
+      '<p>First, under the <em>Disability Discrimination Act 1995</em>, the outpatient clinic must adjust communication formats by sending appointment letters in pictorial <strong>Easy Read</strong> (or large-print/audio), consulting the patient\'s <strong>Hospital Passport</strong>, and booking a double-length appointment slot with an induction hearing loop or specialist communicator so consent is never rushed. Second, environmentally, the clinic can offer the first quiet appointment of the morning away from crowded, bright waiting-room sensory overload and welcome the patient\'s family carer or independent advocate throughout.</p>'
+    )
+  },
+
+  {
+    order: 6,
+    title: 'Core Northern Ireland legislation 2: Human Rights, Mental Health and Capacity Acts',
+    content: String.raw`
+<p>Completing your statutory armoury for Unit A2 3, master the three laws that govern dignity, psychiatric detention and decision-making capacity in vulnerable adults and teenagers:</p>
+<ul>
+<li><strong>Human Rights Act 1998:</strong> incorporates the European Convention on Human Rights directly into Northern Ireland law, requiring every HSC Trust and publicly funded care home to uphold: <strong>Article 2</strong> (right to life — safe suicide/clinical observation), <strong>Article 3</strong> (absolute prohibition of torture or inhuman/degrading treatment — invoked against neglect, uncleaned soiled beds or abusive restraint!), <strong>Article 5</strong> (right to liberty and security — unlawful to lock a dementia resident inside a care home without legal Deprivation of Liberty Safeguards!) and <strong>Article 8</strong> (right to respect for private and family life — confidentiality, knock-before-entering dignity, maintaining spouse/family contact).</li>
+<li><strong>Mental Health (NI) Order 1986:</strong> governs compulsory psychiatric admission for assessment (Article 4) or treatment (Article 12) where a severe mental disorder warrants hospital detention in the interests of the patient's own health/safety or the protection of others, involving a medical recommendation and an <strong>Approved Social Worker (ASW)</strong> to safeguard patient rights, overseen by the Mental Health Review Tribunal.</li>
+<li><strong>Mental Capacity Act (NI) 2016 (Deprivation of Liberty Safeguards commenced 2019):</strong> pioneering statute grounded in five statutory principles: (1) <strong>presume capacity</strong> unless established otherwise; (2) provide all practicable communication support before concluding someone lacks capacity; (3) an <strong>unwise decision does not prove lack of capacity</strong>; (4) any act done for someone lacking capacity must be in their <strong>Best Interests</strong> (consulting past wishes and nominated person); and (5) choose the <strong>least restrictive option</strong>, requiring formal Trust panel authorisation for any <strong>Deprivation of Liberty (DoLS)</strong> such as locked nursing-home doors, continuous 1-to-1 supervision or bed rails.</li>
+</ul>` +
+    checkpoint(
+      'An 82-year-old widower with full mental understanding refuses an elective knee replacement because he prefers managing at home with a walking frame. Under the Mental Capacity Act (NI) 2016, how must the surgical team respond?',
+      [
+        { label: 'Detain him immediately because declining surgery is an unwise medical choice', correct: false, feedback: 'Not quite! A core statutory principle of the Mental Capacity Act (NI) 2016 is that making an apparently unwise decision does NOT mean a person lacks capacity.' },
+        { label: 'Respect his autonomous refusal, because capacity is presumed and adults with capacity have the legal right to decline medical treatment even if clinicians consider the choice unwise', correct: true, feedback: 'Exactly right! Once informed of risks and alternatives, a capacitous adult\'s refusal is legally binding; clinicians support him via community physiotherapy and pain relief instead.' },
+        { label: 'Ask his neighbour to sign the surgical consent form on his behalf', correct: false, feedback: 'Not quite. No relative or neighbour can override the valid refusal of an adult who has mental capacity.' },
+        { label: 'Report him to RQIA for non-compliance', correct: false, feedback: 'Not quite. RQIA regulates care services, never patients exercising informed consent.' }
+      ]
+    )
+  },
+
+  {
+    order: 7,
+    title: 'Mixed economy of care 1: statutory and private commercial sectors',
+    content: String.raw`
+<p>Northern Ireland delivers care through a four-sector <strong>mixed economy of care</strong>. Across Pages 7 and 8, let us evaluate all four sectors in full so you are ready for any 15-mark or 20-mark sector-comparison essay.</p>
+<h4>1. The Statutory Sector (HSC Trusts, GP Practices, Education Authority, NIHE)</h4>
+<ul>
+<li><strong>Funding:</strong> public general taxation and National Insurance via the Northern Ireland Block Grant (mostly free at the point of clinical delivery; means-tested charges apply to residential/nursing accommodation above capital limits).</li>
+<li><strong>Contribution:</strong> delivers 999 ambulance/Emergency Departments, specialist hospital surgery/psychiatry, statutory child and adult protection, Memory Clinics, Allied Health Professionals and Care Management.</li>
+<li><strong>Strengths vs Limitations:</strong> guarantees universal legal rights, comprehensive specialist MDTs and democratic public accountability; however, acute budgetary deficits force strict <strong>eligibility thresholds</strong> (prioritising critical and substantial risk over moderate preventative need), long outpatient waiting lists and bureaucratic inflexibility.</li>
 </ul>
-<h4>The five stages of the Care Planning Cycle</h4>
-<ol>
-<li><strong>Referral:</strong> initiated via self-referral, family carer, GP, hospital discharge team, school SENCo or PSNI into the HSC Trust Gateway / Single Point of Entry.</li>
-<li><strong>Holistic Assessment:</strong> conducted in partnership with the service user and carer using standardised Northern Ireland frameworks (<strong>UNOCINI</strong>, Understanding the Needs of Children in Northern Ireland, for children; the <strong>Northern Ireland Single Assessment Tool, NISAT</strong>, for older people) to avoid repeating their life story to five separate agencies.</li>
-<li><strong>Care Planning:</strong> co-producing a written person-centred plan specifying SMART outcomes, agreed services (or <strong>Self-Directed Support / Direct Payments</strong>), risk management, named <strong>keyworker / care manager</strong>, and crisis contact numbers.</li>
-<li><strong>Implementation:</strong> coordinated delivery of clinical therapies, adaptations and daily care while upholding NISCC core values (privacy, dignity, independence, choice, rights).</li>
-<li><strong>Monitoring and Formal Review:</strong> continuous day-to-day observation by care staff plus scheduled multidisciplinary reviews (for example at 6 weeks and annually, or immediately if hospitalised or if carer health breaks down) so the care plan evolves dynamically.</li>
-</ol>` +
+<h4>2. The Private (Independent Commercial) Sector</h4>
+<ul>
+<li><strong>Funding:</strong> operates as for-profit businesses funded either through <strong>block/spot contracts commissioned by HSC Trusts</strong> (Trusts purchase ~80%+ of all nursing/residential beds and over half of domiciliary care hours from private providers!) OR <strong>private self-funding / health insurance</strong> (private care-home top-ups, private dentistry, optometry, physiotherapy and day nurseries).</li>
+<li><strong>Strengths vs Limitations:</strong> provides indispensable bed and home-care capacity that Trusts do not own themselves, offers rapid elective access and hotel-style room choices for self-funders, and is regulated by the exact same <strong>RQIA</strong> standards as statutory homes; however, the profit/shareholder imperative can squeeze staff pay to minimum wage (driving high staff turnover), energy/wage inflation has caused private home closures, and private-pay clinics widen two-tier inequalities for low-income citizens.</li>
+</ul>` +
+    practice(
+      'Explain why describing private nursing homes in Northern Ireland as "only used by wealthy self-paying pensioners" is factually inaccurate.',
+      '<p>Over 80% of all registered residential and nursing-home beds in Northern Ireland are owned and operated by the independent private sector rather than statutory HSC Trusts. Consequently, the majority of state-supported older adults assessed by a Trust social worker as needing 24-hour nursing care have their placement commissioned and funded (partially or wholly, subject to financial means assessment) by their local HSC Trust inside a private nursing home.</p>'
+    )
+  },
+
+  {
+    order: 8,
+    title: 'Mixed economy of care 2: voluntary/community and informal sectors',
+    content: String.raw`
+<p>Completing the mixed economy of care, evaluate how charities and unpaid relatives sustain daily community living alongside statutory and private providers:</p>
+<h4>3. The Voluntary and Community (Third) Sector</h4>
+<ul>
+<li><strong>Examples &amp; Funding:</strong> registered not-for-profit charities and social enterprises (e.g. <strong>Praxis Care</strong>, <strong>Mencap NI</strong>, <strong>MindWise</strong>, <strong>Action Mental Health</strong>, <strong>Cedar Foundation</strong>, <strong>Age NI</strong>, <strong>Alzheimer's Society NI</strong>, <strong>Barnardo's NI</strong>, <strong>Simon Community</strong>), funded through a hybrid of <strong>SPPG/Trust Service Level Agreements</strong>, National Lottery/philanthropic grants, charity shops and public fundraising.</li>
+<li><strong>Strengths:</strong> agile, innovative and user-led; perceived as warm and non-stigmatising by marginalised users distrustful of statutory authority; fills vital preventative, peer-befriending, supported-living and independent advocacy gaps at good value through volunteer goodwill.</li>
+<li><strong>Limitations:</strong> chronic <strong>funding insecurity</strong> (1-year grant cycles cause staff redundancies and sudden closure of beloved local groups), reliance on volunteer availability, lack of statutory detention/prescribing powers, and uneven urban-versus-rural <strong>"postcode lottery"</strong> coverage.</li>
+</ul>
+<h4>4. The Informal Sector (unpaid family, partners, friends and neighbours)</h4>
+<ul>
+<li><strong>Contribution:</strong> over 220,000 unpaid carers in Northern Ireland provide practical personal care, medication prompting, meal preparation, transport and 24/7 emotional security, saving the NI economy over £5 billion a year!</li>
+<li><strong>Strengths vs Limitations:</strong> unmatched continuity, intimate biographical knowledge, love and cultural familiarity enabling people to stay in their own home; yet informal carers lack clinical nursing/hoisting training and face physical back injury, lost careers/pensions, social isolation and burnout unless backed by statutory respite and voluntary peer groups.</li>
+</ul>` +
+    checkpoint(
+      'Which combination accurately pairs a strength and a limitation of the voluntary (third) sector in Northern Ireland?',
+      [
+        { label: 'Strength: legal power to detain psychiatric patients; Limitation: funded 100% by shareholder dividends', correct: false, feedback: 'Not quite. Statutory detention belongs to HSC Trusts under the 1986 Order, and charities reinvest any surplus rather than paying shareholder dividends.' },
+        { label: 'Strength: flexible, non-stigmatising specialist peer support and advocacy; Limitation: short-term grant insecurity and uneven rural "postcode lottery" availability', correct: true, feedback: 'Exactly right! Voluntary charities excel at agile, trusted community support, yet short-term grants and urban concentration create geographic gaps.' },
+        { label: 'Strength: completely unregulated by any NI law; Limitation: charges every service user £500 per hour', correct: false, feedback: 'Not quite. Regulated voluntary supported-living/care agencies still answer to RQIA/NISCC and provide free or low-cost support.' },
+        { label: 'Strength: employs all GPs and surgeons; Limitation: forbidden from partnering with HSC Trusts', correct: false, feedback: 'Not quite. Trusts and SPPG actively commission voluntary partners every day.' }
+      ]
+    )
+  },
+
+  {
+    order: 9,
+    title: 'Assessing holistic PIES needs across diverse pre-release client groups',
+    content: String.raw`
+<p>In Question 1 of the Unit A2 3 exam, you are frequently asked to identify and explain the specific <strong>Physical, Intellectual, Emotional and Social (PIES)</strong> needs of individuals in your pre-release case study. Vague one-word answers ("food, friends") lose marks — link every PIES domain precisely to the condition and age of the client!</p>
+<h4>How to tailor PIES precision to any client group</h4>
+<ul>
+<li><strong>Physical needs:</strong> disease-specific symptom control, medication administration, mobility/falls prevention, continence and pressure-area skin integrity, dysphagia-safe nutrition/hydration, sensory aids (hearing aids, glasses) and warm, adapted accessible housing.</li>
+<li><strong>Intellectual (cognitive/educational) needs:</strong> cognitive stimulation (reminiscence therapy in dementia; sensory play and Portage/SENCo Individual Education Plans in child disability), accessible health/rights information in Easy Read/Braille/first language, communication aids (Makaton, PECS, eye-gaze AAC) and supported employment or adult college skills.</li>
+<li><strong>Emotional (psychological) needs:</strong> preserving privacy, dignity and autonomy during intimate care, grief/trauma counselling after life-changing diagnosis, freedom from stigma/institutionalisation, secure attachment, positive self-esteem and cultural/spiritual identity respect.</li>
+<li><strong>Social needs:</strong> maintaining partner, parenting and family bonds, peer friendship groups (combating loneliness), accessible community transport to leisure/worship, financial security (PIP/Attendance Allowance) and protection from financial or social exploitation.</li>
+</ul>` +
+    practice(
+      'Map one specific, well-explained need in each of the four PIES domains for a 21-year-old adult with moderate learning disability and epilepsy transitioning from special school to adult life.',
+      '<p><strong>Physical:</strong> consistent anti-epileptic medication management, an up-to-date buccal midazolam seizure rescue plan, annual GP learning-disability health check, and safe bathing supervision (shower rather than unsupervised deep bath). <strong>Intellectual:</strong> further-education life-skills or supported employment coaching (e.g. Cedar Foundation / Mencap employability) using clear visual Easy-Read instructions to keep cognitive skills growing after school ends at 19. <strong>Emotional:</strong> empowering choice and independence over clothing, money and future supported living so they feel valued as an autonomous young adult rather than treated like a perpetual child, buffering transition anxiety. <strong>Social:</strong> structured evening/weekend peer clubs (e.g. Special Olympics NI, Gateway club) and Travel Training so school friendships are not lost into housebound isolation.</p>'
+    )
+  },
+
+  {
+    order: 10,
+    title: 'The five-stage Care Planning Cycle (UNOCINI & NISAT) and barriers 1: geographical and physical',
+    content: String.raw`
+<p>To ensure PIES needs are met systematically rather than piecemeal, Northern Ireland practitioners follow the five-stage <strong>Care Planning Cycle</strong> while dismantling practical barriers to access. Study the cycle and six-barrier matrix below.</p>` +
+    figure(
+      'hsc-a23-care-planning-barriers.png',
+      'Clean 2D textbook diagram showing the 5-stage Care Planning Cycle at top (Referral -> Assessment -> Care Planning -> Implementation -> Monitor & Review) above six barriers to accessing services and their HSC solutions.',
+      'Figure 3.2: The five-stage Care Planning Cycle and overcoming access barriers in Northern Ireland.'
+    ) + String.raw`
+<h4>Mastering the Care Planning Cycle and NI assessment tools</h4>
+<p>Trace all five stages cleanly: (1) <strong>Referral</strong> (self, carer, GP, hospital discharge or school into Trust Gateway); (2) <strong>Holistic Assessment</strong> using Northern Ireland's shared multi-agency frameworks — <strong>UNOCINI</strong> for under-18s and <strong>NISAT (Northern Ireland Single Assessment Tool)</strong> for older people — so families tell their story once; (3) <strong>Care Planning</strong> (co-producing SMART goals, Direct Payments/services, risk plan and named <strong>keyworker / care manager</strong>); (4) <strong>Implementation</strong> (delivering person-centred care upholding NISCC standards); and (5) <strong>Monitoring and Review</strong> (ongoing observation plus formal 6-week and annual MDT reviews).</p>
+<h4>Overcoming barriers Part 1: Geographical and Physical barriers</h4>
+<ul>
+<li><strong>Geographical barriers:</strong> rural dispersion in Fermanagh, Tyrone, north Antrim or south Down means 50-mile round trips to regional centres (Altnagelvin, Craigavon or Belfast) with sparse rural buses. <em>Solutions &amp; evaluation:</em> mobile breast-screening vans, <strong>Rural Community Transport Partnerships (Dial-a-Lift)</strong>, district-nurse home visits and virtual video clinics — though rural broadband blackspots and low digital literacy in over-80s limit telehealth!</li>
+<li><strong>Physical/environmental barriers:</strong> clinic steps, narrow doorways, heavy fire doors, high reception counters and lack of hoists. <em>Solutions &amp; evaluation:</em> <em>DDA 1995</em> ramps, lifts, lowered loops, <strong>Changing Places</strong> hoist-equipped toilets and automatic doors — though historic Victorian clinic buildings face structural constraints.</li>
+</ul>` +
     checkpoint(
       'What is the core purpose of standardised assessment tools in Northern Ireland such as UNOCINI (for children) and NISAT (Single Assessment Tool for older adults)?',
       [
@@ -135,80 +223,19 @@ module.exports = [
   },
 
   {
-    order: 6,
-    title: 'Overcoming barriers to accessing services',
-    content: `
-<p>Having free statutory healthcare on paper means little if a deaf resident cannot understand a telephone triage call, a rural pensioner in west Fermanagh has no bus to Enniskillen, or a new mother hides postnatal depression out of fear social workers will remove her baby. Study the care-planning and six-barriers diagram below.</p>` +
-    figure(
-      'hsc-a23-care-planning-barriers.png',
-      'Top row showing the five-stage Care Planning Cycle from referral to monitor/review; lower six-panel grid mapping geographical, physical, sensory/communication, psychological/stigma, financial and resource/waiting-list barriers alongside practical HSC solutions.',
-      'The Care Planning Cycle and overcoming access barriers in Unit A2 3. Notice how every barrier is paired with concrete legislative and practical adjustments. Diagram drawn for this course.'
-    ) + `
-<h4>Evaluating how effectively barriers are overcome in practice</h4>
-<p>In a high-mark A2 3 question ("Discuss the barriers that [client group] may experience when accessing services and evaluate ways service providers can overcome them"), pair each barrier with a concrete Northern Ireland solution <em>and</em> evaluate its real-world limits:</p>
+    order: 11,
+    title: 'Overcoming barriers to access 2: sensory, language, psychological, cultural and waiting lists',
+    content: String.raw`
+<p>Continuing our barrier analysis, top-band Unit A2 3 essays examine the subtle psychological, communication and systemic barriers that keep vulnerable groups invisible even when a clinic sits across the street:</p>
 <ul>
-<li><strong>Geographical &amp; transport barriers:</strong> rural dispersion in Western/Southern/Northern Trusts means long journeys to regional centres (such as cancer care at Belfast City Hospital or Altnagelvin). <em>Solutions:</em> mobile breast-screening units, community Rural Lift / Disability Action transport, home visits by district nurses, and video/telephone outpatient consultations. <em>Evaluation:</em> telehealth cuts travel, yet older or low-income rural households may lack broadband or digital confidence!</li>
-<li><strong>Physical &amp; environmental barriers:</strong> steps, heavy doors, high reception desks, noisy bright waiting rooms distressing autistic users. <em>Solutions:</em> <em>DDA 1995</em> ramps, lifts, lowered desks, Changing Places toilets, hoists and quiet sensory waiting zones. <em>Evaluation:</em> older listed clinic buildings can only be adapted within "reasonable" structural/cost limits.</li>
-<li><strong>Communication, sensory &amp; language barriers:</strong> medical jargon, sight/hearing loss, learning disability or newcomer languages (Polish, Arabic, Lithuanian, Tetum, Ukrainian). <em>Solutions:</em> <strong>HSC Northern Ireland Health and Social Care Interpreting Service</strong> (24/7 face-to-face and telephone interpreters; never rely on a young child to translate confidential medical news!), BSL/ISL sign-language interpreters, induction loops, Braille, Makaton and Easy-Read hospital passports.</li>
-<li><strong>Psychological, cultural &amp; financial barriers:</strong> mental-health stigma, embarrassment, fear of institutionalisation, gender-matching modesty needs, travel/parking/childcare costs, plus <strong>resource barriers</strong> (NI waiting-list backlogs). <em>Solutions:</em> female-clinician choice, confidential voluntary drop-ins, Hospital Travel Costs Scheme, abolish prescription charges in NI (free since 2010!), and risk-triaged waiting-list validation.</li>
+<li><strong>Communication, sensory and language barriers:</strong> clinical jargon, D/deafness, sight loss, aphasia post-stroke, autism or newcomer languages (Polish, Arabic, Lithuanian, Tetum, Ukrainian, Irish). <em>Solutions:</em> 24/7 free <strong>NI HSC Interpreting Service</strong> (face-to-face or telephone — <em>never</em> use a young child or neighbour to translate confidential diagnoses!), accredited BSL/ISL sign interpreters, T-coil hearing loops, Braille/16pt print, Makaton and Easy-Read <strong>Hospital Passports</strong>.</li>
+<li><strong>Psychological and stigma barriers:</strong> embarrassment over incontinence or mental illness, male stoicism avoiding GPs, fear of dementia diagnosis ("losing my driving licence or independence"), or mothers hiding postnatal distress fearing child removal. <em>Solutions:</em> confidential voluntary drop-ins (Men's Sheds, MindWise, Aware NI), public anti-stigma campaigns (<em>Minding Your Head</em>), empathetic non-judgemental GP consultations and discrete self-referral routes.</li>
+<li><strong>Cultural and financial barriers:</strong> women from conservative faith backgrounds declining cervical/maternity care if only male clinicians are offered; hidden costs of hospital parking, fuel and lost hourly wages. <em>Solutions:</em> Section 75 gender-matched clinician choice, Halal/Kosher hospital catering, <strong>free HSC prescriptions in Northern Ireland (abolished 2010!)</strong>, Hospital Travel Costs Scheme and hospital car-park charging reforms.</li>
+<li><strong>Resource and waiting-list barriers:</strong> Northern Ireland's severe surgical, CAMHS, autism assessment and domiciliary staff backlogs leave users deteriorating while waiting. <em>Solutions:</em> clinical risk triage, Bengoa regional elective hubs, voluntary "waiting-well" support and Direct Payments.</li>
 </ul>` +
     practice(
       'Explain why HSC staff must book an accredited HSC Interpreter rather than asking a 10-year-old bilingual child to translate during their parent mental health or gynaecology appointment.',
-      '<p>Asking a 10-year-old child to translate breaches patient confidentiality and dignity, exposes the child to distressing adult clinical trauma (safeguarding harm), embarrasses the parent into withholding sensitive symptoms (damaging diagnostic accuracy), and risks dangerous mistranslation of complex medication dosages or consent risks because a child lacks clinical vocabulary. Accredited HSC interpreters are bound by confidentiality codes and trained in accurate medical terminology.</p>'
-    )
-  },
-
-  {
-    order: 7,
-    title: 'Roles of practitioners and multidisciplinary teamworking',
-    content: `
-<p>Complex care needs cross professional boundaries. In Unit A2 3, you must know both the <strong>distinct clinical/legal role</strong> of individual practitioners and how they collaborate inside a <strong>Multidisciplinary Team (MDT)</strong> or <strong>Multi-Agency Team</strong> (where HSC staff work alongside PSNI, Education Authority, NI Housing Executive and voluntary charities).</p>
-<h4>Key practitioner roles at a glance</h4>
-<ul>
-<li><strong>General Practitioner (GP):</strong> primary-care gatekeeper; diagnoses acute/chronic illness, prescribes, manages preventive screening and coordinates referrals into secondary/community teams.</li>
-<li><strong>Social Worker:</strong> assesses social, safeguarding and family/carer needs; coordinates Care Management packages, Direct Payments, adult protection and statutory duties under the <em>Children (NI) Order 1995</em> or <em>Mental Health (NI) Order 1986</em> (Approved Social Worker).</li>
-<li><strong>Community / Specialist Nurse (District Nurse, Health Visitor, CPN, Learning Disability Nurse):</strong> district nurses manage complex wound care, syringe drivers, catheter care and medication at home; health visitors lead early-years developmental surveillance (0 to 5); Community Psychiatric Nurses (CPNs) monitor mental state and depot medication in the community.</li>
-<li><strong>Occupational Therapist (OT):</strong> assesses functional Activities of Daily Living (washing, dressing, cooking, transfers) and prescribes assistive equipment (grab rails, raised toilet seats, hoists) and housing adaptations to maximise independence.</li>
-<li><strong>Physiotherapist &amp; Speech and Language Therapist (SLT):</strong> physios restore mobility, strength, balance (falls prevention) and chest clearance; SLTs assess communication disorders (aphasia, stammering, autism AAC) <em>and</em> swallowing safety (<strong>dysphagia</strong> texture-modified diets to prevent aspiration pneumonia!).</li>
-<li><strong>Domiciliary Care Worker / Classroom Assistant / Advocacy Worker:</strong> deliver hands-on daily personal care, educational inclusion and independent representation.</li>
-</ul>
-<h4>Benefits versus barriers in multidisciplinary teamworking</h4>
-<p>Quick check: why do public inquiries into tragedies (such as Victoria Climbié or NI safeguarding reviews) almost always highlight MDT breakdown? While effective MDTs provide <strong>holistic seamless care</strong>, avoid duplicate assessments, pool specialist expertise and share complex safeguarding accountability, real-world MDTs can falter due to: (1) <strong>poor inter-agency communication</strong> and incompatible IT systems (though NI's new <strong>encompass</strong> single digital care record is transforming hospital-to-community sharing!); (2) <strong>role conflict, status hierarchies or role blurring</strong> (assuming someone else followed up a missed visit); (3) <strong>conflicting schedules and staff turnover</strong> delaying case conferences; and (4) <strong>misunderstood confidentiality rules</strong> causing reluctance to share vital risk alerts.</p>` +
-    checkpoint(
-      'A stroke survivor discharged home in the Northern HSC Trust coughs repeatedly whenever drinking thin water and struggles to get in and out of the bath safely. Which TWO allied health practitioners specifically address these two needs?',
-      [
-        { label: 'Speech and Language Therapist (swallowing/dysphagia assessment) and Occupational Therapist (bath transfer aids/home adaptation)', correct: true, feedback: 'Exactly right! Speech and Language Therapists assess both communication and swallowing safety (dysphagia, prescribing thickened fluids if needed), while Occupational Therapists assess daily living tasks and provide bath boards, grab rails or level-access adaptations.' },
-        { label: 'Environmental Health Officer and Dental Hygienist', correct: false, feedback: 'Not quite. Dysphagia swallowing assessments belong to Speech and Language Therapists and safe bathing adaptations belong to Occupational Therapists.' },
-        { label: 'Radiographer and Podiatrist', correct: false, feedback: 'Not quite. While videofluoroscopy uses X-ray, clinical swallowing management is led by SLT and home bathing independence by OT.' },
-        { label: 'Pharmacist and Optometrist', correct: false, feedback: 'Not quite. SLT and OT are the exact MDT specialists for post-stroke dysphagia and home functional adaptations.' }
-      ]
-    )
-  },
-
-  {
-    order: 8,
-    title: 'Quality assurance 1: RQIA, workforce regulators and PCC',
-    content: `
-<p>Vulnerable children, frail nursing-home residents and detained psychiatric patients cannot simply "shop elsewhere" if care is neglectful or abusive. Therefore, CCEA Unit A2 3 places heavy emphasis on <strong>Quality Assurance (QA)</strong>: the external statutory regulators and internal governance systems that uphold safe, compassionate standards.</p>
-<h4>1. Regulation and Quality Improvement Authority (RQIA)</h4>
-<p>Established under the <em>HPSS (Quality, Improvement and Regulation) (NI) Order 2003</em>, <strong>RQIA</strong> is Northern Ireland's independent health and social care regulator. RQIA registers and inspects nursing homes, residential care homes, domiciliary care agencies, children's homes, independent clinics, dental practices and HSC hospital/mental-health wards against Department of Health <strong>Minimum Care Standards</strong> across four domains: Is care <strong>Safe, Effective, Compassionate and Well-led</strong>? Crucially, RQIA conducts <strong>unannounced inspections</strong>, speaks privately with residents, relatives and staff, publishes public inspection reports, and wields legal enforcement teeth: <strong>Quality Improvement Plans (QIPs)</strong>, formal <strong>Failure to Comply Notices</strong>, restrictions on new admissions, prosecution or <strong>urgent cancellation of registration (closing an unsafe home)</strong>. (Note: day nurseries and childminders for under-12s in NI are registered and inspected annually by <strong>HSC Trust Early Years Teams</strong> under the <em>Children (NI) Order 1995</em>!)</p>
-<h4>2. Professional workforce regulators (NISCC, NMC, GMC, HCPC)</h4>
-<p>While RQIA regulates <em>settings and services</em>, professional councils regulate <em>individual practitioners</em>:</p>
-<ul>
-<li><strong>NISCC (Northern Ireland Social Care Council):</strong> compulsory register for social workers, social work students, social care managers, domiciliary and residential social care workers. Enforces the <strong>Standards of Conduct and Practice</strong>, mandatory AccessNI vetting, post-registration training/learning (PRTL) and Fitness to Practise hearings.</li>
-<li><strong>NMC (Nursing and Midwifery Council):</strong> enforces <em>The Code</em> and 3-yearly <strong>revalidation</strong> for nurses and midwives.</li>
-<li><strong>GMC (General Medical Council)</strong> for doctors, and <strong>HCPC (Health and Care Professions Council)</strong> for OTs, physiotherapists, SLTs, dietitians, paramedics and practitioner psychologists.</li>
-</ul>
-<h4>3. Patient and Client Council (PCC)</h4>
-<p>Created by the 2009 Reform Act, the <strong>Patient and Client Council</strong> provides an independent public voice in HSC policy, conducts patient-experience research and offers free, confidential <strong>independent complaints advocacy</strong> to help users challenge poor care (escalating unresolved complaints to the <strong>NI Public Services Ombudsman, NIPSO</strong>). Remember: PCC advocates and advises; it has <em>no</em> inspection or closure powers!</p>` +
-    checkpoint(
-      'During an unannounced visit to a private nursing home in Belfast, inspectors uncover unsafe medicine storage and falsified night-check charts. Which body conducted the inspection and holds legal power to issue a Failure to Comply Notice, and which body can strike the registered social care manager off the workforce register?',
-      [
-        { label: 'Patient and Client Council (facility notice) and RQIA (striking off staff)', correct: false, feedback: 'Not quite. The Patient and Client Council has no inspection or enforcement powers; RQIA inspects facilities and NISCC/NMC regulate individual staff.' },
-        { label: 'RQIA (facility inspection and Failure to Comply Notice) and NISCC or NMC (individual manager Fitness to Practise removal)', correct: true, feedback: 'Exactly right! RQIA regulates and enforces standards on the registered care home itself, while NISCC (for a social care manager) or NMC (for a nurse manager) investigates individual Fitness to Practise and can remove them from the register.' },
-        { label: 'NISRA (facility notice) and Public Health Agency (striking off staff)', correct: false, feedback: 'Not quite. NISRA produces statistics and PHA leads public health/screening; RQIA and NISCC/NMC handle facility and workforce regulation.' },
-        { label: 'Education Authority and CCEA', correct: false, feedback: 'Not quite. RQIA and NISCC/NMC are the statutory care regulators in Northern Ireland.' }
-      ]
+      '<p>Asking a 10-year-old child to translate breaches patient confidentiality and dignity, exposes the child to distressing adult clinical trauma (safeguarding harm), embarrasses the parent into withholding sensitive symptoms (damaging diagnostic accuracy), and risks dangerous mistranslation of complex medication dosages or surgical consent risks because a child lacks clinical vocabulary. Accredited HSC interpreters are bound by professional confidentiality codes and trained in accurate medical terminology.</p>'
     )
   }
 ];
