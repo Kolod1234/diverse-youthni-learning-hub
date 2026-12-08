@@ -9,7 +9,7 @@ module.exports = [
   {
     order: 9,
     title: 'Safeguarding legislation and balancing family autonomy with protection',
-    content: `
+    content: String.raw`
 <p>Across every section of Unit A2 5 runs a delicate ethical and legal balance: respecting a family's right to privacy and self-determination (<em>Human Rights Act 1998</em> Article 8: right to respect for private and family life) while intervening decisively whenever a child or adult at risk faces significant harm.</p>
 <h4>Core Northern Ireland family and safeguarding statutes</h4>
 <ul>
@@ -26,7 +26,7 @@ module.exports = [
   {
     order: 10,
     title: 'Cultural diversity, anti-discriminatory practice and newcomer families in NI',
-    content: `
+    content: String.raw`
 <p>Northern Ireland's family landscape has grown markedly more diverse over the past two decades: alongside historic Protestant, Catholic and Irish Traveller communities live growing Polish, Lithuanian, Romanian, Filipino, Indian, Syrian, Ukrainian, Arabic-speaking and East Timorese families, as well as LGBTQ+ parents and multi-faith households. High-band A2 5 portfolios show how services adapt with genuine <strong>cultural competence</strong> under <strong>Section 75 of the Northern Ireland Act 1998</strong> and the <strong>Race Relations (NI) Order 1997</strong>.</p>
 <h4>Challenges faced by ethnic-minority, refugee and newcomer families</h4>
 <ul>
@@ -49,7 +49,7 @@ module.exports = [
   {
     order: 11,
     title: 'Evaluating family support: integration, gaps and protective resilience',
-    content: `
+    content: String.raw`
 <p>When writing evaluative conclusions in Unit A2 5, avoid presenting statutory or voluntary services as magic wands. Weigh both what works brilliantly in Northern Ireland and where families still fall through cracks:</p>
 <h4>Systemic barriers and service gaps in Northern Ireland</h4>
 <ul>
@@ -68,7 +68,7 @@ module.exports = [
   {
     order: 12,
     title: 'Applied Northern Ireland case study: the Gallagher-Kowalski blended family',
-    content: `
+    content: String.raw`
 <p>Read the rich multi-layered Northern Ireland family scenario below and practise linking family structure, vulnerable members' PIES needs, carer strain and multi-agency support.</p>` +
     callout('case', 'Family case brief: Sinead, Tomasz, Leo and Grandad Pat (original scenario).', 'Sinead (aged 37, part-time retail assistant in Antrim) recently married Tomasz (aged 40, warehouse shift worker originally from Gdansk), forming a reconstituted household with Sinead son Leo (aged 7, diagnosed with autism and sensory processing difficulties) and Tomasz daughter Maja (aged 12, who visits alternate weekends). Six months ago, Sinead widowed father Pat (aged 79) moved into their downstairs dining room after a mild stroke left him with left-sided weakness and low mood. Household energy and food bills have climbed sharply, Leo becomes overwhelmed when Maja visits and routines change, and Sinead broke down in tears at her GP surgery saying she feels pulled in four directions at once.') + `
 <p>Pause and map out Sinead's family system before reading the model analysis:</p>
@@ -91,7 +91,7 @@ module.exports = [
   {
     order: 13,
     title: 'Annotated top-band portfolio extract: family issues and multi-sector evaluation',
-    content: `
+    content: String.raw`
 <p>Study the model Band 4 portfolio extract below demonstrating critical sociological and multi-agency analysis for Unit A2 5.</p>` +
     callout('task', 'Portfolio writing focus (Unit A2 5 Band 4):', 'Analyse how domestic abuse impacts family functioning and vulnerable children, and evaluate statutory and voluntary responses in Northern Ireland.') + `
 <h4>Model Level 4 portfolio extract</h4>
@@ -111,7 +111,7 @@ module.exports = [
   {
     order: 14,
     title: 'Unit A2 5 practice questions with model guidance',
-    content: `
+    content: String.raw`
 <p>Draft thorough responses to all three Unit A2 5 tasks below before expanding the model answers.</p>
 <h4>Task 1: Demographic drivers of family change (AO1 + AO2)</h4>
 <p>Explain four socio-economic, legal or demographic factors that have changed family structures and roles in Northern Ireland since the 1970s.</p>` +
@@ -127,7 +127,7 @@ module.exports = [
   {
     order: 15,
     title: 'Retrieval recap and bridge to Unit A2 6',
-    content: `
+    content: String.raw`
 <p>You have completed all four specification pillars of Unit A2 5 (Supporting the Family). Test your active recall on the ten questions below before moving to the Double Award option units.</p>
 <h4>10-point active recall check</h4>
 <p>(a) Distinguish a reconstituted family from a beanpole family. (b) Contrast Functionalist (Parsons) and Feminist (Oakley) views of traditional gender roles in the family. (c) What are the five types of family diversity identified by Rapoport and Rapoport (1982)? (d) Define the "sandwich generation". (e) Match DLA, PIP and Attendance Allowance to their exact age groups in Northern Ireland. (f) What is the purpose of Northern Ireland's 29 Family Support Hubs on the Hardiker Model? (g) Which 2021 Northern Ireland Act criminalised coercive and controlling behaviour and added a child-exposure aggravator? (h) What does Operation Encompass do after PSNI attend a domestic incident? (i) Define "parentification" in the context of the <em>Hidden Harm</em> strategy. (j) Explain Stroebe and Schut's Dual Process Model of bereavement.</p>` +

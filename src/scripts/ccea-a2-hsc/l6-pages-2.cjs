@@ -9,7 +9,7 @@ module.exports = [
   {
     order: 9,
     title: 'Applying perspectives to depression, phobias, aggression and eating disorders',
-    content: `
+    content: String.raw`
 <p>In the Unit A2 6 exam hall, CCEA never asks you to write out textbook notes in a vacuum: every question names a specific human behaviour (such as depression, phobia, aggression, stress, eating disorder or addiction) in a realistic health, social care or early years setting. Let us practise switching cleanly across perspectives on the same behaviour!</p>
 <h4>Rapid multi-perspective application matrix</h4>
 <ul>
@@ -32,7 +32,7 @@ module.exports = [
   {
     order: 10,
     title: 'Socio-economic, environmental and life-event influences on behaviour',
-    content: `
+    content: String.raw`
 <p>Psychological mechanisms never operate in an airtight laboratory: poverty, unemployment, damp overcrowded flats, bereavement and supportive friendships powerfully shape mental health and behaviour. Study the socio-economic factors and Level 4 QWC essay blueprint below.</p>` +
     figure(
       'hsc-a26-socioeconomic-biopsychosocial.png',
@@ -54,7 +54,7 @@ module.exports = [
   {
     order: 11,
     title: 'Evaluating perspectives: determinism, reductionism and biopsychosocial synthesis',
-    content: `
+    content: String.raw`
 <p>To unlock the top mark band (Level 4) in 15-mark and 18-mark Unit A2 6 essays, move beyond listing simple pros and cons by using three synoptic A-Level philosophical debates:</p>
 <h4>1. Free will versus Determinism</h4>
 <ul>
@@ -80,7 +80,7 @@ module.exports = [
   {
     order: 12,
     title: 'Applied Northern Ireland exam scenario: Niamh postnatal depression and social anxiety',
-    content: `
+    content: String.raw`
 <p>Practise dissecting an exam-style clinical stem just as you will in the Unit A2 6 paper.</p>` +
     callout('case', 'Exam stem: Niamh (original scenario).', 'Niamh (aged 23) lives in a fourth-floor flat in Belfast after losing her zero-hours hospitality job late in pregnancy. Four months after giving birth to her baby daughter, Niamh feels exhausted, tearful and hopeless. Her own mother was hyper-critical throughout Niamh childhood, praising her only when she kept the house spotless and never complained. When Niamh tried attending a local baby group last month, her baby cried loudly for ten minutes; Niamh blushed, felt every mother in the hall was judging her as an unfit parent, rushed out, felt instant relief outside, and now refuses to leave her flat. Her Health Visitor screens her and liaises with her GP.') + `
 <p>Pause and spot how <em>four</em> different Unit A2 6 perspectives unlock specific clues in Niamh's story:</p>
@@ -99,7 +99,7 @@ module.exports = [
   {
     order: 13,
     title: 'Original 18-mark QWC assessment task with annotated Level 4 model response',
-    content: `
+    content: String.raw`
 <p>Extended 15-mark and 18-mark essays carry the highest tariff on the Unit A2 6 paper. Study the complete original 18-mark question and Level 4 model response below, paying attention to paragraph balance and specialist vocabulary.</p>` +
     callout('task', 'Original exam-style task (18 marks, QWC):', 'Tomas (aged 34) developed a severe fear of dogs after being bitten while delivering post six months ago, and now refuses to leave his house on foot, risking losing his job. Explain how the behaviourist perspective accounts for Tomas phobia, and critically evaluate the use of systematic desensitisation to treat him. [18]') + `
 <h4>Annotated Level 4 model response</h4>
@@ -121,7 +121,7 @@ module.exports = [
   {
     order: 14,
     title: 'Exam practice questions with Band 4 mark-scheme guidance',
-    content: `
+    content: String.raw`
 <p>Test your exam readiness across three contrasting Unit A2 6 questions before opening the reveal boxes.</p>
 <h4>Question 1 (10 marks AO1 + AO2)</h4>
 <p>Explain how two socio-economic factors (unemployment and overcrowded housing) could negatively affect the behaviour and mental health of a lone father of three children. [10]</p>` +
@@ -137,7 +137,7 @@ module.exports = [
   {
     order: 15,
     title: 'Retrieval recap and bridge to Unit A2 7',
-    content: `
+    content: String.raw`
 <p>You have mastered all five perspectives, clinical therapies and socio-economic applications in CCEA Unit A2 6 (Understanding Human Behaviour). Check all ten exam retrieval questions below before moving to our seventh and final A2 unit.</p>
 <h4>10-point active recall check</h4>
 <p>(a) Name the three components of personality in Freud's psychodynamic theory and the principle governing each. (b) Distinguish positive reinforcement, negative reinforcement and punishment in Skinner's operant conditioning. (c) List Bandura's four mediational processes in Social Learning Theory. (d) Name the three corners of Aaron Beck's Negative Cognitive Triad. (e) What do A, B, C, D and E stand for in Albert Ellis's REBT model? (f) State Maslow's five tiers of need from base to apex, and Rogers' three core conditions for person-centred counselling. (g) How does Stephenson/Rogers' Q-sort measure congruence? (h) List the three stages of Hans Selye's General Adaptation Syndrome and the hormone driving chronic exhaustion. (i) Outline the three clinical steps of Wolpe's systematic desensitisation. (j) Name Jahoda's (1982) five latent psychological functions of employment.</p>` +

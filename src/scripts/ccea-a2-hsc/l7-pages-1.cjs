@@ -8,7 +8,7 @@ module.exports = [
   {
     order: 1,
     title: 'Welcome to Unit A2 7: exam structure and the science of human nutrition',
-    content: `
+    content: String.raw`
 <p>Every cell membrane, hormone, antibody and heartbeat in the human body is built and fuelled from the food and fluid we consume. Yet nutrition in health, social care and early years settings is never purely biochemical: a nursing-home chef pureeing fortified meals for a resident with post-stroke dysphagia, a Health Visitor advising a new mother on 6-month iron-rich weaning, and a school kitchen protecting a pupil with peanut anaphylaxis all rely on clinical nutritional science.</p>
 <h4>Qualification route and 2-hour external exam format</h4>
 <p>In CCEA GCE Health and Social Care, <strong>Unit A2 7 (Human Nutrition and Health)</strong> is the second <strong>Double Award 2-hour external examination option</strong> (candidates take either A2 6 or A2 7 alongside compulsory A2 3 and portfolios A2 1, A2 2, A2 4 and A2 5). Across structured data/case questions and extended 15-mark and 18-mark QWC essays, CCEA tests six connected specification pillars:</p>
@@ -34,7 +34,7 @@ module.exports = [
   {
     order: 2,
     title: 'Macronutrients: proteins, carbohydrates, NSP fibre and lipids',
-    content: `
+    content: String.raw`
 <p><strong>Macronutrients</strong> are nutrients required by the body in gram quantities daily to supply metabolic energy and structural tissue growth. Memorise their exact energy yields alongside their biochemical subtypes: <strong>carbohydrate supplies $16\text{ kJ/g}$ ($3.75\text{ to }4\text{ kcal/g}$)</strong>, <strong>protein supplies $17\text{ kJ/g}$ ($4\text{ kcal/g}$)</strong>, and <strong>fat (lipids) supplies $37\text{ kJ/g}$ ($9\text{ kcal/g}$, more than double!)</strong>.</p>
 <h4>1. Proteins: amino acids, HBV vs LBV and complementation</h4>
 <p>Proteins are polymers of 20 <strong>amino acids</strong> required for cellular growth and tissue repair (vital in infancy, childhood, pregnancy, surgery/pressure-ulcer healing), synthesising enzymes, peptide hormones (insulin, thyroxine), antibodies and haemoglobin, plus secondary energy if carbohydrate/fat is scarce. Eight amino acids in adults (ten in infants: adding histidine and arginine) are <strong>indispensable (essential)</strong> because the human liver cannot synthesise them:</p>
@@ -59,7 +59,7 @@ module.exports = [
   {
     order: 3,
     title: 'Micronutrients and hydration: fat-soluble vitamins, water-soluble vitamins and minerals',
-    content: `
+    content: String.raw`
 <p><strong>Micronutrients</strong> (vitamins and minerals) yield <strong>zero kilojoules of energy</strong> themselves, yet without milligram or microgram amounts daily, enzyme pathways, bone mineralisation, red blood cell formation and nerve transmission fail. Keep fat-soluble and water-soluble vitamins clearly separated!</p>
 <h4>1. Fat-soluble vitamins (A, D, E, K: stored in liver/adipose; excess can be toxic!)</h4>
 <ul>
@@ -95,7 +95,7 @@ module.exports = [
   {
     order: 4,
     title: 'Dietary Reference Values (DRVs), Energy Balance and the Eatwell Guide',
-    content: `
+    content: String.raw`
 <p>How do dietitians judge whether a school menu or nursing-home cycle supplies enough nutrients without causing obesity? They use UK <strong>Dietary Reference Values (DRVs)</strong> alongside the <strong>Eatwell Guide</strong> and energy-balance equations. Study the normal distribution curve and synergy panels below carefully.</p>` +
     figure(
       'hsc-a27-nutrients-drv-energy.png',
@@ -103,10 +103,10 @@ module.exports = [
       'Dietary Reference Values (LRNI, EAR, RNI) and energy balance in CCEA Unit A2 7. Notice why energy uses EAR whereas protein, vitamins and minerals use RNI. Diagram drawn for this course.'
     ) + `
 <h4>Why do we use EAR for calories, but RNI for vitamins, minerals and protein?</h4>
-<p>Pause and think through a brilliant exam question! Look at the green $+2\text{ SD}$ line (<strong>RNI</strong>, meeting $97.5\\%$ of healthy people) versus the amber midpoint (<strong>EAR</strong>, meeting $50\\%$ of people):</p>
+<p>Pause and think through a brilliant exam question! Look at the green $+2\text{ SD}$ line (<strong>RNI</strong>, meeting $97.5\%$ of healthy people) versus the amber midpoint (<strong>EAR</strong>, meeting $50\%$ of people):</p>
 <ul>
-<li>If the government told everyone to eat the $+2\text{ SD}$ (97.5th percentile) amount of <strong>calories/energy</strong>, $97.5\\%$ of the population would consume <em>more energy than they burn</em> every single day, triggering an epidemic of positive energy balance and obesity! Therefore, <strong>energy recommendations always use the EAR</strong>.</li>
-<li>Conversely, for <strong>protein, vitamins and minerals</strong>, consuming slightly above your personal minimum up to the 97.5th percentile causes zero weight gain and protects nearly everyone from deficiency; therefore, <strong>micronutrients and protein use the RNI</strong> (while habitual intake below the <strong>LRNI</strong>, $2.5\\%$, signals severe deficiency risk, and <strong>Safe Intake</strong> is used where insufficient data exists for an RNI).</li>
+<li>If the government told everyone to eat the $+2\text{ SD}$ (97.5th percentile) amount of <strong>calories/energy</strong>, $97.5\%$ of the population would consume <em>more energy than they burn</em> every single day, triggering an epidemic of positive energy balance and obesity! Therefore, <strong>energy recommendations always use the EAR</strong>.</li>
+<li>Conversely, for <strong>protein, vitamins and minerals</strong>, consuming slightly above your personal minimum up to the 97.5th percentile causes zero weight gain and protects nearly everyone from deficiency; therefore, <strong>micronutrients and protein use the RNI</strong> (while habitual intake below the <strong>LRNI</strong>, $2.5\%$, signals severe deficiency risk, and <strong>Safe Intake</strong> is used where insufficient data exists for an RNI).</li>
 </ul>
 <h4>Factors affecting Basal Metabolic Rate (BMR) and Physical Activity Level (PAL)</h4>
 <p>$\text{Total Daily Energy Expenditure} = \text{BMR} \times \text{PAL}$. Explain why two people need different daily kilojoules: <strong>BMR is higher</strong> in larger body surface/lean muscle mass (males average higher muscle-to-fat ratio than females), rapid child/adolescent growth, pregnancy/lactation, fever (rises ~13% per $1^\circ\text{C}$!), cold climates and hyperthyroidism; <strong>BMR falls</strong> with ageing (loss of lean muscle / sarcopenia) and starvation adaptation. <strong>PAL</strong> scales from ~$1.2$ (bedbound patient) to $1.4$ (sedentary desk worker) up to $1.9\text{ to }2.2$ (heavy manual labourer or endurance athlete).</p>` +
@@ -124,7 +124,7 @@ module.exports = [
   {
     order: 5,
     title: 'Nutritional needs across the life cycle 1: pre-conception to childhood',
-    content: `
+    content: String.raw`
 <p>Nutritional needs shift dramatically from conception to school age. Memorise the exact physiological reasons and food safety exclusions at each early stage:</p>
 <h4>1. Pre-conception, Pregnancy and Lactation (Breastfeeding)</h4>
 <ul>
@@ -146,7 +146,7 @@ module.exports = [
   {
     order: 6,
     title: 'Nutritional needs across the life cycle 2: adolescence, adulthood and older age',
-    content: `
+    content: String.raw`
 <p>Continuing along the human lifespan, study the top life-stage summary and lower clinical distinctions diagram below.</p>` +
     figure(
       'hsc-a27-lifestage-disorders.png',
@@ -156,7 +156,7 @@ module.exports = [
 <h4>3. Adolescence (11 to 18 years) and Adulthood (19 to 64 years)</h4>
 <ul>
 <li><strong>Adolescence:</strong> second fastest growth spurt after infancy! High energy (EAR peaks, especially active teenage boys), HBV/complemented protein for muscle/organ growth, <strong>calcium ($1000\text{ mg}$ boys / $800\text{ mg}$ girls) + Vitamin D</strong> to lay down peak bone mass before epiphyseal plates close, and <strong>iron ($14.8\text{ mg/day}$ RNI for menstruating girls</strong> vs $11.3\text{ mg}$ boys) + Vitamin C to replace monthly menstrual blood loss and prevent anaemia-induced exam fatigue. Note behavioural hazards: skipping breakfast, meal-deal crisps/fizzy drinks, peer snacking and body-image fad dieting.</li>
-<li><strong>Adulthood:</strong> growth ceases, so priority shifts to maintaining healthy BMI ($18.5\text{ to }24.9\text{ kg/m}^2$) and preventing chronic disease (cutting saturated fat $<11\\%$, salt $<6\text{ g}$, free sugars $<5\\%$; boosting fibre to $30\text{ g}$;menstruating women continue needing $14.8\text{ mg/day}$ iron until menopause, dropping to $8.7\text{ mg/day}$ post-menopause, while perimenopausal oestrogen drop accelerates bone calcium loss).</li>
+<li><strong>Adulthood:</strong> growth ceases, so priority shifts to maintaining healthy BMI ($18.5\text{ to }24.9\text{ kg/m}^2$) and preventing chronic disease (cutting saturated fat $<11\%$, salt $<6\text{ g}$, free sugars $<5\%$; boosting fibre to $30\text{ g}$;menstruating women continue needing $14.8\text{ mg/day}$ iron until menopause, dropping to $8.7\text{ mg/day}$ post-menopause, while perimenopausal oestrogen drop accelerates bone calcium loss).</li>
 </ul>
 <h4>4. Older Adults (65+ and frail care-home residents)</h4>
 <p>As lean skeletal muscle declines with age (<strong>sarcopenia</strong>) and physical activity often slows, <strong>BMR and total energy needs fall</strong>, yet vitamin, mineral and protein needs stay just as high (or higher!). Older adults therefore need <strong>nutrient-dense</strong> food rather than empty calories: <strong>Vitamin D ($10\text{ }\mu\text{g/day}$ supplement) + calcium</strong> to slow osteoporosis and hip fractures (especially housebound nursing-home residents lacking sunlight); <strong>HBV protein</strong> to preserve muscle mass and heal pressure sores; <strong>Vitamin $B_{12}$ &amp; folate</strong> (gastric acid/intrinsic factor drops with age); <strong>insoluble NSP fibre + 6 to 8 glasses of fluid</strong> to prevent constipation and dehydration confusion (note thirst sensation blunts in old age!). Watch physical/social risk factors for elder undernutrition (screened in hospitals/care homes via the <strong>Malnutrition Universal Screening Tool, MUST</strong>): ill-fitting dentures, dysphagia, arthritis making chopping/opening tins painful, widowhood loneliness ("tea-and-toast syndrome"), dementia forgetting meals and pension poverty.</p>` +
@@ -174,7 +174,7 @@ module.exports = [
   {
     order: 7,
     title: 'Diet-related physiological disorders: obesity, Type 2 diabetes, CVD, osteoporosis, anaemia and dental caries',
-    content: `
+    content: String.raw`
 <p>Ensure you can link each major diet-related disorder in the Unit A2 7 specification to its exact dietary cause, physiological pathology and nutritional management:</p>
 <ul>
 <li><strong>Overweight and Obesity ($\text{BMI} = \text{mass (kg)} / [\text{height (m)}]^2$; overweight $25\text{ to }29.9$, obese $\ge 30$):</strong> caused by chronic <strong>positive energy balance</strong> (high-fat $37\text{ kJ/g}$ takeaways, sugary drinks, oversized portions + sedentary PAL, compounded by shift work/poverty). Visceral abdominal fat increases insulin resistance, Type 2 diabetes, hypertension, CHD, stroke, osteoarthritis of knees/hips, sleep apnoea, gallstones and endometrial/bowel cancers.</li>
@@ -192,7 +192,7 @@ module.exports = [
   {
     order: 8,
     title: 'Adverse food reactions and eating disorders: allergies, coeliac, lactose intolerance, anorexia and bulimia',
-    content: `
+    content: String.raw`
 <p>Examiners love testing whether you can distinguish immune allergies, autoimmune coeliac disease and enzymatic intolerances on one hand, and anorexia nervosa versus bulimia nervosa on the other. Nail every clinical distinction cleanly!</p>
 <h4>1. IgE Food Allergy versus Coeliac Disease versus Lactose Intolerance</h4>
 <ul>

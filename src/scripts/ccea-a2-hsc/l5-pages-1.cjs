@@ -8,7 +8,7 @@ module.exports = [
   {
     order: 1,
     title: 'Welcome to Unit A2 5: families, change and portfolio assessment',
-    content: `
+    content: String.raw`
 <p>Walk down a single street in Lisburn or Derry today and you will pass households that look very different from one another: a married couple raising two school-age children, a lone father juggling shift work and nursery pick-ups, a blended step-family sharing alternate weekends, two mothers raising an adopted toddler, and a sixty-two-year-old daughter caring for both her ninety-year-old mother with vascular dementia and her baby grandson. Despite all rapid social change, the family remains the primary frontline provider of physical, emotional and social care in Northern Ireland.</p>
 <h4>Assessment route and CCEA Unit A2 5 structure</h4>
 <p>Pause and check how Unit A2 5 fits into your qualification. Like Units A2 1, A2 2 and A2 4, <strong>Unit A2 5 (Supporting the Family)</strong> is an <strong>internally assessed portfolio</strong> marked by your teacher and moderated by CCEA (optional for Single Award; compulsory for Double Award). In your portfolio, you often combine secondary research with case-study/interview investigation across four core specification areas:</p>
@@ -32,7 +32,7 @@ module.exports = [
   {
     order: 2,
     title: 'Contemporary family structures and sociological perspectives',
-    content: `
+    content: String.raw`
 <p>Before analysing how services support families, you must define key family types accurately and understand how sociologists interpret family change. Study the contemporary family structures and six drivers diagram below.</p>` +
     figure(
       'hsc-a25-family-structures.png',
@@ -58,7 +58,7 @@ module.exports = [
   {
     order: 3,
     title: 'How families meet the holistic needs of vulnerable members',
-    content: `
+    content: String.raw`
 <p>Every family goes through life-course transitions where at least one member is particularly vulnerable and dependent on relatives for daily care: a newborn infant, a child with severe autism or cerebral palsy, a working-age partner diagnosed with multiple sclerosis or severe depression, or an ageing parent developing frailty or Alzheimer's disease.</p>
 <h4>Meeting PIES needs inside the home</h4>
 <p>In your A2 5 portfolio, map explicitly how family members meet each domain of need for your chosen vulnerable group:</p>
@@ -84,7 +84,7 @@ module.exports = [
   {
     order: 4,
     title: 'Statutory HSC services and state financial support for families',
-    content: `
+    content: String.raw`
 <p>When family capacity is stretched by disability, illness, infancy or poverty, Northern Ireland's statutory sector steps in through two complementary arms: <strong>practical/clinical HSC Trust services</strong> and <strong>Department for Communities (DfC) social security benefits</strong>. Study the three-sector overview below.</p>` +
     figure(
       'hsc-a25-vulnerable-support-tiers.png',
@@ -115,7 +115,7 @@ module.exports = [
   {
     order: 5,
     title: 'Voluntary, community and private support for families',
-    content: `
+    content: String.raw`
 <p>Why do many stressed parents or overwhelmed carers pick up the phone to a voluntary charity weeks before they ever feel comfortable speaking to a statutory social worker? Because families facing hardship sometimes fear that admitting struggle to "the Trust" will see them judged as unfit parents. Voluntary and community organisations bridge that trust gap.</p>
 <h4>High-yield Northern Ireland voluntary family organisations</h4>
 <ul>
@@ -134,7 +134,7 @@ module.exports = [
   {
     order: 6,
     title: 'Significant family issues 1: poverty, debt, unemployment and poor housing',
-    content: `
+    content: String.raw`
 <p>In the final major section of Unit A2 5, you examine how significant socio-economic and interpersonal issues affect family stability and vulnerable members. Let us examine all four major issue clusters across Pages 6, 7 and 8, guided by the pathway diagram below.</p>` +
     figure(
       'hsc-a25-family-issues-impact.png',
@@ -163,7 +163,7 @@ module.exports = [
   {
     order: 7,
     title: 'Significant family issues 2: domestic abuse and parental substance misuse',
-    content: `
+    content: String.raw`
 <p>Two of the highest-risk safeguarding pressures encountered by Northern Ireland social workers, health visitors and teachers are <strong>domestic abuse</strong> and <strong>parental alcohol or drug misuse</strong>.</p>
 <h4>1. Domestic abuse and Northern Ireland's 2021 landmark law</h4>
 <p>Domestic abuse is far wider than physical assault: it encompasses physical, sexual, emotional/psychological, digital/stalking and <strong>economic/financial abuse</strong> (controlling bank cards, sabotaging employment). Crucially, cite the <strong>Domestic Abuse and Civil Proceedings Act (NI) 2021</strong>, which made <strong>coercive and controlling behaviour</strong> (isolating a partner from family, monitoring phones, humiliation, threats) a specific criminal offence in Northern Ireland carrying up to 14 years' imprisonment, and introduced statutory aggravation where a child under 18 sees, hears or is present during abuse!</p>
@@ -182,7 +182,7 @@ module.exports = [
   {
     order: 8,
     title: 'Significant family issues 3: family breakdown, chronic illness and bereavement',
-    content: `
+    content: String.raw`
 <p>Rounding out Section 4 of Unit A2 5, let us examine how relationship breakdown, serious family diagnosis and bereavement reshape family roles, and why outcomes vary widely depending on how transitions are handled.</p>
 <h4>1. Relationship breakdown, separation and divorce</h4>
 <p>When parents separate or divorce, short-term disruption is common: acute distress, drop in household income, moving house or school, reduced daily contact with one parent, and adjusting later to step-parents in a reconstituted family. However, psychological research (such as Hetherington; Amato) shows a vital nuance for Band 4 writing: <strong>ongoing hostile inter-parental conflict</strong> harms children far more than separation itself! Children freed from a high-conflict household where parents communicate respectfully via <strong>Family Mediation NI</strong> and maintain warm co-parenting routines adjust very well over 18 to 24 months, whereas children used as messengers or loyalty pawns between warring parents face lasting anxiety.</p>

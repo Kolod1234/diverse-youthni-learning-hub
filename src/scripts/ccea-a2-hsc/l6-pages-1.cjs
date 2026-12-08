@@ -8,7 +8,7 @@ module.exports = [
   {
     order: 1,
     title: 'Welcome to Unit A2 6: exam structure and the five psychological perspectives',
-    content: `
+    content: String.raw`
 <p>Why might one nineteen-year-old university student develop debilitating panic attacks in crowded lecture halls after being bullied at school, while a twin develops clinical depression after job loss, and an older resident in a nursing home becomes withdrawn after bereavement? No single lens holds the whole truth about human behaviour. In <strong>CCEA Unit A2 6 (Understanding Human Behaviour)</strong>, you master five distinct psychological perspectives, apply them to real service-user case scenarios, and evaluate the therapies derived from each.</p>
 <h4>Qualification route and 2-hour external exam format</h4>
 <p>Check your route carefully: Double Award A2 candidates must sit compulsory Unit A2 3, complete compulsory portfolios A2 1, A2 2, A2 4 and A2 5, and choose <strong>one 2-hour external examination option: either Unit A2 6 (Understanding Human Behaviour) OR Unit A2 7 (Human Nutrition and Health)</strong>. Unit A2 6 is a structured written paper featuring short/medium case-application items and extended 15-mark and 18-mark QWC evaluation essays.</p>
@@ -32,7 +32,7 @@ module.exports = [
   {
     order: 2,
     title: 'Perspective 1: the Psychodynamic approach (Freud and Erikson)',
-    content: `
+    content: String.raw`
 <p>Founded in Vienna by neurologist <strong>Sigmund Freud (1856 to 1939)</strong>, the <strong>psychodynamic perspective</strong> proposes that most of our everyday behaviour, anxiety and adult personality is driven not by rational conscious choice, but by hidden dynamic conflicts inside the <strong>unconscious mind</strong> shaped during early childhood.</p>
 <h4>1. The iceberg mind and tripartite personality</h4>
 <p>Freud compared the mind to an iceberg: the tiny tip above water is the <strong>conscious mind</strong> (current awareness); just beneath the surface is the <strong>preconscious</strong> (memories retrievable at will); and the vast submerged bulk is the <strong>unconscious</strong>, holding repressed trauma, taboo desires and instincts that leak out via dreams, slips of the tongue and neurotic symptoms. Across childhood, three warring parts of personality form:</p>
@@ -53,7 +53,7 @@ module.exports = [
   {
     order: 3,
     title: 'Perspective 2: Behaviourist and Social Learning Theory (Pavlov, Skinner, Bandura)',
-    content: `
+    content: String.raw`
 <p>Rejecting Freud's invisible unconscious completely, early 20th-century <strong>behaviourists</strong> argued psychology should study only <strong>observable, measurable behaviour</strong>. According to John Locke's and J.B. Watson's <em>tabula rasa</em> ("blank slate") view, adaptive habits, phobias and challenging behaviours are all <strong>learned from the environment</strong> and can therefore be unlearned!</p>
 <h4>1. Classical conditioning: learning by association (Ivan Pavlov, 1927; Watson &amp; Rayner, 1920)</h4>
 <p>Pavlov discovered dogs salivated to a bell paired repeatedly with food. In care settings, classical conditioning explains <strong>phobias and anticipatory hospital nausea</strong>. Trace a dental phobia step by step:</p>
@@ -85,7 +85,7 @@ module.exports = [
   {
     order: 4,
     title: 'Perspective 3: the Cognitive approach (Beck, Ellis, Piaget and Kelly)',
-    content: `
+    content: String.raw`
 <p>Wait a second: if two nurses on the same ward both experience an identical aggressive outburst from a confused patient, why does Nurse A brush it off calmly at home while Nurse B develops insomnia, self-blame and depression? Behaviourism cannot answer that easily because the external stimulus was identical! The <strong>cognitive perspective</strong> stepped forward in the 1960s, comparing the human mind to an <strong>information-processing computer</strong>: external events do not cause emotion directly; rather, our internal <strong>schemas</strong>, attributions and beliefs filter how we interpret every experience.</p>
 <h4>1. Schemas and cognitive development (Jean Piaget; George Kelly)</h4>
 <p><strong>Schemas</strong> are mental frameworks or packets of knowledge built from past experience that help us interpret situations quickly (assimilating new experiences or accommodating our schema when surprised, as Piaget showed across children's sensorimotor, pre-operational, concrete and formal operational stages). However, rigid <strong>maladaptive negative self-schemas</strong> ("I am incompetent", "Nobody can be trusted") formed after childhood criticism or bullying distort adult perception. Similarly, <strong>George Kelly (1955) Personal Construct Theory</strong> argued every person acts like a naive scientist testing bipolar mental constructs (such as <em>safe vs dangerous</em> or <em>kind vs judgemental</em>) to anticipate events.</p>
@@ -108,7 +108,7 @@ module.exports = [
   {
     order: 5,
     title: 'Perspective 4: the Humanistic approach (Maslow and Carl Rogers)',
-    content: `
+    content: String.raw`
 <p>Known as psychology's "third force", the <strong>humanistic perspective</strong> pioneered in the 1950s by <strong>Abraham Maslow</strong> and <strong>Carl Rogers</strong> rejected both the dark unconscious determinism of Freud and the mechanistic animal-lab reductionism of behaviourism. Humanistic psychologists insist that human beings are conscious, holistic agents possessing <strong>free will</strong>, subjective personal meaning (<strong>phenomenology</strong>) and an innate drive to grow towards their highest potential.</p>
 <h4>1. Abraham Maslow's (1943, 1970) Hierarchy of Needs</h4>
 <p>Maslow arranged human motives as a five-tier pyramid where lower <strong>deficiency needs</strong> usually require reasonable satisfaction before higher growth needs flourish:</p>
@@ -137,7 +137,7 @@ module.exports = [
   {
     order: 6,
     title: 'Perspective 5: the Biological approach (genetics, neurotransmitters and stress physiology)',
-    content: `
+    content: String.raw`
 <p>Our fifth perspective reminds us that every thought, emotion and habit occurs inside living physical tissue. The <strong>biological (physiological) perspective</strong> explains human behaviour through four interlocking physical systems: <strong>genetic inheritance</strong>, <strong>brain structure</strong>, <strong>neurotransmitters</strong> and <strong>hormones</strong>.</p>
 <h4>1. Genetic heritability and brain localisation</h4>
 <p>Twin studies compare concordance rates between <strong>monozygotic (MZ, 100% shared DNA)</strong> twins and <strong>dizygotic (DZ, ~50% shared DNA)</strong> twins. Higher MZ than DZ concordance across schizophrenia (~48% MZ vs ~17% DZ, Gottesman 1991), bipolar disorder, Alzheimer's disease, autism and alcohol dependence confirms substantial genetic vulnerability, though concordance is never 100%, proving environmental triggers also operate (the <strong>diathesis-stress model</strong>). Similarly, brain damage or neurodegeneration alters behaviour directly: frontal-lobe injury (like Phineas Gage) impairs impulse control and personality; hippocampal atrophy in Alzheimer's disease destroys new episodic memory formation.</p>
@@ -157,7 +157,7 @@ module.exports = [
   {
     order: 7,
     title: 'Clinical and care interventions 1: Behaviourist and Cognitive therapies',
-    content: `
+    content: String.raw`
 <p>In CCEA Unit A2 6, half of many major questions asks how a perspective <em>explains</em> a behaviour, and the other half asks you to <em>describe and evaluate a therapy/strategy</em> derived from that perspective. Study the four-panel interventions comparison below.</p>` +
     figure(
       'hsc-a26-therapies-mechanisms.png',
@@ -186,7 +186,7 @@ module.exports = [
   {
     order: 8,
     title: 'Clinical and care interventions 2: Humanistic, Biological and Psychodynamic treatments',
-    content: `
+    content: String.raw`
 <p>Let us complete your therapeutic toolkit across the remaining three perspectives so you can compare any two interventions head-to-head in an 18-mark essay.</p>
 <h4>3. Humanistic: Rogers' Person-Centred (Client-Centred) Counselling &amp; Q-Sort</h4>
 <p>Carl Rogers deliberately called the individual a <em>client</em> rather than a passive "patient". Person-centred counselling is <strong>non-directive</strong>: the counsellor never diagnoses, lectures or tells the client what to do, trusting the client's innate self-actualising tendency to find their own path once given a growth-promoting therapeutic climate built on <strong>three core conditions</strong>:</p>
