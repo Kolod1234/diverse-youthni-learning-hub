@@ -99,8 +99,8 @@ module.exports = [
 <p>How do dietitians judge whether a school menu or nursing-home cycle supplies enough nutrients without causing obesity? They use UK <strong>Dietary Reference Values (DRVs)</strong> alongside the <strong>Eatwell Guide</strong> and energy-balance equations. Study the normal distribution curve and synergy panels below carefully.</p>` +
     figure(
       'hsc-a27-nutrients-drv-energy.png',
-      'Left panel showing the normal distribution bell curve of nutrient requirements with LRNI at -2 SD (2.5% met), EAR at the mean (50% met) and RNI at +2 SD (97.5% met); right panel detailing Total Energy Expenditure = BMR x PAL plus three high-yield nutrient synergies, above SACN Eatwell targets.',
-      'Dietary Reference Values (LRNI, EAR, RNI) and energy balance in CCEA Unit A2 7. Notice why energy uses EAR whereas protein, vitamins and minerals use RNI. Diagram drawn for this course.'
+      'Two-panel textbook diagram showing (a) the Gaussian normal distribution of nutrient requirements labelled at LRNI (-2 SD, 2.5%), EAR (mean, 50%) and RNI (+2 SD, 97.5%), and (b) a proportionally segmented UK Eatwell Guide plate with leader-line labels for all five food groups plus SACN numerical targets.',
+      'Figure 7.1: UK Dietary Reference Values (LRNI, EAR, RNI) distribution curve alongside the UK Eatwell Guide proportions and SACN targets.'
     ) + `
 <h4>Why do we use EAR for calories, but RNI for vitamins, minerals and protein?</h4>
 <p>Pause and think through a brilliant exam question! Look at the green $+2\text{ SD}$ line (<strong>RNI</strong>, meeting $97.5\%$ of healthy people) versus the amber midpoint (<strong>EAR</strong>, meeting $50\%$ of people):</p>
@@ -150,8 +150,8 @@ module.exports = [
 <p>Continuing along the human lifespan, study the top life-stage summary and lower clinical distinctions diagram below.</p>` +
     figure(
       'hsc-a27-lifestage-disorders.png',
-      'Top four cards summarising life-stage nutrition in pregnancy, infancy/weaning, adolescence and older adults (65+); lower two clinical panels contrasting IgE food allergy, coeliac disease and lactose intolerance on the left, and anorexia nervosa versus bulimia nervosa on the right.',
-      'Life-stage nutrient priorities and key clinical distinctions in CCEA Unit A2 7. Memorise the three-part chain of group, nutrient/source and physiological mechanism. Diagram drawn for this course.'
+      'Two-panel textbook diagram showing (a) plotted UK Reference Nutrient Intake (RNI) bar charts for daily iron (highlighting 14.8 mg/day in menstruating females) and daily calcium (highlighting adolescent bone peak and 1250 mg/day in lactation), and (b) clinical profiles of iron-deficiency anaemia, osteoporosis, Type 2 diabetes/CHD and anorexia versus bulimia nervosa.',
+      'Figure 7.2: UK Reference Nutrient Intakes (RNIs) across key life stages paired with diet-related clinical disorder profiles.'
     ) + `
 <h4>3. Adolescence (11 to 18 years) and Adulthood (19 to 64 years)</h4>
 <ul>
@@ -193,7 +193,12 @@ module.exports = [
     order: 8,
     title: 'Adverse food reactions and eating disorders: allergies, coeliac, lactose intolerance, anorexia and bulimia',
     content: String.raw`
-<p>Examiners love testing whether you can distinguish immune allergies, autoimmune coeliac disease and enzymatic intolerances on one hand, and anorexia nervosa versus bulimia nervosa on the other. Nail every clinical distinction cleanly!</p>
+<p>Examiners love testing whether you can distinguish immune allergies, autoimmune coeliac disease and enzymatic intolerances on one hand, and anorexia nervosa versus bulimia nervosa on the other. Compare healthy intestinal villi with autoimmune villous atrophy and clinical reaction mechanisms in the figure below.</p>` +
+    figure(
+      'hsc-a27-coeliac-villi.png',
+      'Left panel showing OpenStax anatomical illustration of healthy small-intestine villi, microvilli brush border, capillaries and lacteals; right panel showing a labelled histological cross-section of flattened villous atrophy and crypt hyperplasia in coeliac disease above clinical contrasts with IgE-mediated food allergy and enzymatic lactose intolerance.',
+      'Figure 7.3: Healthy small-intestine villi (OpenStax Anatomy and Physiology 2e, CC BY 4.0) contrasted with autoimmune villous atrophy in coeliac disease, IgE food allergy and lactose intolerance.'
+    ) + String.raw`
 <h4>1. IgE Food Allergy versus Coeliac Disease versus Lactose Intolerance</h4>
 <ul>
 <li><strong>IgE-mediated Food Allergy</strong> (peanuts, tree nuts, cow's milk protein, egg, shellfish, fish, sesame, soya): the <strong>immune system</strong> mistakenly treats a harmless food protein as a pathogen, producing specific <strong>IgE antibodies</strong> on mast cells. Even trace cross-contamination triggers explosive <strong>histamine</strong> release within minutes: urticaria (hives), angioedema (swollen lips/tongue/larynx), bronchospasm wheeze, plummeting blood pressure and fatal <strong>anaphylactic shock</strong>. Treated acutely with intramuscular <strong>adrenaline auto-injector (EpiPen/Jext)</strong> + 999 ambulance, and prevented via strict avoidance and legal <strong>14-allergen labelling</strong> (including <strong>Natasha's Law 2021</strong> requiring full ingredient/allergen labels on Prepacked for Direct Sale, PPDS, foods like café baguettes!).</li>

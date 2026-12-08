@@ -39,8 +39,8 @@ module.exports = [
 <p>In a nursery, hospital ward or residential nursing home, food poisoning is not merely an unpleasant 24-hour stomach bug: in infants, pregnant women, immunocompromised chemo patients and frail 85-year-olds, foodborne dehydration or sepsis can be fatal! Study the critical temperature ladder, FSA 4Cs and five pathogens diagram below.</p>` +
     figure(
       'hsc-a27-food-safety-4cs.png',
-      'Left column showing the critical temperature control ladder (-18 C freezer, 0 to 5 C fridge, 5 to 63 C Danger Zone, >=63 C hot-holding, >=75 C core cooking/reheating, 100 C boiling); right upper box detailing the FSA 4Cs (Cleaning, Cooking, Chilling, Cross-contamination); right lower box profiling Salmonella/Campylobacter, E. coli O157, Listeria, Staphylococcus aureus and Bacillus cereus.',
-      'Critical food-safety temperatures, the FSA 4Cs and five high-yield foodborne pathogens for CCEA Unit A2 7. Memorise the exact Celsius thresholds for Northern Ireland care kitchens. Diagram drawn for this course.'
+      'Labelled textbook diagram showing (a) an illustrated graduated thermometer from -18 °C freezer storage through 0–5 °C fridge, 5–63 °C bacterial Danger Zone, >=63 °C hot-holding and >=75 °C NI FSA core cooking up to 100 °C boiling, and (b) UK colour-coded chopping boards alongside five high-risk foodborne pathogens.',
+      'Figure 7.4: Critical food-safety temperature scale, UK catering chopping-board colour coding and high-risk foodborne pathogens (CCEA Unit A2 7).'
     ) + `
 <h4>Conditions bacteria need to multiply (FATTOM) and critical rules</h4>
 <p>Pathogenic bacteria reproduce by <strong>binary fission</strong> every 10 to 20 minutes when given <strong>Food</strong> (high-protein moist "high-risk ready-to-eat foods" like cooked sliced poultry, gravy, dairy desserts, cooked rice, egg mayo), low <strong>Acidity</strong> (neutral pH), <strong>Time</strong>, warm <strong>Temperature</strong> (the <strong>$5^\circ\text{C to }63^\circ\text{C}$ Danger Zone</strong>, fastest at $37^\circ\text{C}$), <strong>Oxygen</strong> (though <em>Clostridium</em> is anaerobic!) and <strong>Moisture</strong>.</p>

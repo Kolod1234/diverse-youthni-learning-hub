@@ -15,8 +15,8 @@ module.exports = [
 <p>Study the five-column master map below before we unpack every perspective in full clinical detail across Pages 2 to 6.</p>` +
     figure(
       'hsc-a26-five-perspectives.png',
-      'Five-column overview of the CCEA Unit A2 6 psychological perspectives: Psychodynamic, Behaviourist and Social Learning, Cognitive, Humanistic and Biological, showing key theorists, core concepts, mechanisms and determinism debates, above a terminology separation rule.',
-      'The five psychological perspectives required in CCEA Unit A2 6. Keep each perspective specialist terminology strictly distinct in examination answers. Diagram drawn for this course.'
+      'Five illustrated textbook diagrams comparing (1) Freud’s psychodynamic iceberg (conscious, unconscious, id, ego, superego), (2) Pavlov, Skinner and Bandura conditioning/modelling loops, (3) Beck’s negative cognitive triad and Ellis ABC model, (4) Maslow’s five-tier hierarchy and Rogers’ congruence Venn circles, and (5) biological synaptic neurotransmission.',
+      'Figure 6.1: Visual synthesis of the five psychological perspectives examined in CCEA Unit A2 6.'
     ) +
     checkpoint(
       'In the CCEA Unit A2 6 examination, what happens if a question asks how the Cognitive perspective explains a service user depression and you write about low serotonin and Freud id/superego instead?',
@@ -161,8 +161,8 @@ module.exports = [
 <p>In CCEA Unit A2 6, half of many major questions asks how a perspective <em>explains</em> a behaviour, and the other half asks you to <em>describe and evaluate a therapy/strategy</em> derived from that perspective. Study the four-panel interventions comparison below.</p>` +
     figure(
       'hsc-a26-therapies-mechanisms.png',
-      'Four-panel comparison of clinical interventions derived from psychological perspectives: Behaviourist systematic desensitisation and token economy; Cognitive Beck CBT and Ellis REBT; Humanistic Rogers person-centred counselling and Q-sort; and Biological/Psychodynamic SSRIs, ECT and psychoanalysis, above a warning on avoiding the Level 2 ceiling.',
-      'Therapeutic interventions derived from psychological perspectives in CCEA Unit A2 6. Notice how every mechanism maps directly onto its parent theory and carries two-sided evaluation. Diagram drawn for this course.'
+      'Four illustrated clinical mechanism diagrams: (a) Wolpe’s systematic desensitisation anxiety hierarchy staircase and reciprocal inhibition, (b) Beck CBT and Ellis ABCDE cognitive restructuring flow, (c) Rogers’ three core conditions shifting Venn circles from incongruence to congruence, and (d) an SSRI blocking presynaptic serotonin reuptake transporters (SERT) at the synapse.',
+      'Figure 6.2: Mechanisms of clinical and care interventions derived from psychological perspectives in CCEA Unit A2 6.'
     ) + `
 <h4>1. Behaviourist interventions in step-by-step clinical detail</h4>
 <ul>

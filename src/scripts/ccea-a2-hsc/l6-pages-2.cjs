@@ -36,8 +36,8 @@ module.exports = [
 <p>Psychological mechanisms never operate in an airtight laboratory: poverty, unemployment, damp overcrowded flats, bereavement and supportive friendships powerfully shape mental health and behaviour. Study the socio-economic factors and Level 4 QWC essay blueprint below.</p>` +
     figure(
       'hsc-a26-socioeconomic-biopsychosocial.png',
-      'Left panel mapping four socio-economic and environmental influences (income/poverty, employment/Jahoda, housing/neighbourhood and education/culture/Brown & Harris) onto psychological mechanisms; right panel presenting the four-step Level 4 QWC essay blueprint; bottom band linking Holmes and Rahe life events to cognitive appraisal.',
-      'Connecting wider socio-economic determinants and life events to psychological perspectives and QWC essay technique in CCEA Unit A2 6. Diagram drawn for this course.'
+      'Two-part textbook diagram showing (a) Hans Selye’s (1936) General Adaptation Syndrome resistance curve across Alarm, Resistance and Exhaustion stages, and (b) Engel’s three-circle biopsychosocial Venn model uniting biological diathesis, psychological appraisal and socio-economic stressors.',
+      'Figure 6.3: Selye’s General Adaptation Syndrome (GAS) curve paired with biopsychosocial diathesis-stress integration in CCEA Unit A2 6.'
     ) + `
 <h4>Key socio-economic research and life-event frameworks to cite</h4>
 <ul>

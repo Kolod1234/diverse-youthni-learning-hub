@@ -36,8 +36,8 @@ module.exports = [
 <p>Before analysing how services support families, you must define key family types accurately and understand how sociologists interpret family change. Study the contemporary family structures and six drivers diagram below.</p>` +
     figure(
       'hsc-a25-family-structures.png',
-      'Top six cards defining nuclear/cohabiting, lone-parent, reconstituted/blended, extended/beanpole, same-sex parent, and adoptive/foster/kinship families; middle panel listing six demographic and legal drivers in Northern Ireland; bottom band comparing functionalist and family-diversity perspectives.',
-      'Contemporary family structures and drivers of demographic change in Northern Ireland for CCEA Unit A2 5. Diagram drawn for this course.'
+      'Six sociological kinship and household genograms showing (a) nuclear/cohabiting, (b) lone-parent, (c) reconstituted/blended, (d) four-generation vertically extended beanpole, (e) same-sex parent, and (f) sandwich-generation carer families, with dashed lines marking shared residence.',
+      'Figure 5.1: Contemporary family kinship structures and multigenerational caring roles in Northern Ireland (CCEA Unit A2 5).'
     ) + `
 <h4>Distinguishing family structures with precision</h4>
 <ul>
@@ -88,8 +88,8 @@ module.exports = [
 <p>When family capacity is stretched by disability, illness, infancy or poverty, Northern Ireland's statutory sector steps in through two complementary arms: <strong>practical/clinical HSC Trust services</strong> and <strong>Department for Communities (DfC) social security benefits</strong>. Study the three-sector overview below.</p>` +
     figure(
       'hsc-a25-vulnerable-support-tiers.png',
-      'Three-column diagram detailing statutory HSC Trust services and DfC benefits in column 1, voluntary and community charities in column 2, and informal/private provision in column 3, above a band linking PIES family care to external intervention.',
-      'Multi-sector support for families and vulnerable members in Northern Ireland. Notice how clinical services, welfare entitlements and voluntary peer hubs complement unpaid family care. Diagram drawn for this course.'
+      'Labelled textbook diagram showing (a) Hardiker four-tiered safeguarding and family support pyramid from Level 1 universal services to Level 4 statutory child/adult protection, and (b) Northern Ireland age-matched disability and carer benefits (DLA under 16, PIP 16 to pension age, Attendance Allowance pension age+, Carer Allowance).',
+      'Figure 5.2: Hardiker’s four-level family support model (SBNI) paired with exact Northern Ireland disability and carer benefit entitlements (DfC).'
     ) + `
 <h4>Key statutory family and early-years services in Northern Ireland</h4>
 <ul>
@@ -138,8 +138,8 @@ module.exports = [
 <p>In the final major section of Unit A2 5, you examine how significant socio-economic and interpersonal issues affect family stability and vulnerable members. Let us examine all four major issue clusters across Pages 6, 7 and 8, guided by the pathway diagram below.</p>` +
     figure(
       'hsc-a25-family-issues-impact.png',
-      'Four-panel analysis of significant family issues in Northern Ireland: poverty/debt/housing, domestic abuse under the 2021 NI Act, parental substance/alcohol misuse and Hidden Harm, and family breakdown/chronic illness/bereavement, showing impact pathways and multi-agency responses.',
-      'Pathways of impact and multi-agency responses to significant family issues in CCEA Unit A2 5. Notice how protective resilience factors buffer vulnerable family members. Diagram drawn for this course.'
+      'Causal pathway diagram linking four family adversity clusters (poverty/damp housing, domestic abuse under the 2021 NI Act, parental substance misuse/Hidden Harm, and breakdown/illness/bereavement) through family stress to PIES outcomes, intercepted by a protective resilience shield of multi-agency buffers.',
+      'Figure 5.3: Stress-pathway model of significant family issues and protective multi-agency resilience buffers in CCEA Unit A2 5.'
     ) + `
 <h4>How child and family poverty affects PIES development and relationships</h4>
 <p>Roughly one in five children in Northern Ireland lives in relative poverty (after housing costs), including many households with at least one adult in low-paid or insecure work ("in-work poverty"). Trace the causal chain clearly rather than making sweeping claims:</p>
