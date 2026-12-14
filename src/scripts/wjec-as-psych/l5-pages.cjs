@@ -121,7 +121,11 @@ module.exports = [
   </ul>
 </li>
 </ul>
-<h4>Evaluating Mindfulness & Quality of Life Therapy (Effectiveness and Ethics)</h4>
+` + figure(
+      'as-psych-l5-p6-qolt.png',
+      'Five-step 2D textbook flowchart of Frisch (2006) CASIO Model of Quality of Life Therapy: C: Circumstances -> A: Attitude -> S: Standards -> I: Importance -> O: Other Life Areas.',
+      'Michael Frisch (2006) five-pathway CASIO model for boosting satisfaction across the 16 domains of the Quality of Life Inventory.'
+    ) + String.raw`<h4>Evaluating Mindfulness & Quality of Life Therapy (Effectiveness and Ethics)</h4>
 <ul>
 <li><strong>Effectiveness evidence:</strong> Teasdale et al. (2000) and <strong>Kuyken et al. (2015, PREVENT trial in <em>The Lancet</em>, $N=424$)</strong> demonstrated that for patients with three or more previous episodes of major depression, 8-week MBCT was <strong>just as effective as maintenance antidepressant medication</strong> at preventing relapse over two years (~44% vs 47% relapse), leading NICE to endorse MBCT on the NHS! Neuroimaging by Hölzel et al. (2011) even showed 8 weeks of MBSR increased grey-matter density in the left hippocampus and reduced amygdala reactivity. Rodrigue et al. (2005, 2011) RCTs with lung- and kidney-transplant waiting-list patients found Frisch QoLT produced significantly higher quality of life, lower distress and better social intimacy than supportive therapy controls, sustained at follow-up.</li>
 <li><strong>Practical & ethical limitations:</strong> Both therapies demand sustained daily practice and self-discipline (high drop-out if clients want instant relief). Crucially, Farias and Wikholm (2015, <em>The Buddha Pill</em>) and Lindahl et al. (2017) documented that in a minority (~5–8%) of vulnerable trauma or psychosis survivors, prolonged silent meditation can trigger <strong>acute dissociation, panic flashbacks or depersonalisation</strong>—raising vital ethical duties for pre-screening and informed consent about meditation risks! Furthermore, "McMindfulness" (Purser, 2019) critiques corporate employers who offer lunchtime meditation apps to silence complaints about unsafe workloads and low pay.</li>
@@ -157,7 +161,11 @@ module.exports = [
     order: 8,
     title: 'Myers and Diener (1995): Key Findings—Demographics Myths vs True Predictors',
     content: String.raw`<p>Myers and Diener (1995) shattered three widespread demographic myths before identifying four reliable predictors of happiness. Know BOTH halves for top marks!</p>
-<h4>Part A: Three Demographic Myths Refuted</h4>
+` + figure(
+      'as-psych-l5-p8-myers-diener.png',
+      '2D textbook comparison diagram of Myers and Diener (1995) Who Is Happy?: Demographic Myths Refuted (Age 80% Satisfied, Gender Equal Global SWB, Extra Wealth Above Needs) versus True Happiness Predictors (Inner Traits Optimism and Control, Close Relationships, Flow in Work and Leisure, Spiritual Faith).',
+      'Headline synthesis of Myers and Diener (1995): refuting demographic myths while identifying the four reliable psychological correlates of Subjective Well-Being.'
+    ) + String.raw`<h4>Part A: Three Demographic Myths Refuted</h4>
 <ul>
 <li><strong>1. Myth of Age:</strong> Happiness does <strong>not</strong> slump in middle age or old age! Across 169,776 people in 16 nations (Inglehart, 1990), around <strong>80%</strong> of every age bracket from 20-year-olds to 80-year-olds rated themselves "satisfied" with life; teenage melodrama and elderly gloom are exaggerated stereotypes (only the types of emotion shift slightly, with thrilling highs mellowing into calmer contentment).</li>
 <li><strong>2. Myth of Gender:</strong> Men and women report virtually <strong>identical global happiness</strong> (~80% satisfied across 16 nations; meta-analysis of 146 studies by Haring et al., 1984 showed gender explained less than 1% of variance!). Why then do women experience twice the rate of depression and men five times the rate of alcoholism/antisocial personality? Because women tend to feel <em>both</em> deeper sadness <em>and</em> more intense joy when stressed or happy, balancing global SWB!</li>
@@ -223,7 +231,11 @@ module.exports = [
     order: 11,
     title: 'Complete AS Unit 1 Synoptic Comparison Matrix: All Five Approaches',
     content: String.raw`<p>Bookmark this page for your exam revision! Every comparative question in WJEC AS Unit 1 can be answered effortlessly from this five-approach synthesis table:</p>
-<table style="width:100%;border-collapse:collapse;margin:0.8rem 0;font-size:0.86rem;">
+` + figure(
+      'as-psych-approaches-spectrum.png',
+      '2D textbook spectrum placing all five WJEC Unit 1 psychological approaches along the Scientific Rigour continuum from Objective Lab Science (Biological, Behaviourist, Cognitive) through Positive Psychology to Subjective Clinical Interpretation (Psychodynamic).',
+      'All five WJEC AS Unit 1 approaches compared along the scientific-methodology spectrum.'
+    ) + String.raw`<table style="width:100%;border-collapse:collapse;margin:0.8rem 0;font-size:0.86rem;">
 <thead>
 <tr style="background:#eff6ff;border-bottom:2px solid #93c5fd;">
 <th style="padding:0.5rem;text-align:left;">Approach</th>

@@ -17,7 +17,12 @@ module.exports = [
 <li><strong>Therapies:</strong> Aaron Beck <em>Cognitive Behavioural Therapy (CBT)</em> and Albert Ellis <em>Rational Emotive Behaviour Therapy (REBT)</em>.</li>
 <li><strong>Classic evidence:</strong> <strong>Elizabeth Loftus and John Palmer (1974)</strong> <em>Reconstruction of automobile destruction</em> (both Experiment 1 and Experiment 2).</li>
 <li><strong>Evaluation and comparison:</strong> rigorous lab inference, CBT success and soft determinism weighed against machine reductionism and artificial tasks.</li>
-</ul>` + checkpoint(
+</ul>` +
+    figure(
+      'as-psych-l4-p1-inference.png',
+      'Three-step 2D textbook diagram of Scientific Inference in Cognitive Psychology: 1. Controlled Stimulus Input -> 2. Inferred Mental Process (Attention and Memory) -> 3. Measured Behavioural Output.',
+      'Opening the mental black box scientifically: cognitive psychologists manipulate inputs and measure outputs to infer internal mental operations.'
+    ) + checkpoint(
       'How does the cognitive approach study internal mental processes if thoughts cannot be observed directly with the naked eye?',
       [
         { label: 'By abandoning laboratory experiments and relying purely on Freudian dream symbolism', correct: false, feedback: 'Not quite. Cognitive psychologists reject unfalsifiable dream symbolism and rely on controlled laboratory experiments.' },
@@ -59,7 +64,11 @@ module.exports = [
     content: String.raw`<p>Walk into a restaurant you have never visited before in Belfast or Cardiff. Even though you have never seen that room in your life, you already know whether to wait for a menu, roughly what order dishes arrive in, and that you must pay before walking out. How do you know all that instantly? Because you possess a mental <strong>restaurant schema</strong>!</p>
 <h4>What Is a Schema?</h4>
 <p>Introduced by Jean Piaget (1926) and Sir Frederic Bartlett (1932), a <strong>schema</strong> is an organised mental packet or framework of beliefs, expectations and knowledge about an object, person, role (<em>role schema</em>), event sequence (<em>event script</em>) or oneself (<em>self-schema</em>), built up from past experience and culture.</p>
-<h4>Why Schemas Are Both Essential Shortcuts and Dangerous Traps</h4>
+` + figure(
+      'as-psych-l4-p3-schemas.png',
+      '2D textbook diagram of How Mental Schemas Operate: Stored Mental Schema (Past Knowledge and Expectations) branching into Adaptive Shortcut (Fast Filtering and Prediction) and Reconstructive Distortion (Schema-Consistent False Recall).',
+      'Dual nature of cognitive schemas: rapid cognitive economy in familiar settings paired with reconstructive memory distortions (Bartlett, 1932; Brewer and Treyens, 1981).'
+    ) + String.raw`<h4>Why Schemas Are Both Essential Shortcuts and Dangerous Traps</h4>
 <ul>
 <li><strong>Adaptive benefit (cognitive economy):</strong> Every second, millions of sensory bits hit our retinas and eardrums. Schemas let us filter out irrelevant background noise, interpret ambiguous situations rapidly and predict what will happen next without mental overload.</li>
 <li><strong>Distortion cost (stereotypes and reconstructive memory):</strong> When real events do not match our schema, we unconsciously twist perception and memory to make them fit! In <strong>Bartlett (1932)</strong> classic study <em>The War of the Ghosts</em>, English undergraduates read a Native American folk tale containing unfamiliar supernatural elements and canoes. On repeated recall, participants shortened the story, changed <em>"canoes"</em> to <em>"boats"</em> and <em>"hunting seals"</em> to <em>"fishing"</em> (<strong>assimilation</strong> to British cultural schemas), and invented logical links to explain puzzling ghosts (<strong>rationalisation</strong>).</li>
@@ -79,7 +88,11 @@ module.exports = [
     order: 4,
     title: 'Applying Cognitive Assumptions to Relationship Formation',
     content: String.raw`<p>How do cognitive schemas and internal appraisals shape who we fall for and whether a fledgling romance blossoms or fizzles out? Three crisp cognitive mechanisms give you full marks on WJEC relationship questions.</p>
-<h4>1. Partner Schemas and Relational Schemas (Baldwin, 1992)</h4>
+` + figure(
+      'as-psych-l4-p4-relationships.png',
+      'Three-stage 2D textbook diagram of Cognitive Models of Attraction: 1. Partner Schema (Halo Effect and Trait Match) -> 2. Filter Theory (Demographic and Value Similarity) -> 3. Social Exchange (Rewards Minus Costs Appraisal).',
+      'Cognitive mechanisms guiding romantic attraction and commitment from initial partner-schema matching to social-exchange appraisal.'
+    ) + String.raw`<h4>1. Partner Schemas and Relational Schemas (Baldwin, 1992)</h4>
 <p>From childhood observations, past relationships and cultural media, each person constructs an ideal <strong>partner schema</strong> (expected attributes of a desirable partner, such as warmth, dry humour or ambition) alongside a <strong>relational script</strong> (how first dates, messaging pace and commitment milestones ought to unfold). When we meet someone new, we rapidly match incoming cues against our partner schema:</p>
 <ul>
 <li>A close match triggers positive cognitive appraisal, selective attention toward their best qualities (the <strong>halo effect</strong>, Dion et al., 1972: "what is beautiful is good"), and schema-driven optimism.</li>
@@ -105,7 +118,11 @@ module.exports = [
 <li><strong>The Future</strong> ("Nothing will ever get better; I am bound to fail")</li>
 </ol>
 <p>These triad beliefs are sustained by systematic <strong>cognitive distortions</strong> such as <em>catastrophising</em> (turning one bad mock test into lifelong ruin), <em>all-or-nothing (dichotomous) thinking</em> ("Anything less than an A* means I am stupid"), and <em>arbitrary inference</em> (jumping to bleak conclusions without evidence).</p>
-<h4>Main Components of Beck CBT (Collaborative Empiricism)</h4>
+` + figure(
+      'as-psych-l4-p5-beck-cbt.png',
+      '2D textbook diagram of Beck Cognitive Triad and CBT showing the Negative Cognitive Triad triangle (Negative View of Self, Negative View of World, Negative View of Future) on the left and CBT Intervention Steps (1. Thought Diary -> 2. Socratic Reality Testing -> 3. Behavioural Experiment) on the right.',
+      'Aaron Beck (1979) Negative Cognitive Triad paired with the three collaborative empiricism stages of Cognitive Behavioural Therapy.'
+    ) + String.raw`<h4>Main Components of Beck CBT (Collaborative Empiricism)</h4>
 <ul>
 <li><strong>1. Assessment and thought-catching (dysfunctional thought diaries):</strong> Over 10 to 20 structured weekly sessions, client and therapist work as equals. Between sessions, the client records upsetting situations, the <strong>Negative Automatic Thought (NAT)</strong> that flashed through their mind, and the resulting emotion intensity ($0\text{–}100\%$).</li>
 <li><strong>2. Cognitive restructuring (Socratic questioning / reality testing):</strong> The therapist gently asks evidence-based questions: <em>"What objective facts support that thought? What facts contradict it? If your best friend got 62% on one test, would you call them a total failure?"</em> Together they craft a balanced, realistic appraisal.</li>
@@ -124,7 +141,11 @@ module.exports = [
 <li><strong>D (Disputing):</strong> The REBT therapist actively challenges irrational beliefs using three types of dispute: <strong>Empirical disputing</strong> (<em>"Where is the factual proof she saw you?"</em>), <strong>Logical disputing</strong> (<em>"Does it logically follow from one person being busy that nobody likes you?"</em>), and <strong>Pragmatic disputing</strong> (<em>"How is clinging to this 'must' rule helping your life right now?"</em>).</li>
 <li><strong>E (Effective New Philosophy):</strong> Replacing rigid demands ("must/have to") with flexible preferences ("I would prefer friends to wave, and I can cope calmly when they miss me"), reinforced with <em>shame-attacking</em> behavioural homework!</li>
 </ul>
-<h4>Evaluating CBT and REBT (Effectiveness and Ethical Considerations)</h4>
+` + figure(
+      'as-psych-l4-p6-ellis-rebt.png',
+      'Five-step 2D textbook flowchart of Albert Ellis ABCDE Model (REBT): A: Activating Event -> B: Irrational Belief -> C: Emotional Distress -> D: Active Disputing -> E: Rational Philosophy.',
+      'Albert Ellis (1962) ABCDE sequence in Rational Emotive Behaviour Therapy: vigorous disputing transforms rigid must beliefs into flexible rational preferences.'
+    ) + String.raw`<h4>Evaluating CBT and REBT (Effectiveness and Ethical Considerations)</h4>
 <ul>
 <li><strong>Strong clinical and long-term effectiveness:</strong> March et al. (2007) followed <strong>327 depressed adolescents</strong> across 36 weeks comparing CBT alone (81% response), fluoxetine SSRI alone (81% response) and combined CBT + SSRI (86% response): CBT matched antidepressant medication without drug side effects! Better still, Hollon et al. (2005) showed patients who recovered via CBT had <strong>significantly lower relapse rates</strong> over the following year than patients withdrawn from SSRIs, because CBT teaches enduring self-therapy skills (leading UK NICE guidelines to recommend CBT as first-line treatment for mild-to-moderate depression and anxiety).</li>
 <li><strong>Limitations of effectiveness:</strong> CBT/REBT require active concentration, literacy and homework motivation—severely depressed or acutely psychotic patients often need SSRI stabilisation before they can engage. Moreover, Simons et al. (1995) and Lewis and Lewis (2016) note that if a client lives in genuine poverty, domestic abuse or bullying, their bleak thoughts may be <strong>accurate realism ("depressive realism", Alloy and Abramson, 1979)</strong> rather than irrational distortions!</li>
@@ -146,7 +167,11 @@ module.exports = [
     content: String.raw`<p>Your compulsory WJEC Unit 1 classic study for the cognitive approach is <strong>Elizabeth Loftus and John Palmer (1974)</strong>: <em>Reconstruction of automobile destruction: an example of the interaction between language and memory</em>. Notice right away a vital fact that wins marks: Loftus and Palmer (1974) actually consists of <strong>TWO laboratory experiments</strong>—and Experiment 2 was specifically designed to solve an ambiguity left open by Experiment 1!</p>
 <h4>Background and Overall Aim</h4>
 <p>Courts around the world treat confident eyewitnesses as human video cameras who simply "play back" stored memories of crimes and crashes. Grounded in Bartlett (1932) schema theory of reconstructive memory, Loftus and Palmer aimed to test whether subtle changes in the wording of a <strong>leading post-event question</strong> (varying a single verb) systematically distort witnesses numerical speed estimates and—crucially—actually alter their underlying memory representation of the event.</p>
-<h4>Experiment 1: Sample, Independent-Groups Design and Procedure</h4>
+` + figure(
+      'as-psych-l4-p7-loftus-exp1.png',
+      'Three-card 2D textbook diagram of Loftus and Palmer (1974) Experiment 1: 1. Sample and Stimuli (45 Students Watch 7 Crash Clips) -> 2. Critical Verb IV (Smashed, Collided, Bumped, Hit, Contacted) -> 3. Mean Speed DV (40.8 mph down to 31.8 mph).',
+      'Experimental design of Loftus and Palmer (1974) Experiment 1 isolating how a single post-event verb shifts eyewitness speed estimates.'
+    ) + String.raw`<h4>Experiment 1: Sample, Independent-Groups Design and Procedure</h4>
 <ul>
 <li><strong>Participants:</strong> <strong>45 American university students</strong> divided into 5 equal groups of $n = 9$ (<strong>independent groups design</strong>).</li>
 <li><strong>Procedure:</strong> All 45 participants watched <strong>7 short film clips of traffic accidents</strong> (ranging from 5 to 30 seconds, borrowed from Evergreen Safety Council driver-education films; four staged crashes had true measured speeds of 20, 30, 30 and 40 mph). After each clip, participants wrote a free account of what happened and answered a questionnaire containing one critical leading question:
@@ -193,7 +218,11 @@ module.exports = [
 </li>
 <li><strong>Part 2 (One week later, without viewing the film again!):</strong> All 150 participants returned and answered 10 questions about the accident, containing one neutral critical Yes/No question (#9): <strong><em>"Did you see any broken glass?"</em></strong> (Remember: there was NO broken glass in the film!)</li>
 </ul>
-<h4>Experiment 2 Quantitative Findings</h4>
+` + figure(
+      'as-psych-l4-p8-loftus-exp2.png',
+      '2D textbook bar chart of Loftus and Palmer (1974) Experiment 2 False Broken-Glass Recall one week later: Smashed Group 32% (16/50), Hit Group 14% (7/50), and Control Group 12% (6/50).',
+      'Experiment 2 broken-glass findings one week after viewing the crash clip: hearing smashed more than doubled false memories of non-existent broken glass.'
+    ) + String.raw`<h4>Experiment 2 Quantitative Findings</h4>
 <table style="width:100%;border-collapse:collapse;margin:0.9rem 0;font-size:0.94rem;">
 <thead>
 <tr style="background:#eff6ff;border-bottom:2px solid #93c5fd;">
@@ -234,7 +263,11 @@ module.exports = [
     order: 9,
     title: 'Evaluating Loftus and Palmer (1974): Methodology, Ethics and Social Implications',
     content: String.raw`<p>Evaluate Loftus and Palmer (1974) across internal control, ecological validity, population bias, ethics and real-world legal impact.</p>
-<h4>1. Methodological Strengths and Weaknesses</h4>
+` + figure(
+      'as-psych-l4-p9-loftus-eval.png',
+      'Four-card 2D textbook grid Evaluating Loftus and Palmer (1974): 1. High Lab Control (Standardised Crash Clips), 2. Artificial Setting (Low Emotional Stress), 3. Student Sample (Young Drivers Only), and 4. Police Reform (Cognitive Interview).',
+      'Balancing high laboratory control and policing reform against ecological-validity challenges from real-life crime witnesses (Yuille and Cutshall, 1986).'
+    ) + String.raw`<h4>1. Methodological Strengths and Weaknesses</h4>
 <ul>
 <li><strong>High internal validity and replicability:</strong> Standardised film clips, identical questionnaire layouts and random/controlled allocation isolated the single critical verb (IV) from extraneous background variables, proving a direct cause-and-effect link between post-event language and memory reconstruction.</li>
 <li><strong>Low ecological validity and lack of emotional consequence:</strong> Watching silent driver-safety film clips in a safe university classroom carries zero personal shock, adrenaline or judicial gravity! When <strong>Yuille and Cutshall (1986)</strong> interviewed <strong>13 real-life eyewitnesses</strong> to an actual fatal gun-shop shooting in Vancouver five months after the crime—deliberately inserting two misleading questions (including a smashed/hit panel check)—witnesses proved <strong>remarkably accurate and resistant to leading questions</strong>, suggesting emotional arousal in real trauma strengthens central memory encoding! Furthermore, Foster et al. (1994) found lab participants gave far more accurate identifications when told their testimony would be used in a real criminal trial rather than an academic exercise (<strong>consequentiality</strong>).</li>
@@ -252,7 +285,11 @@ module.exports = [
     order: 10,
     title: 'Evaluating the Cognitive Approach as a Whole',
     content: String.raw`<p>Synthesise the overall strengths and limitations of the cognitive approach for high-tariff Unit 1 evaluation questions.</p>
-<h4>Major Strengths of the Cognitive Approach</h4>
+` + figure(
+      'as-psych-l4-p10-eval.png',
+      '2D textbook comparison diagram Evaluating the Cognitive Approach: Core Strengths (Controlled Lab Inference, Effective CBT and Police Reform, Soft Determinism Agency) versus Core Limitations (Machine Reductionism, Neglects Human Emotion, Artificial Lab Tasks).',
+      'Core evaluative strengths and limitations of the cognitive approach for WJEC Unit 1 essays.'
+    ) + String.raw`<h4>Major Strengths of the Cognitive Approach</h4>
 <ul>
 <li><strong>Scientific rigour combined with mental depth:</strong> Unlike behaviourism (which threw out the mind to stay scientific) and psychoanalysis (which studied the mind unscientifically), cognitive psychology applies controlled experimental manipulation, reaction-time measurement and cognitive neuroscience (pairing cognitive tasks with fMRI/PET!) to study thought objectively.</li>
 <li><strong>Practical real-world impact across society:</strong> Spawned gold-standard <strong>CBT/REBT</strong> therapies, transformed police eyewitness interviewing (Cognitive Interview), improved aviation cockpit design and classroom revision science (retrieval practice and Dual Coding), and laid foundations for modern Artificial Intelligence.</li>
@@ -277,7 +314,12 @@ module.exports = [
   {
     order: 11,
     title: 'Comparing the Cognitive Approach Across Unit 1',
-    content: String.raw`<p>Keep these crisp synoptic bridges ready for Unit 1 comparison essays:</p>
+    content: String.raw`<p>Keep these crisp synoptic bridges ready for Unit 1 comparison essays:</p>` +
+    figure(
+      'as-psych-approaches-spectrum.png',
+      '2D textbook spectrum placing all five WJEC Unit 1 psychological approaches along the Scientific Rigour continuum from Objective Lab Science (Biological, Behaviourist, Cognitive) through Positive Psychology to Subjective Clinical Interpretation (Psychodynamic).',
+      'Comparing Cognitive psychology across the five WJEC Unit 1 approaches on scientific inference, determinism and clinical application.'
+    ) + String.raw`
 <ul>
 <li><strong>Cognitive vs Behaviourist:</strong> Both champion laboratory experiments and combine smoothly in <strong>CBT</strong> (cognitive restructuring + behavioural experiments!). However, Cognitive opens the mental "black box" via inference and schemas, embraces <em>interactionism</em> (innate information-processing architecture shaped by experiential schemas) rather than pure blank-slate nurture, and holds <strong>soft determinism</strong> rather than Skinnerian hard environmental determinism.</li>
 <li><strong>Cognitive vs Biological:</strong> Modern <strong>cognitive neuroscience</strong> marries the two (mapping where working memory and schemas run on fMRI hardware!). Yet pure Cognitive focuses on functional mental software (modifiable via talking CBT) rather than deterministic neurochemistry (modified passively via SSRIs).</li>
@@ -312,7 +354,11 @@ That is $\frac{16}{6} \approx 2.67$ times as many false broken-glass memories wh
     title: 'Worked Clinical Application: CBT versus REBT on an Unseen Case',
     content: String.raw`<p>Practise distinguishing Beck CBT from Ellis REBT when presented with an unseen student stem.</p>` +
     callout('case', 'Scenario:', 'Rhodri, aged 17, received a C grade on his first AS Geography essay. Since that day, he has stopped putting his hand up in class, stopped revising, and tells his tutor: "Getting a C proves I am completely thick. Every single piece of work I hand in MUST be an A, otherwise there is no point trying and my future is ruined."') +
-    String.raw`<h4>Applying Both Cognitive Therapies</h4>
+    String.raw`` + figure(
+      'as-psych-l4-p13-cbt-vs-rebt.png',
+      '2D textbook comparison diagram contrasting Beck CBT Approach (Negative Cognitive Triad, Collaborative Socratic Style, Behavioural Experiments) with Ellis REBT Approach (ABCDE Irrational Beliefs, Direct Logical Disputing, Effective New Philosophy).',
+      'Side-by-side clinical comparison of Aaron Beck collaborative CBT and Albert Ellis confrontational ABCDE REBT.'
+    ) + String.raw`<h4>Applying Both Cognitive Therapies</h4>
 <ul>
 <li><strong>Beck CBT formulation and intervention:</strong> Rhodri exhibits Beck <strong>Negative Cognitive Triad</strong>—self (<em>"I am completely thick"</em>), world/work (<em>"there is no point trying"</em>) and future (<em>"my future is ruined"</em>)—fuelled by <em>all-or-nothing thinking</em> and <em>catastrophising</em>. A CBT therapist would ask Rhodri to keep a thought diary, use gentle <strong>Socratic reality-testing</strong> (<em>"What grades did you achieve at GCSE that contradict 'completely thick'? Does one early AS essay determine your final summer grade?"</em>), and set a <strong>behavioural experiment</strong> (asking one question in Geography class and submitting one redrafted paragraph to test whether his grade improves).</li>
 <li><strong>Ellis REBT (ABCDE) intervention:</strong> Here <strong>A</strong> = receiving a C grade; <strong>B</strong> = irrational "musturbatory" belief (<em>"Every piece of work MUST be an A"</em>); <strong>C</strong> = giving up revision and classroom avoidance. An REBT therapist would directly <strong>Dispute (D)</strong> B logically (<em>"How does getting one C logically make you 'completely thick'?"</em>) and pragmatically (<em>"Is demanding perfection helping you revise, or is it guaranteeing lower marks?"</em>) to build an <strong>Effective new philosophy (E)</strong>: <em>"I would prefer an A, and a C on my first AS essay simply shows me which exam technique to practise next."</em></li>

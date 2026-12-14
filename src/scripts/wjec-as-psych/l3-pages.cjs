@@ -18,7 +18,12 @@ module.exports = [
 <li><strong>Therapies:</strong> <em>systematic desensitisation</em> (Wolpe, 1958) and <em>aversion therapy</em>.</li>
 <li><strong>Classic evidence:</strong> <strong>Watson and Rayner (1920)</strong> <em>Conditioned emotional reactions</em> ("Little Albert").</li>
 <li><strong>Evaluation and comparison:</strong> scientific rigour and phobia treatments weighed against environmental determinism, mechanistic reductionism and overlooking cognition/genetics.</li>
-</ul>` + checkpoint(
+</ul>` +
+    figure(
+      'as-psych-l3-p1-revolution.png',
+      '2D textbook diagram of the Behaviourist Black-Box Model: Observable Stimulus (S) -> Unobservable Mind (Black Box Ignored) -> Measurable Response (R).',
+      'Watson (1913) radical behaviourist manifesto: psychology restricts itself to publicly observable environmental stimuli and measurable behavioural responses.'
+    ) + checkpoint(
       'Why did John B. Watson (1913) insist that psychology must restrict its subject matter to observable stimuli and responses?',
       [
         { label: 'Because internal mental states and unconscious wishes cannot be directly observed, measured or objectively verified like natural science variables', correct: true, feedback: 'Exactly right. Behaviourists embraced positivism: only publicly observable environmental stimuli and behavioural responses can be measured reliably and falsified in controlled experiments.' },
@@ -33,7 +38,11 @@ module.exports = [
     order: 2,
     title: 'Assumptions 1 and 3: Blank Slate (Tabula Rasa) and Animal-Human Continuity',
     content: String.raw`<p>Before diving into the mechanics of conditioning, nail the two foundational philosophical assumptions specified by WJEC.</p>
-<h4>1. The Blank Slate (Tabula Rasa)</h4>
+` + figure(
+      'as-psych-l3-p2-assumptions.png',
+      '2D textbook diagram of Core Behaviourist Assumptions: Blank Slate (Tabula Rasa: No Innate Personality, Shaped by Environment) alongside Species Continuity (Shared Learning Laws, Lab Animal Research).',
+      'Foundational philosophical pillars of behaviourism: extreme environmental nurture and evolutionary continuity of associative learning across species.'
+    ) + String.raw`<h4>1. The Blank Slate (Tabula Rasa)</h4>
 <p>Borrowing a phrase from seventeenth-century empiricist philosopher <strong>John Locke</strong>, behaviourists assume that apart from a tiny handful of innate survival reflexes (such as sucking, blinking, sneezing and startling at a sudden loud crack), every human infant enters the world as a <strong>blank slate (<em>tabula rasa</em>)</strong>. Personality traits, phobias, language habits, aggression, musical skill and moral conduct are <strong>not</strong> inherited in DNA; they are etched onto that slate entirely by environmental experience after birth (extreme <strong>nurture</strong>).</p>
 <p>Quick check: what hopeful implication AND what dangerous implication follow if human beings are truly blank slates?</p>
 <p>Hopeful: any maladaptive habit, phobia or offending behaviour that was <em>learned</em> can in principle be <em>unlearned</em> by redesigning the environment! Dangerous: total environmental control could theoretically be used by authoritarian regimes or advertisers to engineer compliance.</p>
@@ -75,7 +84,11 @@ module.exports = [
     order: 4,
     title: 'Assumption 2 Part B: Operant Conditioning (Skinner, 1938)',
     content: String.raw`<p>Classical conditioning explains involuntary reflexes like salivating, blinking or flinching in fear, yet most everyday actions—revising for an exam, texting a partner, stealing a wallet—are active, voluntary choices! Building on Edward Thorndike (1898) <em>Law of Effect</em>, <strong>B.F. Skinner (1938, 1953)</strong> demonstrated through controlled <strong>Skinner box</strong> experiments with rats and pigeons that voluntary <em>operant</em> behaviours are shaped and maintained by their environmental <strong>consequences</strong>.</p>
-<h4>Distinguishing the Three Consequences Precisely</h4>
+` + figure(
+      'as-psych-l3-p4-operant.png',
+      '2D textbook diagram of Operant Conditioning Consequences: 1. Positive Reinforcement (Add Pleasant Reward, Increases Behaviour), 2. Negative Reinforcement (Remove Unpleasant State, Increases Behaviour), and 3. Punishment (Apply Aversive Cost, Decreases Behaviour).',
+      'Skinner (1938) three operant consequences: remember that both positive and negative reinforcement increase future behaviour, whereas punishment decreases it.'
+    ) + String.raw`<h4>Distinguishing the Three Consequences Precisely</h4>
 <ul>
 <li><strong>Positive reinforcement:</strong> <em>adding</em> a pleasant, rewarding stimulus immediately after a behaviour (such as a food pellet dropping when a rat presses a lever, or teacher praise after neat homework), which <strong>increases</strong> the future likelihood of repeating that behaviour.</li>
 <li><strong>Negative reinforcement:</strong> <em>removing or escaping</em> an unpleasant, aversive stimulus when a behaviour is performed (such as a rat pressing a lever to switch off a mild electric floor grid, or taking paracetamol to stop a headache, or avoiding a feared spider by crossing the street!), which also <strong>increases</strong> the future likelihood of that behaviour.</li>
@@ -98,7 +111,11 @@ module.exports = [
     order: 5,
     title: 'Applying Behaviourist Assumptions to Relationship Formation',
     content: String.raw`<p>How can cold conditioning laws explain something as warm as falling in love or choosing a close romantic partner? Donn Byrne and Gerald Clore (1970) <strong>Reward-Affect Model of Interpersonal Attraction</strong> combines both classical and operant conditioning seamlessly.</p>
-<h4>1. Classical Conditioning in Relationship Formation (Association with Positive Affect)</h4>
+` + figure(
+      'as-psych-l3-p5-relationships.png',
+      '2D textbook diagram of Conditioning in Romantic Attraction: 1. Classical Association (Pleasant Event UCS -> Paired With Stranger NS -> Warm Attraction CR) and 2. Operant Reciprocity (Warm Praise Positive Reward and Stress Relief Negative Reinforcement).',
+      'Byrne and Clore (1970) Reward-Affect Model combining classical affect association with operant social reinforcement in relationship formation.'
+    ) + String.raw`<h4>1. Classical Conditioning in Relationship Formation (Association with Positive Affect)</h4>
 <p>Imagine meeting someone new (initially a <strong>Neutral Stimulus, NS</strong>) at a joyful summer concert, over delicious food, or while friends are laughing warmly. Those pleasant environmental events act as <strong>Unconditioned Stimuli (UCS)</strong> that naturally elicit relaxed happiness and physiological pleasure (<strong>Unconditioned Response, UCR</strong>). Through repeated pairing in shared enjoyable settings, the new person becomes a <strong>Conditioned Stimulus (CS)</strong> whose mere voice, message or presence now evokes warm positive affect (<strong>Conditioned Response, CR</strong>)—even if they were merely a bystander when you felt great!</p>
 <p>Empirical proof is ingenious: Griffitt and Veitch (1971) placed strangers in either a comfortable room ($23^\circ\text{C}$, low crowding) or a hot, stifling, overcrowded room ($34^\circ\text{C}$). Participants rated an identical stranger as significantly <em>less</em> attractive and likeable in the hot uncomfortable room, because unpleasant physiological discomfort became classically associated with the stranger! Conversely, May and Hamilton (1973) found women rated photographs of men significantly more attractive when pleasant rock music played in the background than when unpleasant avant-garde noise played.</p>
 <h4>2. Operant Conditioning in Relationship Formation (Direct Reward and Relief)</h4>
@@ -116,7 +133,11 @@ module.exports = [
     order: 6,
     title: 'Behaviourist Therapy 1: Systematic Desensitisation (Wolpe, 1958)',
     content: String.raw`<p>If phobias are maladaptive fear responses acquired through classical conditioning (and maintained via operant avoidance), then behaviourist therapy can cure them directly by <strong>counter-conditioning</strong>—without spending three years analysing childhood dreams! South African psychiatrist <strong>Joseph Wolpe (1958)</strong> developed <strong>Systematic Desensitisation (SD)</strong> based on the physiological principle of <strong>reciprocal inhibition</strong>: it is physiologically impossible for the autonomic nervous system to be deeply relaxed (parasympathetic calm) and acutely terrified (sympathetic fight-or-flight) at the exact same instant. If deep relaxation inhibits anxiety whenever the phobic stimulus appears, relaxation replaces fear as the new conditioned response.</p>
-<h4>The Three Main Components of Systematic Desensitisation</h4>
+` + figure(
+      'as-psych-l3-p6-sd.png',
+      'Three-step 2D textbook diagram of Systematic Desensitisation (Wolpe, 1958): 1. Relaxation Training (Deep Muscle Calm) -> 2. Fear Hierarchy (Graded Steps 10 to 100) -> 3. Reciprocal Inhibition (Calm Replaces Fear).',
+      'Wolpe (1958) three-part systematic desensitisation protocol: parasympathetic muscle calm physiologically inhibits sympathetic fear at each graded step.'
+    ) + String.raw`<h4>The Three Main Components of Systematic Desensitisation</h4>
 <ol>
 <li><strong>Progressive Muscle Relaxation (PMR) training:</strong> the therapist teaches the client to tense and release muscle groups systematically alongside slow diaphragmatic breathing until they can enter deep physiological calm on command.</li>
 <li><strong>Constructing a collaborative Fear / Anxiety Hierarchy:</strong> client and therapist co-design a graded ladder of 8 to 12 phobia-related steps ranked from least frightening (e.g. score $10/100$: looking at a cartoon drawing of a spider across the room) up to the ultimate target ($100/100$: letting a live house spider walk across one's open palm).</li>
@@ -136,7 +157,11 @@ module.exports = [
     order: 7,
     title: 'Behaviourist Therapy 2: Aversion Therapy, Plus Therapy Evaluation',
     content: String.raw`<p>While systematic desensitisation eliminates an unwanted <em>fear</em>, <strong>aversion therapy</strong> tackles the opposite problem: eliminating an unwanted <strong>desirable habit or compulsion</strong> (such as alcohol dependence, smoking or gambling) by using classical counter-conditioning to pair the tempting stimulus with an intensely unpleasant physical reaction.</p>
-<h4>Main Components of Aversion Therapy</h4>
+` + figure(
+      'as-psych-l3-p7-aversion.png',
+      '2D textbook diagram of Aversion Therapy and Evaluation: Counter-Conditioning Flow (Alcohol + Disulfiram Drug -> Nausea Reflex UCR -> Conditioned Revulsion CR) alongside Therapy Evaluation (75% Phobia Cure in SD, High Aversion Relapse, Ethical Harm Concerns).',
+      'Chemical counter-conditioning in aversion therapy contrasted with the clinical effectiveness and ethical profile of behaviourist therapies.'
+    ) + String.raw`<h4>Main Components of Aversion Therapy</h4>
 <ul>
 <li><strong>Chemical aversion for alcohol dependence (Disulfiram / Antabuse):</strong> Normally, the sight, smell and taste of alcohol act as a CS eliciting pleasurable anticipation. The patient takes <strong>disulfiram (Antabuse)</strong>, which blocks the liver enzyme acetaldehyde dehydrogenase. If the patient drinks alcohol (NS/target stimulus), toxic acetaldehyde builds up within minutes, acting as a powerful <strong>UCS</strong> that triggers violent nausea, flushing, pounding headache and vomiting (<strong>UCR</strong>). After repeated pairings under clinical supervision, the smell and taste of alcohol become a <strong>CS</strong> triggering conditioned nausea and revulsion (<strong>CR</strong>).</li>
 <li><strong>Rapid smoking and covert sensitisation:</strong> For smoking, clients puff every six seconds in a closed room until throat irritation and dizziness associate cigarettes with revulsion; in <em>covert sensitisation</em> (Cautela, 1967), clients vividly <em>imagine</em> the addictive act paired with graphic scenes of nausea, avoiding physical medical risk!</li>
@@ -162,7 +187,11 @@ module.exports = [
 </ol>
 <h4>Participant and Pre-Conditioning Baseline Screening (Age ~9 Months)</h4>
 <p><strong>"Albert B."</strong> was the healthy, stolid, phlegmatic infant son of a wet-nurse working at the Harriet Lane Home for Invalid Children. At roughly <strong>8 months 26 days</strong>, Watson and Rayner conducted baseline emotional screening: Albert was shown a <strong>white laboratory rat, a rabbit, a dog, a monkey, masks with and without hair, cotton wool and burning newspaper</strong>. Albert showed <strong>zero fear</strong> toward any of them, reaching out curiously to touch them! Separately, Watson struck a <strong>four-foot suspended steel bar ($1.2\text{ m}$ long)</strong> with a carpenter's hammer right behind Albert's head: Albert startled violently, gasped, trembled and burst into tears—identifying a reliable innate <strong>UCS $\rightarrow$ UCR</strong>.</p>
-<h4>Conditioning Procedure (Starting at 11 Months 3 Days)</h4>
+` + figure(
+      'as-psych-l3-p8-albert-method.png',
+      'Three-stage 2D textbook diagram of Watson and Rayner (1920) Procedure: 1. Baseline (~9 Months: White Rat NS No Fear; Loud Steel Bar UCS Fear) -> 2. Acquisition (11 Months: 7 Pairings of Rat + Loud Bar) -> 3. Conditioned Phobia (White Rat Alone CS: Crying CR).',
+      'Conditioning emotional fear in Little Albert across baseline screening, joint acquisition trials and conditioned phobia emergence.'
+    ) + String.raw`<h4>Conditioning Procedure (Starting at 11 Months 3 Days)</h4>
 <ul>
 <li><strong>Session 1 (11 months 3 days, 2 pairings):</strong> The white rat (NS) was placed near Albert; the instant his hand touched the rat's fur, the steel bar was struck loudly behind him (UCS). Albert jumped violently and buried his face in the mattress, though he did not yet cry. On the second pairing, he jumped and whimpered. Watson paused for one week so as not to "disturb the child too seriously".</li>
 <li><strong>Session 2 (11 months 10 days, 5 further pairings = 7 pairings total):</strong> Presented with the rat alone first, Albert stared warily and pulled his hand back. Five more joint rat + loud-bar pairings (plus solo test presentations) were administered. By trial 8, the instant the <strong>white rat (now CS)</strong> appeared <strong>alone without any noise</strong>, Albert cried immediately, turned sharply to the left and crawled away so rapidly they barely caught him before he tumbled off the table (<strong>Conditioned Response, CR</strong>)!</li>
@@ -181,7 +210,11 @@ module.exports = [
     order: 9,
     title: 'Watson and Rayner (1920): Generalisation, Persistence and Conclusions',
     content: String.raw`<p>Track carefully what happened at each follow-up session—these exact timelines and test objects distinguish full-mark answers.</p>
-<h4>1. Five Days Later (11 Months 15 Days): Testing Stimulus Generalisation</h4>
+` + figure(
+      'as-psych-l3-p9-albert-gen.png',
+      '2D textbook diagram of Little Albert Generalisation and Control: Generalised Fear Stimuli (Live White Rabbit, Furry Dog, Sealskin Fur Coat, Bearded Santa Mask) contrasted with Control and Persistence (Wooden Blocks: Calm Play; Fear Tested at 31 Days).',
+      'Stimulus generalisation to white furry objects alongside the crucial wooden-blocks baseline control check.'
+    ) + String.raw`<h4>1. Five Days Later (11 Months 15 Days): Testing Stimulus Generalisation</h4>
 <ul>
 <li><strong>Wooden blocks (control check!):</strong> Albert smiled, cooed and played happily with his wooden blocks as usual—proving he had not simply become afraid of the testing room or the researchers!</li>
 <li><strong>White rat alone:</strong> Immediate whimpering, turning away and crawling off.</li>
@@ -205,7 +238,11 @@ module.exports = [
     order: 10,
     title: 'Evaluating Watson and Rayner (1920): Methodology, Ethics and Social Implications',
     content: String.raw`<p>Few studies in psychology offer richer evaluation material than Little Albert. Balance its experimental innovations against glaring methodological flaws and ethical breaches.</p>
-<h4>1. Methodological Evaluation</h4>
+` + figure(
+      'as-psych-l3-p10-albert-eval.png',
+      'Four-card 2D textbook grid Evaluating Watson and Rayner (1920): 1. Single Infant N=1 (Low Population Validity), 2. Freshening Confound (Extra Noise Trials Added), 3. Severe Ethical Harm (Phobia Never Extinguished), and 4. Real-World Legacy (Therapy and Advertising).',
+      'Key methodological, ethical and applied evaluation points for Watson and Rayner (1920).'
+    ) + String.raw`<h4>1. Methodological Evaluation</h4>
 <ul>
 <li><strong>Single-case idiographic sample ($N = 1$):</strong> Studying one infant chosen specifically because he was unusually calm and stolid prevents confident population generalisation—and archival detective work by Hall Beck et al. (2009) and Fridlund et al. (2012) suggested "Albert B." may have been Douglas Merritte, an infant who suffered congenital neurological illness (hydrocephalus) and died at age six (though Powell et al., 2014 alternatively identified William Albert Barger, who lived to 87 and disliked dogs!), further questioning whether Albert was a "normal" infant.</li>
 <li><strong>Confounding "freshening" trials and thumb-sucking interference:</strong> Whenever Albert popped his thumb into his mouth, he became impervious to fear—so Watson and Rayner repeatedly pulled his thumb out! Worse still, they administered extra "re-conditioning" noise pairings at 11 months 20 days before testing one-month persistence, confounding whether the original conditioning truly lasted a month on its own!</li>
@@ -230,7 +267,11 @@ module.exports = [
     order: 11,
     title: 'Evaluating the Behaviourist Approach as a Whole',
     content: String.raw`<p>Evaluate the behaviourist approach systematically across scientific credibility, clinical utility and conceptual blind spots.</p>
-<h4>Major Strengths of the Behaviourist Approach</h4>
+` + figure(
+      'as-psych-l3-p11-eval.png',
+      '2D textbook comparison diagram Evaluating the Behaviourist Approach: Major Strengths (Controlled Lab Science, 75% Phobia Cure Rate, Observable Replication) versus Major Weaknesses (Ignores Mental Processes, Hard Environmental Determinism, Over-Reliance on Animals).',
+      'Weighing experimental objectivity and phobia-cure efficacy against mechanistic reductionism and hard environmental determinism.'
+    ) + String.raw`<h4>Major Strengths of the Behaviourist Approach</h4>
 <ul>
 <li><strong>Transformed psychology into a rigorous experimental science:</strong> By operationalising environmental stimuli (IV) and observable responses (DV) in controlled laboratories, behaviourism eliminated subjective introspection, enabled independent replication and established high internal validity.</li>
 <li><strong>Highly effective real-world applications:</strong> Systematic desensitisation cures ~75% of specific phobias quickly; operant token economies structure classrooms, psychiatric rehabilitation and Applied Behaviour Analysis (ABA) for autism; and variable-ratio schedules explain compulsive slot-machine gambling.</li>
@@ -247,7 +288,12 @@ module.exports = [
   {
     order: 12,
     title: 'Comparing the Behaviourist Approach Across Unit 1',
-    content: String.raw`<p>Practise pairing Behaviourism cleanly against any other Unit 1 approach:</p>
+    content: String.raw`<p>Practise pairing Behaviourism cleanly against any other Unit 1 approach:</p>` +
+    figure(
+      'as-psych-approaches-spectrum.png',
+      '2D textbook spectrum placing all five WJEC Unit 1 psychological approaches along the Scientific Rigour continuum from Objective Lab Science (Biological, Behaviourist, Cognitive) through Positive Psychology to Subjective Clinical Interpretation (Psychodynamic).',
+      'Locating Behaviourism alongside Biological, Cognitive, Positive and Psychodynamic psychology on scientific rigour and methodology.'
+    ) + String.raw`
 <ul>
 <li><strong>Behaviourist vs Biological:</strong> <em>Similarity:</em> Both are deterministic, reductionist and fiercely committed to objective experimental science (and both use animal models!). <em>Difference:</em> Extreme <strong>nurture</strong> (blank slate conditioning) vs <strong>nature</strong> (genes, brain lobes, neurotransmitters), and behavioural exposure therapy vs physical drugs/psychosurgery.</li>
 <li><strong>Behaviourist vs Cognitive:</strong> <em>Similarity:</em> Both use controlled laboratory experiments and combine harmoniously in modern <strong>Cognitive Behavioural Therapy (CBT)</strong>! <em>Difference:</em> Behaviourism treats the mind as an unscientific "black box" (S $\rightarrow$ R), whereas Cognitive psychology places internal mental mediation (S $\rightarrow$ O $\rightarrow$ R: schemas, memory reconstruction) at centre stage, adopting soft rather than hard determinism.</li>
@@ -266,7 +312,11 @@ module.exports = [
 <li><strong>Acquisition via classical conditioning:</strong> At age seven, dogs were initially a Neutral Stimulus (NS). Being knocked down and barked at loudly acted as an Unconditioned Stimulus (UCS) eliciting automatic terror and adrenaline (UCR). Through single-trial traumatic pairing, dogs became a Conditioned Stimulus (CS) triggering conditioned panic (CR), which generalised to all dog breeds.</li>
 <li><strong>Maintenance via operant negative reinforcement:</strong> Every time Niamh crosses the road or turns down the park job, she escapes unpleasant anxiety. That immediate relief <strong>negatively reinforces</strong> avoidance, preventing natural extinction because she never stays near calm dogs long enough to learn they are harmless.</li>
 </ul>
-<h4>2. Tailored Three-Stage Systematic Desensitisation Plan</h4>
+` + figure(
+      'as-psych-l3-p13-hierarchy.png',
+      'Five-rung 2D textbook ladder of a Graded Dog-Phobia Hierarchy rising from Step 1 (15): Puppy Photograph, Step 2 (35): Silent Dog Video, Step 3 (55): Calm Spaniel at 15m, Step 4 (80): Leashed Alsatian at 1m, up to Step 5 (100): Stroking Calm Dog.',
+      'Worked collaborative anxiety hierarchy for Niamh dog phobia: relaxation must completely inhibit anxiety at each rung before advancing.'
+    ) + String.raw`<h4>2. Tailored Three-Stage Systematic Desensitisation Plan</h4>
 <ol>
 <li><strong>Relaxation training:</strong> Teach Niamh diaphragmatic slow breathing and Progressive Muscle Relaxation until she can lower her heart rate reliably.</li>
 <li><strong>Collaborative anxiety hierarchy (0 to 100):</strong> Step 1 (15): looking at a photograph of a small puppy; Step 2 (35): watching a silent video clip of a Labrador; Step 3 (55): standing $15\text{ metres}$ from a calm, leashed spaniel behind a fence; Step 4 (80): standing $1\text{ metre}$ from a calm leashed Alsatian with a handler; Step 5 (100): gently stroking the calm Alsatian's back.</li>

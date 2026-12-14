@@ -32,7 +32,11 @@ module.exports = [
     order: 2,
     title: 'Deciding on a Research Question: Directional, Non-Directional and Null Hypotheses',
     content: String.raw`<p>Once you have operationalised your IV and DV (or your two co-variables in a correlation!), WJEC expects you to write the exact type of <strong>hypothesis</strong> requested in the stem—and justify why you chose directional vs non-directional!</p>
-<h4>1. Alternative / Experimental Hypotheses ($H_1$)</h4>
+` + figure(
+      'as-psych-l9-hypotheses.png',
+      '2D textbook diagram summarising Psychological Hypotheses (Null, Directional One-Tailed, and Non-Directional Two-Tailed) alongside Independent Groups, Repeated Measures, and Matched Pairs designs.',
+      'Choosing between directional, non-directional and null hypotheses alongside core experimental design structures.'
+    ) + String.raw`<h4>1. Alternative / Experimental Hypotheses ($H_1$)</h4>
 <ul>
 <li><strong>Directional (One-Tailed) Hypothesis:</strong> States the <strong>exact direction</strong> of the predicted difference or correlation (e.g. <em>higher, faster, more errors, positive correlation</em>).
   <ul><li><em>When to use it:</em> <strong>ONLY when previous published psychological research or established theory already points clearly in one direction!</strong></li>
@@ -70,7 +74,11 @@ module.exports = [
     order: 4,
     title: 'Methodologies 1: The Four Types of Experiment and Location of Research',
     content: String.raw`<p>WJEC specifies both <strong>Methodologies</strong> and <strong>Location of research</strong>. Compare all four experimental methods cleanly:</p>
-<table style="width:100%;border-collapse:collapse;margin:0.8rem 0;font-size:0.86rem;">
+` + figure(
+      'as-psych-l9-methods-overview.png',
+      'Four-card 2D textbook overview of Psychological Research Methods: Experiments (IV/DV Control vs Ecological Validity), Observations (Naturalistic vs Reactivity), Self-Report (Internal Beliefs vs Social Desirability), and Developmental Designs.',
+      'Overview of the major psychological research methodologies and their signature trade-offs.'
+    ) + String.raw`<table style="width:100%;border-collapse:collapse;margin:0.8rem 0;font-size:0.86rem;">
 <thead>
 <tr style="background:#eff6ff;border-bottom:2px solid #93c5fd;">
 <th style="padding:0.5rem;text-align:left;">Experiment Type</th>
@@ -247,7 +255,11 @@ $$\text{Number from stratum} = \frac{\text{Stratum population}}{\text{Total targ
     order: 11,
     title: 'BPS Ethical Guidelines and Practical Ways to Deal With Ethical Issues',
     content: String.raw`<p>In WJEC Unit 2 Section B, identifying an ethical issue earns only half the marks—you must also state a <strong>concrete, practical way of dealing with it</strong> under the <strong>British Psychological Society (BPS) Code of Human Research Ethics</strong> (built on four pillars: <em>Respect, Competence, Responsibility, Integrity</em>):</p>
-<table style="width:100%;border-collapse:collapse;margin:0.8rem 0;font-size:0.86rem;">
+` + figure(
+      'as-psych-l9-controls-ethics.png',
+      '2D textbook diagram comparing Methodological Controls (Standardised Procedure, Counterbalancing ABBA, Randomisation, Single/Double-Blind) with BPS Ethical Safeguards (Informed Consent, Right to Withdraw, Protection from Harm, Full Debriefing).',
+      'Pairing procedural controls for internal validity with practical BPS Code of Human Research Ethics safeguards.'
+    ) + String.raw`<table style="width:100%;border-collapse:collapse;margin:0.8rem 0;font-size:0.86rem;">
 <thead>
 <tr style="background:#eff6ff;border-bottom:2px solid #93c5fd;">
 <th style="padding:0.5rem;text-align:left;">Ethical Issue</th>

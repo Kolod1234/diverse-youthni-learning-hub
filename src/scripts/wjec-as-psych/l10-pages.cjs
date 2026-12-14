@@ -10,7 +10,11 @@ module.exports = [
     order: 1,
     title: 'Levels of Measurement: Nominal, Ordinal and Interval/Ratio Data',
     content: String.raw`<p>Welcome to our tenth and final lesson of <strong>WJEC AS Psychology</strong>! Once a psychologist collects raw numbers—whether eye-fixation milliseconds, Likert happiness ratings or tallies of who obeyed to $450\text{V}$—their very first analytical decision is identifying the <strong>level of measurement</strong> of the data. Why does this matter so much? Because the level of measurement dictates which <strong>average</strong> (mode, median or mean) and which <strong>graph</strong> (bar chart or histogram) is mathematically valid!</p>
-<h4>The Three Levels of Measurement</h4>
+` + figure(
+      'as-psych-l10-levels-descriptives.png',
+      'Three-column 2D textbook diagram matching Nominal Data (categories -> Mode), Ordinal Data (ranked -> Median & Range), and Interval Data (equal objective units -> Mean & Standard Deviation).',
+      'How the three levels of measurement determine the mathematically appropriate average and dispersion statistic.'
+    ) + String.raw`<h4>The Three Levels of Measurement</h4>
 <ol>
 <li><strong>Nominal Data ("Naming / Categorical data"):</strong> The simplest level! Participants or items are sorted into discrete, mutually exclusive <strong>named categories</strong>, and we count how many fall into each box (frequencies). There is no numerical continuum between categories: nobody can be "halfway between Smashed and Hit group" or "1.4th favourite revision method"!
   <ul><li><em>Psychology examples:</em> Obeyed to 450V vs Defied ($26$ vs $14$ in Milgram); Saw broken glass Yes vs No ($16$ vs $34$ in Loftus & Palmer Exp 2); Attachment type (Secure, Avoidant, Resistant).</li></ul>
@@ -136,7 +140,11 @@ $$\text{Angle in degrees} = \frac{\text{Category frequency}}{\text{Total sample 
     order: 6,
     title: 'Normal vs Skewed Distributions (Bridge to Advanced Data Interpretation)',
     content: String.raw`<p>When you plot a histogram or smooth frequency curve of height, IQ or memory span across hundreds of people, what shape appears—and what happens when a test is way too easy or way too hard?</p>
-<ul>
+` + figure(
+      'as-psych-l10-distributions.png',
+      'Three-panel 2D textbook plot comparing Normal Distribution (symmetrical bell curve with Mean = Median = Mode), Positive Skew (long right tail with Mode < Median < Mean), and Negative Skew (long left tail with Mean < Median < Mode).',
+      'Comparing normal, positively skewed and negatively skewed frequency curves: notice how extreme tail scores pull the mean away from the mode.'
+    ) + String.raw`<ul>
 <li><strong>1. Normal Distribution (Symmetrical "Bell Curve"):</strong> Most people cluster right in the middle, tapering symmetrically into rare high and low tails. Crucially, in a pure normal distribution, the <strong>Mean, Median and Mode all sit at the EXACT same central peak</strong>!</li>
 <li><strong>2. Positively Skewed Distribution (Long tail stretches RIGHT toward high numbers):</strong> Happens when a test is <strong>too difficult</strong> (e.g. a brutal Olympiad paper where almost everyone scores $10\text{–}25\%$, and two geniuses score $95\%$!). Those rare high outliers pull the Mean rightward toward the long tail: $\text{Mode} < \text{Median} < \text{Mean}$.</li>
 <li><strong>3. Negatively Skewed Distribution (Long tail stretches LEFT toward zero):</strong> Happens when a test is <strong>too easy</strong> (e.g. an AS driving hazard test where most sixth-formers score $85\text{–}100\%$, and two sleepy students score $15\%$!). Those rare low scores pull the Mean leftward: $\text{Mean} < \text{Median} < \text{Mode}$.</li>
@@ -152,7 +160,11 @@ $$\text{Angle in degrees} = \frac{\text{Category frequency}}{\text{Total sample 
     order: 7,
     title: 'Reliability: Internal and External Consistency + How to Assess and Improve Each!',
     content: String.raw`<p>Students lose easy marks by treating <strong>reliability</strong> and <strong>validity</strong> as synonyms—never mix them up! <strong>Reliability means CONSISTENCY and REPLICABILITY</strong>: if a bathroom scale weighs a $70\text{ kg}$ person as $75\text{ kg}$ every single morning without wavering, that scale is <strong>100% reliable</strong> (consistent!), even though it is invalid (off by $5\text{ kg}$)!</p>
-<h4>1. Internal Reliability (Consistency WITHIN a multi-item test/questionnaire)</h4>
+` + figure(
+      'as-psych-l10-reliability-validity.png',
+      '2D textbook diagram comparing Reliability (Consistency: Test-Retest, Inter-Rater, Split-Half; r >= 0.80) and Validity (Accuracy: Internal, Ecological, Population, Concurrent).',
+      'Distinguishing reliability (consistency across items, time or raters) from validity (accuracy and generalisability).'
+    ) + String.raw`<h4>1. Internal Reliability (Consistency WITHIN a multi-item test/questionnaire)</h4>
 <ul>
 <li><strong>Meaning:</strong> Do all 20 items inside your "Academic Stress Questionnaire" consistently measure the same underlying construct?</li>
 <li><strong>How to ASSESS it:</strong> The <strong>Split-Half Method</strong>: split the 20-item test into two halves (e.g. all 10 odd-numbered questions vs all 10 even-numbered questions) for every participant and correlate the two half-scores! A strong positive correlation ($r \ge +0.80$) proves high internal reliability.</li>
@@ -256,7 +268,11 @@ $$\text{Angle in degrees} = \frac{\text{Category frequency}}{\text{Total sample 
     order: 11,
     title: 'WJEC Unit 2 Section B Novel Scenario Design Blueprint (12-Mark "Design a Study" Questions)',
     content: String.raw`<p>One of the highest-scoring question types in WJEC Unit 2 Section B asks you to <strong>design a complete psychological investigation</strong> (experiment, observation, questionnaire or correlation) for a novel scenario. Memorise this <strong>7-Point Full-Marks Checklist</strong> so you never leave marks on the table:</p>
-<ol>
+` + figure(
+      'as-psych-l10-design-blueprint.png',
+      'Four-step 2D textbook flowchart for Designing a Psychological Investigation: 1. Define Variables & Hypothesis -> 2. Select Method & Design -> 3. Sampling & Controls -> 4. BPS Ethics & Analysis.',
+      'Structured visual blueprint for planning full-mark WJEC Unit 2 Section B novel study designs.'
+    ) + String.raw`<ol>
 <li><strong>Operationalised Hypothesis:</strong> State directional/non-directional $H_1$ (plus $H_0$ if helpful) with exact units!</li>
 <li><strong>Method & Experimental Design (with brief justification):</strong> e.g. Lab experiment using independent groups (avoids order effects) or repeated measures with ABBA counterbalancing (eliminates IQ/memory participant differences).</li>
 <li><strong>Sample & Sampling Method:</strong> Target population, exact sample size (e.g. $N = 40$) and step-by-step sampling procedure (e.g. stratified or random number generator from register).</li>

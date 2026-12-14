@@ -18,7 +18,12 @@ module.exports = [
 <li><strong>Therapy:</strong> understanding and evaluating how the approach treats distress through <em>drug therapy</em> or <em>psychosurgery</em> (we teach both so you are prepared for every question style).</li>
 <li><strong>Classic evidence:</strong> knowing and evaluating <strong>Raine, Buchsbaum and LaCasse (1997)</strong> on brain abnormalities in murderers pleaded Not Guilty by Reason of Insanity (NGRI).</li>
 <li><strong>Approach evaluation:</strong> weighing scientific strengths, determinism, reductionism and comparisons with the other four approaches.</li>
-</ul>` + checkpoint(
+</ul>` +
+    figure(
+      'as-psych-l1-p1-overview.png',
+      '2D textbook diagram of the Biological Approach in Psychology showing Phineas Gage (1848) frontal lobe injury leading to disinhibition on the left, and the three core biological pillars (Evolution and Genetics, Brain Localisation, and Neurotransmitters) on the right.',
+      'From Phineas Gage (1848) to modern neuroscience: physical brain mechanisms underpin the three core WJEC biological assumptions.'
+    ) + checkpoint(
       'In WJEC AS Unit 1, what is the central claim shared by all explanations within the biological approach?',
       [
         { label: 'All human behaviour is learned exclusively through environmental rewards and punishments after birth', correct: false, feedback: 'Not quite. Learning from environmental consequences is the central claim of the behaviourist approach rather than the biological approach.' },
@@ -34,7 +39,11 @@ module.exports = [
     title: 'Assumption 1: Evolutionary Influences on Human Behaviour',
     content: String.raw`<p>Why do human infants across every continent fear snakes, heights and strangers far more readily than they fear cars or electrical sockets, even though cars injure far more people in modern Northern Ireland and Wales? Charles Darwin (1859) theory of <strong>natural selection</strong> gives biological psychologists a powerful answer.</p>
 <p>Within any ancestral population, random genetic mutations create variation in physical and behavioural traits. Individuals who inherit traits better suited to surviving predators, finding calories or resisting disease in their <strong>Environment of Evolutionary Adaptedness (EEA)</strong> are more likely to survive to reproductive age and pass those alleles to their offspring. Over thousands of generations, adaptive behavioural tendencies become widespread across the species.</p>
-<h4>Natural selection and sexual selection</h4>
+` + figure(
+      'as-psych-l1-p2-evolution.png',
+      '2D textbook flowchart of Evolutionary Influences on Behaviour showing 1. Genetic Variation -> 2. Ancestral EEA -> 3. Survival Advantage -> 4. Inherited Trait, above summary bars for Natural Selection and Sexual Selection.',
+      'How evolutionary selection operates across generations: inherited alleles conferring survival or mating advantages in the EEA become widespread.'
+    ) + String.raw`<h4>Natural selection and sexual selection</h4>
 <p>Darwin (1871) added a second evolutionary mechanism: <strong>sexual selection</strong>. Even if a trait does not directly help an individual outrun a predator, it will still spread if it makes that individual more attractive to mates (<em>intersexual selection</em>) or helps them outcompete rivals of the same sex (<em>intrasexual competition</em>). Evolutionary psychologists such as Leda Cosmides and John Tooby (1997) argue that our modern skulls house a Stone Age brain: rapid technological change over the last ten thousand years has far outpaced slow genetic evolution, meaning we still carry adaptive modules shaped on the Pleistocene savannah, such as the acute <strong>fight-or-flight stress response</strong> and biological preparedness to fear ancestral hazards (Seligman, 1971).</p>` +
     callout('misconception', 'Watch out for Lamarckian phrasing:', 'Never write in an exam that ancestors "adapted their genes during their lifetime so their children would survive". Evolution acts on random inherited genetic variation: individuals who already carried advantageous alleles survived and reproduced at higher rates.') +
     practice(
@@ -106,7 +115,11 @@ module.exports = [
 <li><strong>Males</strong> evolved preferences for cues of youth and fertility (such as clear skin, lustrous hair and a waist-to-hip ratio near $0.7$, Singh, 1993) to maximise reproductive probability.</li>
 </ul>
 <p>David Buss (1989) surveyed <strong>10,047 participants across 37 cultures</strong> and confirmed that in 36 of 37 cultures women placed significantly higher value on a prospective partner financial prospects, while in all 37 cultures men rated physical attractiveness and youth higher.</p>
-<h4>2. Neurotransmitter assumption: Dopamine, norepinephrine and oxytocin</h4>
+` + figure(
+      'as-psych-l1-p5-relationships.png',
+      '2D textbook diagram of the Biology of Romantic Attraction comparing 1. Evolutionary Mate Choice (Female Investment -> Resource Cues; Male Gametes -> Fertility Cues) and 2. Neurochemistry of Love (Dopamine VTA Reward, Low Serotonin Preoccupation, Oxytocin Pair-Bonding).',
+      'Combining evolutionary mate-choice asymmetries (Trivers, 1972; Buss, 1989) with synaptic reward and attachment chemistry (Fisher et al., 2005).'
+    ) + String.raw`<h4>2. Neurotransmitter assumption: Dopamine, norepinephrine and oxytocin</h4>
 <p>Helen Fisher and colleagues (2005) placed newly infatuated couples into functional MRI scanners while viewing photographs of their beloved. Viewing the romantic partner strongly activated the <strong>ventral tegmental area (VTA)</strong> and caudate nucleus, flooding reward circuits with <strong>dopamine</strong> (producing intense focus, exhilaration and craving for the partner company) alongside elevated <strong>norepinephrine</strong> (racing heart and sleepless energy) and temporarily reduced <strong>serotonin</strong> (explaining intrusive, obsessive thoughts about the new partner, similar to OCD, Marazziti et al., 1999). During physical affection and intimacy, the hypothalamus releases the neuropeptides <strong>oxytocin</strong> and <strong>vasopressin</strong> (Young and Wang, 2004), cementing initial infatuation into calm, enduring pair-bonding.</p>` + checkpoint(
       'How does Fisher et al. (2005) neurochemical account explain the exhilarating, obsessive focus experienced during the early formation of a romantic relationship?',
       [
@@ -122,7 +135,11 @@ module.exports = [
     order: 6,
     title: 'Biological Therapy 1: Drug Therapy (Chemotherapy)',
     content: String.raw`<p>If psychological distress arises from disordered neurochemistry, then restoring chemical balance at the synapse should relieve symptoms. <strong>Drug therapy</strong> (psychopharmacology) uses psychoactive medications that cross the blood-brain barrier to alter neurotransmitter synthesis, release, receptor binding or reuptake. Learn two clear classes so you can illustrate how the main components of drug therapy operate.</p>
-<h4>1. Selective Serotonin Reuptake Inhibitors (SSRIs) for Depression and OCD</h4>
+` + figure(
+      'as-psych-l1-p6-drug-therapy.png',
+      '2D textbook diagram of Drug Therapy showing SSRI Action at the Synapse on the left (Presynaptic Serotonin Release -> SSRI Blocks Reuptake -> Prolonged Receptor Signalling) and three Psychoactive Drug Classes on the right (SSRIs: Boost Serotonin, Antipsychotics: Block D2, Benzodiazepines: Boost GABA).',
+      'Synaptic action of SSRIs alongside the three major psychoactive medication classes used in biological therapy.'
+    ) + String.raw`<h4>1. Selective Serotonin Reuptake Inhibitors (SSRIs) for Depression and OCD</h4>
 <p>Medications such as <strong>fluoxetine (Prozac)</strong>, sertraline and citalopram treat clinical depression and obsessive-compulsive disorder by targeting low synaptic serotonin. Normally, once serotonin is released into the synaptic cleft and stimulates postsynaptic receptors, presynaptic <strong>reuptake transporter proteins</strong> rapidly vacuum it back into the presynaptic terminal. An SSRI selectively binds to and blocks those reuptake transporters. Quick check: what happens to serotonin concentration in the synaptic cleft once reuptake is blocked?</p>
 <p>Serotonin remains in the cleft for longer and in higher concentration, repeatedly stimulating postsynaptic receptors and gradually triggering adaptive neuroplastic changes that lift mood and dampen obsessional anxiety over two to four weeks.</p>
 <h4>2. Antipsychotics and Benzodiazepines</h4>
@@ -137,7 +154,11 @@ module.exports = [
     order: 7,
     title: 'Evaluating Drug Therapy: Effectiveness and Ethical Considerations',
     content: String.raw`<p>WJEC specifies that every therapy must be evaluated on two explicit dimensions: <strong>effectiveness</strong> and <strong>ethical considerations</strong>. Structuring your evaluation around those headings guarantees focused AO3 credit.</p>
-<h4>1. Evaluating Effectiveness</h4>
+` + figure(
+      'as-psych-l1-p7-drug-eval.png',
+      '2D textbook comparison diagram Evaluating Biological Drug Therapy: Clinical Strengths (Strong Placebo RCT Evidence, Fast and Low Cognitive Effort, Cost-Effective NHS Access) versus Limitations and Ethics (Treats Symptoms Not Cause, Relapse and Placebo Debate, Side Effects and Consent).',
+      'Weighing strong double-blind clinical trial evidence against relapse risk, placebo debates and ethical consent safeguards.'
+    ) + String.raw`<h4>1. Evaluating Effectiveness</h4>
 <ul>
 <li><strong>Strong randomised controlled trial (RCT) support:</strong> Soomro et al. (2008) reviewed 17 double-blind placebo-controlled trials involving 3,097 OCD patients and found SSRIs were significantly more effective than sugar-pill placebos at reducing symptom severity on the Yale-Brown Obsessive Compulsive Scale. Similarly, Cipriani et al. (2018) network meta-analysis of 522 trials (over 116,000 patients) confirmed all 21 licensed antidepressants outperformed placebo in acute major depression.</li>
 <li><strong>Accessibility and low cognitive effort:</strong> Unlike Cognitive Behavioural Therapy, which requires high verbal motivation, homework and waiting lists, swallowing a daily tablet is practical for severely depressed or acutely psychotic patients who are initially too distressed to engage in talking therapy, and it is inexpensive for the NHS.</li>
@@ -162,7 +183,11 @@ module.exports = [
     order: 8,
     title: 'Biological Therapy 2: Psychosurgery and Modern Neurosurgery',
     content: String.raw`<p>Your second biological therapy option on the WJEC specification is <strong>psychosurgery</strong> (today termed <em>neurosurgery for mental disorder</em>, NMD): the deliberate destruction or targeted electrical modulation of specific brain tissue to relieve severe, treatment-resistant psychiatric illness. Directly grounded in the assumption of <strong>localisation of brain function</strong>, psychosurgery reasons that if dysfunctional neural circuits between the frontal cortex and limbic system generate crippling obsessions or depression, interrupting that specific pathway should halt the symptoms.</p>
-<h4>Historical prefrontal lobotomy versus modern stereotactic procedures</h4>
+` + figure(
+      'as-psych-l1-p8-psychosurgery.png',
+      '2D textbook diagram comparing 1930s Prefrontal Lobotomy (Crude Unmeasured Severing, Severe Apathy and Harm) with Modern Neurosurgery (3D MRI Stereotactic Frame, Targeted Cingulotomy, Reversible Deep Brain Stimulation).',
+      'Contrast historical unguided lobotomies with millimetre-precise MRI-guided stereotactic neurosurgery and reversible Deep Brain Stimulation.'
+    ) + String.raw`<h4>Historical prefrontal lobotomy versus modern stereotactic procedures</h4>
 <p>In 1935, Portuguese neurologist <strong>Egas Moniz</strong> introduced the prefrontal leucotomy, later popularised in the USA by <strong>Walter Freeman</strong> as the crude <em>transorbital ("ice-pick") lobotomy</em>: an instrument tapped behind the upper eyelid severed white-matter tracts indiscriminately in ten minutes. Tens of thousands of patients were left apathetic, emotionally blunted, epileptic or dead.</p>
 <p>Modern neurosurgery bears almost no resemblance to Freeman's procedure. Reserved strictly as a <strong>last resort</strong> when multiple drug trials and intensive CBT have failed, neurosurgeons use 3D MRI-guided <strong>stereotactic frames</strong> accurate to within a millimetre:</p>
 <ul>
@@ -190,7 +215,11 @@ module.exports = [
 <li><strong>Experimental group ($N = 41$):</strong> 39 men and 2 women living in California who had been charged with murder or manslaughter and entered an NGRI plea (reasons included schizophrenia [$n = 6$], head injury/organic brain damage [$n = 23$], psychoactive substance history [$n = 3$], affective disorder [$n = 2$], epilepsy [$n = 2$] and personality/paranoid disorder [$n = 5$]). Mean age was $34.3$ years; all were kept medication-free for at least two weeks before scanning (verified by urine screens).</li>
 <li><strong>Control group ($N = 41$):</strong> 39 men and 2 women (mean age $31.7$ years) individually <strong>matched</strong> to each murderer on <strong>sex, age</strong>, handedness/ethnicity where possible, and crucially <strong>schizophrenia diagnosis</strong> (6 controls also had schizophrenia, isolating violence from psychosis!). Healthy controls were screened to exclude physical illness, head injury or substance abuse.</li>
 </ul>
-<h4>Standardised Procedure</h4>
+` + figure(
+      'as-psych-l1-p9-raine-method.png',
+      'Four-step 2D textbook flowchart of Raine et al. (1997) PET Scan Procedure: 1. Matched Sample (41 NGRI vs 41 Controls) -> 2. FDG Injection (Glucose Tracer Uptake) -> 3. Target Task (32-Minute Visual CPT) -> 4. PET Scan (10 Brain Slices Imaged).',
+      'Standardised four-stage procedure in Raine, Buchsbaum and LaCasse (1997), isolating violent offending under controlled medication-free conditions.'
+    ) + String.raw`<h4>Standardised Procedure</h4>
 <ol>
 <li>Each participant practised a visual <strong>Continuous Performance Task (CPT)</strong> (detecting blurred target "O" stimuli on a screen to activate frontal attention circuits) 10 minutes before injection.</li>
 <li>Participants received an intravenous injection of <strong>fluorodeoxyglucose (FDG)</strong>, a radioactive glucose tracer absorbed hardest by whichever brain neurones are working hardest.</li>
@@ -211,7 +240,11 @@ module.exports = [
     order: 10,
     title: 'Raine, Buchsbaum and LaCasse (1997): Findings and Conclusions',
     content: String.raw`<p>What did the PET scans reveal when Raine et al. compared the 41 NGRI murderers against the 41 matched controls? Make sure you separate <strong>cortical findings</strong>, <strong>subcortical findings</strong> and <strong>areas showing no difference</strong>—examiners love candidates who know what <em>did not</em> differ as well as what did!</p>
-<h4>1. Cortical Findings (Outer Cerebral Cortex)</h4>
+` + figure(
+      'as-psych-l1-p10-raine-findings.png',
+      '2D textbook summary diagram of Raine et al. (1997) Key PET Findings comparing Cortical Brain Regions (Lower Prefrontal Metabolism, Lower Left Angular Gyrus, Normal Temporal Cortex) and Subcortical Regions (Lower Corpus Callosum, Asymmetrical Amygdala, Asymmetrical Hippocampus).',
+      'Cortical and subcortical metabolic differences in 41 NGRI murderers compared with matched controls—note that outer temporal cortex showed no difference.'
+    ) + String.raw`<h4>1. Cortical Findings (Outer Cerebral Cortex)</h4>
 <ul>
 <li><strong>Prefrontal cortex:</strong> Murderers showed significantly <strong>lower glucose metabolism</strong> in the lateral and medial prefrontal cortex (responsible for self-control, foresight, emotional regulation and grasping consequences of actions).</li>
 <li><strong>Superior parietal gyrus and left angular gyrus:</strong> Murderers showed <strong>lower glucose metabolism</strong> here, regions linked to integrating sensory input, reading, arithmetic and abstract verbal reasoning (potentially contributing to educational failure and occupational frustration).</li>
@@ -237,7 +270,11 @@ module.exports = [
     order: 11,
     title: 'Evaluating Raine et al. (1997): Methodology, Ethics and Social Implications',
     content: String.raw`<p>In WJEC Unit 1, evaluating the classic study can carry up to 10 or 12 marks. Cover methodological rigour, sample generalisability, ethical issues and social implications cleanly.</p>
-<h4>1. Methodological Strengths and Weaknesses</h4>
+` + figure(
+      'as-psych-l1-p11-raine-eval.png',
+      'Four-card 2D textbook grid Evaluating Raine et al. (1997): 1. Objective PET Scans (Controlled and Matched Design), 2. NGRI Sample Bias (Not Premeditated Offenders), 3. Cause vs Effect (Correlational Brain Data), and 4. Neurolaw Ethics (Consent and Legal Culpability).',
+      'Four core AO3 evaluation pillars for Raine, Buchsbaum and LaCasse (1997) across methodology, ethics and criminal justice implications.'
+    ) + String.raw`<h4>1. Methodological Strengths and Weaknesses</h4>
 <ul>
 <li><strong>High scientific objectivity and rigorous controls:</strong> FDG-PET scanning yields quantitative, replicable metabolic ratios rather than subjective interviewer impressions. Keeping participants medication-free for two weeks, using a standardised 32-minute CPT task, and matching controls on age, sex and schizophrenia gave strong control over major participant confounds.</li>
 <li><strong>Unrepresentative sample (low population validity):</strong> The 41 offenders were <em>not</em> typical convicted murderers; all had pleaded <strong>NGRI</strong> in California, and 23 had documented head injuries or organic brain disease! Cold-blooded, premeditated killers who plan murders carefully actually show <em>normal</em> prefrontal metabolism compared with impulsive affective killers (Raine et al., 1998). Thus we cannot generalise these findings to all violent offenders.</li>
@@ -285,7 +322,11 @@ module.exports = [
     order: 13,
     title: 'Comparing the Biological Approach with Other Unit 1 Approaches',
     content: String.raw`<p>WJEC Unit 1 frequently asks you to compare the biological approach with another approach (for example, <em>"Compare the biological and behaviourist approaches"</em> or <em>"Evaluate the biological approach, including comparison with one other approach"</em>). Use structured points of similarity and contrast rather than writing two separate mini-essays glued together.</p>
-<table style="width:100%;border-collapse:collapse;margin:1rem 0;font-size:0.94rem;">
+` + figure(
+      'as-psych-l1-p13-comparison.png',
+      '2D textbook comparison table contrasting the Biological Approach against other Unit 1 approaches on Nature vs Nurture (Innate Nature vs Behaviourist Blank Slate), Free Will (Hard Determinism vs Positive Free Will), and Therapy Style (Drugs and Surgery vs Cognitive Active CBT).',
+      'Visual snapshot of where the biological approach converges with and diverges from rival Unit 1 perspectives.'
+    ) + String.raw`<table style="width:100%;border-collapse:collapse;margin:1rem 0;font-size:0.94rem;">
 <thead>
 <tr style="background:#eff6ff;border-bottom:2px solid #93c5fd;">
 <th style="padding:0.65rem;text-align:left;">Dimension</th>

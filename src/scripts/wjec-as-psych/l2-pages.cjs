@@ -18,7 +18,12 @@ module.exports = [
 <li><strong>Therapies:</strong> <em>dream analysis</em> and <em>psychodynamic / group analysis psychotherapy</em>.</li>
 <li><strong>Classic evidence:</strong> <strong>John Bowlby (1944)</strong> <em>Forty-four juvenile thieves: their characters and home-life</em>.</li>
 <li><strong>Evaluation and comparison:</strong> weighing explanatory depth and developmental legacy against unfalsifiability, psychic determinism and idiographic bias.</li>
-</ol>` + checkpoint(
+</ol>` +
+    figure(
+      'as-psych-l2-p1-origins.png',
+      '2D textbook diagram showing the Origins of the Psychodynamic Approach: Repressed Childhood Trauma -> Dynamic Unconscious Conflict -> Physical or Neurotic Symptom, leading to the Talking Cure of Free Association and Emotional Catharsis.',
+      'From hysterical paralysis to the talking cure: Freud replaced purely physical neurology with dynamic, unconscious psychological conflict.'
+    ) + checkpoint(
       'What observation led Sigmund Freud away from purely physical neurology toward the psychodynamic theory of the unconscious?',
       [
         { label: 'Brain scans using FDG-PET showed reduced prefrontal glucose in Viennese patients', correct: false, feedback: 'Not quite. PET neuroimaging was not invented until the late twentieth century (used in Raine et al., 1997).' },
@@ -61,7 +66,11 @@ module.exports = [
     order: 3,
     title: 'Assumption 2: The Tripartite Personality (Id, Ego and Superego)',
     content: String.raw`<p>In 1923, Freud complemented his iceberg model with a structural model of personality composed of three interacting agencies—the <strong>tripartite personality</strong>—that emerge at different milestones in early childhood.</p>
-<h4>1. The Id (present from birth: the Pleasure Principle)</h4>
+` + figure(
+      'as-psych-l2-p3-tripartite.png',
+      '2D textbook diagram of the Freud Tripartite Personality: 1. The Id (Birth) with Pleasure Principle and Unconscious Instincts; 2. The Ego (~Age 2) with Reality Principle and Rational Mediator; 3. Superego (~Age 5) with Morality Principle and Conscience & Guilt.',
+      'The three interacting structures of the psychodynamic personality model. Health requires the Ego to balance the opposing demands of Id and Superego.'
+    ) + String.raw`<h4>1. The Id (present from birth: the Pleasure Principle)</h4>
 <p>Entirely unconscious, the <strong>Id</strong> is the primitive, biological reservoir of instinctual psychic energy (<em>libido</em>). Governed by the <strong>pleasure principle</strong>, it demands immediate gratification of hunger, comfort, sexual and aggressive urges regardless of logic, social rules or consequences. A crying newborn is pure Id.</p>
 <h4>2. The Ego (develops around age 2: the Reality Principle)</h4>
 <p>Operating across conscious, preconscious and unconscious levels, the <strong>Ego</strong> develops as the toddler collides with real-world limits. Governed by the <strong>reality principle</strong>, the Ego delays gratification until a safe, socially acceptable outlet is found, acting as the harassed referee mediating between the selfish demands of the Id, the external world and the stern judgements of the Superego.</p>
@@ -83,7 +92,11 @@ module.exports = [
     order: 4,
     title: 'Assumption 3: Influence of Childhood Experiences and Psychosexual Stages',
     content: String.raw`<p>Freud famously captured developmental continuity in the spirit of Wordsworth: <em>"The child is father to the man."</em> According to psychodynamic theory, adult personality is largely cemented by age five as biological libido shifts across five innate <strong>psychosexual stages</strong>. At each stage, psychic energy centres on a specific erogenous zone; if parents either <strong>frustrate</strong> (under-indulge) or <strong>over-indulge</strong> the child needs, libido becomes stuck (<strong>fixation</strong>), leaving permanent adult character traits.</p>
-<ul>
+` + figure(
+      'as-psych-l2-p4-stages.png',
+      '2D textbook flowchart showing the Five Psychosexual Stages: 1. Oral (0-1 yr) Mouth Focus -> 2. Anal (1-3 yrs) Bowel Control -> 3. Phallic (3-5 yrs) Oedipus / Electra -> 4. Latency (6-11 yrs) Social Skills -> 5. Genital (Puberty+) Adult Intimacy.',
+      'Freud five psychosexual stages of development. Unresolved conflict (frustration or over-indulgence) at any stage leaves permanent character fixations.'
+    ) + String.raw`<ul>
 <li><strong>1. Oral stage (0 to 1 year):</strong> focus is the mouth (sucking, biting, breastfeeding). Fixation through abrupt weaning or over-feeding produces an <em>oral-receptive</em> or <em>oral-aggressive</em> adult personality: smoking, nail-biting, sarcasm, gullibility or clingy dependence.</li>
 <li><strong>2. Anal stage (1 to 3 years):</strong> focus is bowel/bladder control during toilet training, the child first clash with parental authority. Harsh, punitive training breeds an <em>anal-retentive</em> adult (obsessively tidy, stingy, stubborn perfectionist); overly lax training breeds an <em>anal-expulsive</em> adult (messy, disorganised, reckless).</li>
 <li><strong>3. Phallic stage (3 to 5/6 years):</strong> focus shifts to the genitals and unconscious family rivalry:
@@ -102,7 +115,11 @@ module.exports = [
     order: 5,
     title: 'Applying Psychodynamic Assumptions to Relationship Formation',
     content: String.raw`<p>Why do some adults repeatedly fall for emotionally unavailable partners, while others become intensely jealous or form warm, trusting marriages? Psychodynamic psychology explains romantic relationship formation not through conscious compatibility checklists, but through <strong>early childhood experiences</strong> and <strong>unconscious templates</strong>.</p>
-<h4>1. The Opposite-Sex Parent Template and Oedipal/Electra Resolution</h4>
+` + figure(
+      'as-psych-l2-p5-relationships.png',
+      '2D textbook diagram comparing Psychodynamic Adult Relationships models: 1. Childhood Templates (Opposite-Sex Parent Model, Oral or Anal Fixations) and 2. Internal Working Model (Secure Attachment, Anxious-Ambivalent, Avoidant Intimacy).',
+      'Connecting Freud phallic-stage templates with Bowlby and Hazan and Shaver (1987) cognitive-emotional Internal Working Model.'
+    ) + String.raw`<h4>1. The Opposite-Sex Parent Template and Oedipal/Electra Resolution</h4>
 <p>During the phallic stage (ages 3 to 5), how a child resolves the Oedipus or Electra complex establishes an unconscious template for adult love. Freud proposed that in adulthood we unconsciously seek romantic partners who resemble the physical traits, emotional warmth or relational style of our opposite-sex parent ("marrying someone like Mum or Dad"). Empirical echoes appear even in evolutionary-developmental studies: Bereczkei et al. (2004) asked independent judges to match photographs of wives, husbands and the wives' adoptive fathers—even without shared genes, wives had chosen husbands who significantly resembled the adoptive fathers who raised them, particularly when the father-daughter bond was warm!</p>
 <h4>2. Fixation and Defence Mechanisms in Adult Romance</h4>
 <ul>
@@ -126,7 +143,11 @@ module.exports = [
     order: 6,
     title: 'Psychodynamic Therapy 1: Dream Analysis',
     content: String.raw`<p>Freud (1900), in <em>The Interpretation of Dreams</em>, famously called dreams <strong>"the royal road to a knowledge of the unconscious activities of the mind"</strong>. Why dreams? During waking hours, the Ego censor guards consciousness fiercely; during sleep, the Ego relaxes its vigilance slightly, allowing repressed Id wishes and unresolved childhood conflicts to rise—provided they wear a disguise so the dreamer does not wake up in terror!</p>
-<h4>Main Components of Dream Analysis</h4>
+` + figure(
+      'as-psych-l2-p6-dreams.png',
+      '2D textbook flow diagram of Freudian Dream Analysis contrasting Unconscious Disguise (Latent Content repressed wish rising into Dreamwork condensation and symbolism to form Manifest Content) alongside Clinical Therapy (Manifest Dream Report probed via Free Association to unlock Conscious Insight).',
+      'Dreamwork disguises threatening latent wishes to protect sleep; clinical dream analysis reverses the process through free association to achieve conscious insight.'
+    ) + String.raw`<h4>Main Components of Dream Analysis</h4>
 <ul>
 <li><strong>Manifest content:</strong> the literal, surface storyline the client remembers and reports upon waking (for example, <em>"I dreamt I missed a train while carrying a locked briefcase that kept growing heavier"</em>).</li>
 <li><strong>Latent content:</strong> the hidden, repressed unconscious wish, fear or conflict concealed beneath that storyline (for example, unconscious terror of failing an adult responsibility or hiding a shameful secret).</li>
@@ -150,7 +171,11 @@ module.exports = [
     order: 7,
     title: 'Psychodynamic Therapy 2: Psychoanalysis & Group Analysis, Plus Therapy Evaluation',
     content: String.raw`<p>Alongside dream analysis, WJEC specifies <strong>psychodynamic psychotherapy / group analysis psychotherapy</strong> (pioneered by S.H. Foulkes in the 1940s at Northfield Military Hospital). Let us examine its components and then evaluate psychodynamic therapies rigorously.</p>
-<h4>Main Components of Psychodynamic & Group Analysis Psychotherapy</h4>
+` + figure(
+      'as-psych-l2-p7-psychoanalysis.png',
+      '2D textbook diagram of Psychodynamic and Group Psychotherapy mechanisms: 1. Free Association (Uncensored Speech and Resistance), 2. Transference (Projecting Childhood Feelings), and 3. Group Analysis (Safe Interpersonal Mirror).',
+      'Three core mechanisms of psychodynamic psychotherapy. S.H. Foulkes adapted these into group analysis so interpersonal conflicts could be mirrored and resolved safely.'
+    ) + String.raw`<h4>Main Components of Psychodynamic & Group Analysis Psychotherapy</h4>
 <ul>
 <li><strong>Free association and resistance:</strong> clients speak uncensored thoughts; hesitations, sudden topic changes or missed appointments (<em>resistance</em>) signal proximity to repressed conflict.</li>
 <li><strong>Transference:</strong> clients unconsciously project unresolved feelings toward childhood parents (love, resentment, dependency) onto the therapist—or, in <strong>Foulkes's group analysis</strong>, onto the 6 to 8 fellow group members, turning the circle into a "hall of mirrors" resembling the client original family matrix!</li>
@@ -178,7 +203,11 @@ module.exports = [
     content: String.raw`<p>Your compulsory WJEC Unit 1 classic study for the psychodynamic approach is <strong>John Bowlby (1944)</strong>: <em>Forty-four juvenile thieves: their characters and home-life</em>. Trained in psychoanalysis, Bowlby worked at the <strong>London Child Guidance Clinic</strong> before the Second World War and noticed a striking pattern among children referred for persistent stealing: many seemed emotionally cold, solitary and incapable of guilt, and many had suffered disrupted early bonds with their mothers.</p>
 <h4>Aim and Hypothesis</h4>
 <p>Bowlby aimed to investigate the long-term effects of <strong>prolonged early maternal separation</strong> during the first five years of life on children subsequent emotional character and delinquent behaviour (specifically persistent stealing), testing the psychodynamic assumption that disrupted early childhood relationships permanently scar Superego and Ego development.</p>
-<h4>Sample ($N = 88$ Clinic Referrals)</h4>
+` + figure(
+      'as-psych-l2-p8-bowlby-method.png',
+      '2D textbook diagram of Bowlby (1944) Study Design: Clinic Sample (44 Juvenile Thieves and 44 Non-Thief Controls) evaluated via Triangulated Assessment (Binet IQ Testing, Maternal History Interview, and Psychiatric Classification).',
+      'Bowlby 88-child London Child Guidance Clinic sample and tripartite case-history methodology.'
+    ) + String.raw`<h4>Sample ($N = 88$ Clinic Referrals)</h4>
 <ul>
 <li><strong>Thieves group ($n = 44$):</strong> <strong>31 boys and 13 girls</strong> aged <strong>5 to 16 years</strong> referred to the London Child Guidance Clinic specifically for stealing (graded from minor one-off pilfering up to chronic, serious Grade IV stealing; most were Grade IV chronic thieves).</li>
 <li><strong>Control group ($n = 44$):</strong> <strong>34 boys and 10 girls</strong> aged <strong>5 to 16 years</strong> also referred to the exact same London Child Guidance Clinic for emotional disturbances (such as anxiety, depression or hostility), matched roughly for age and intelligence, who crucially <strong>did not steal</strong>.</li>
@@ -205,7 +234,11 @@ module.exports = [
 <li><strong>Schizoid ($n = 4$)</strong>: withdrawn, solitary</li>
 <li><strong>Affectionless ($n = 14$, i.e. 32% of thieves):</strong> Bowlby standout discovery! These 14 children showed <strong>zero warmth, empathy, shame or genuine attachment</strong> to peers or family; they stole brazenly without remorse. Strikingly, <strong>0 out of 44 (0%)</strong> children in the emotionally disturbed control group were diagnosed with affectionless psychopathy!</li>
 </ul>
-<h4>2. Maternal Separation Before Age Five</h4>
+` + figure(
+      'as-psych-l2-p9-bowlby-findings.png',
+      '2D textbook bar chart of Bowlby (1944) Maternal Separation Rates: Affectionless Group (86%), All Thieves (39%), and Control Group (4.5%).',
+      'Prolonged early maternal separation (before age 5) across the three clinical subgroups. 12 of the 14 affectionless thieves had suffered separation.'
+    ) + String.raw`<h4>2. Maternal Separation Before Age Five</h4>
 <p>Bowlby defined "prolonged early separation" as complete separation from the mother (or permanent mother-substitute) for <strong>six months or longer</strong> (or repeated shorter separations) during the child first five years (after age six months, once initial attachment had formed):</p>
 <table style="width:100%;border-collapse:collapse;margin:1rem 0;font-size:0.94rem;">
 <thead>
@@ -250,7 +283,11 @@ module.exports = [
     order: 10,
     title: 'Evaluating Bowlby (1944): Methodology, Ethics and Social Implications',
     content: String.raw`<p>Bowlby (1944) transformed paediatric healthcare across the Western world, yet methodologically it contains classic flaws every AS student should dissect sharply.</p>
-<h4>1. Methodological Evaluation</h4>
+` + figure(
+      'as-psych-l2-p10-bowlby-eval.png',
+      'Four-card 2D textbook grid Evaluating Bowlby (1944): 1. Investigator Bias (Non-Blind Diagnosis), 2. Memory Flaws (10-Year Maternal Recall), 3. Rutter Critique (Deprivation vs Privation), and 4. Hospital Reform (Open Ward Visiting).',
+      'Methodological flaws, conceptual critiques and transformative historical social implications of Bowlby forty-four thieves study.'
+    ) + String.raw`<h4>1. Methodological Evaluation</h4>
 <ul>
 <li><strong>Rich idiographic case depth:</strong> Triangulating IQ tests, social-worker interviews, school reports and psychiatric interviews yielded detailed qualitative insight into real children lives—something an artificial lab test could never capture.</li>
 <li><strong>Investigator bias (lack of blind assessment):</strong> Bowlby himself diagnosed "affectionless psychopathy" while already knowing which children were thieves and knowing their separation histories! His strong psychoanalytic expectation may have unconsciously slanted borderline diagnoses.</li>
@@ -274,7 +311,11 @@ module.exports = [
     order: 11,
     title: 'Evaluating the Psychodynamic Approach as a Whole',
     content: String.raw`<p>How does the psychodynamic approach stand up when judged by modern psychological standards? Balance its enduring contributions against Karl Popper sharp philosophy-of-science critique.</p>
-<h4>Major Strengths of the Psychodynamic Approach</h4>
+` + figure(
+      'as-psych-l2-p11-eval.png',
+      '2D textbook comparison diagram Evaluating the Psychodynamic Approach: Enduring Strengths (Pioneered Talking Therapies, Childhood Developmental Focus, Explains Everyday Defences) versus Core Limitations (Unfalsifiable Claims by Popper, Biased Clinical Case Samples, Psychic Determinism).',
+      'Weighing immense historical and developmental legacy against Karl Popper (1959) critique of unfalsifiability.'
+    ) + String.raw`<h4>Major Strengths of the Psychodynamic Approach</h4>
 <ul>
 <li><strong>Pioneered talking therapies and developmental psychology:</strong> Before Freud, mental distress was either dismissed as moral weakness or treated via custodial asylum confinement. Freud established that psychological distress has meaningful developmental roots and launched the entire modern family of counselling and psychotherapy, while inspiring Bowlby attachment theory.</li>
 <li><strong>Explanatory richness for everyday irrationality:</strong> Unlike early behaviourism (which ignored mental life) or early cognitive models (which treated humans like cool logical computers), psychodynamic concepts such as defence mechanisms, ambivalence and emotional conflict capture why intelligent people sabotage themselves, slip up verbally or repeat painful relationship habits.</li>
@@ -298,7 +339,12 @@ module.exports = [
   {
     order: 12,
     title: 'Comparing the Psychodynamic Approach with Biological and Behaviourist Approaches',
-    content: String.raw`<p>Notice how cleanly the psychodynamic approach bridges and clashes with the other approaches you study in AS Unit 1:</p>
+    content: String.raw`<p>Notice how cleanly the psychodynamic approach bridges and clashes with the other approaches you study in AS Unit 1:</p>` +
+    figure(
+      'as-psych-approaches-spectrum.png',
+      '2D textbook spectrum placing all five WJEC Unit 1 psychological approaches along the Scientific Rigour continuum from Objective Lab Science (Biological, Behaviourist, Cognitive) through Positive Psychology to Subjective Clinical Interpretation (Psychodynamic).',
+      'Positioning the psychodynamic approach relative to the other four WJEC Unit 1 perspectives across scientific objectivity and methodology.'
+    ) + String.raw`
 <ul>
 <li><strong>Psychodynamic vs Biological:</strong> Both are <strong>deterministic</strong> (psychic determinism vs biological determinism) and both acknowledge innate <strong>biological instincts</strong> (Freud Id libido is biologically rooted!). However, they diverge sharply on <strong>nature vs nurture</strong> (psychodynamic elevates early parenting relationships alongside drives), <strong>methodology</strong> (idiographic subjective clinical case studies vs nomothetic lab scans/RCTs), and <strong>therapy</strong> (long-term insight via dream/transference analysis vs physical synaptic drug modification).</li>
 <li><strong>Psychodynamic vs Behaviourist:</strong> Both highlight the formative power of early childhood experience and deterministic causality. Yet Behaviourism rejects the unconscious mind entirely as an unobservable "black box", studies observable stimulus-response conditioning in controlled lab experiments, and treats phobias directly via systematic desensitisation without digging for repressed childhood symbols (which Freud warned would merely cause <em>symptom substitution</em>—a claim behaviourists refuted empirically!).</li>
@@ -311,7 +357,11 @@ module.exports = [
     title: 'Worked Application: Analysing a Unseen Clinical Case Scenario',
     content: String.raw`<p>WJEC Unit 1 often gives a short unseen stem about a character and asks you to apply psychodynamic concepts to their behaviour. Practise translating everyday clues into precise Freudian terminology.</p>` +
     callout('case', 'Unseen Scenario:', 'Callum, aged 27, keeps an immaculate flat where every mug is lined up by colour. Whenever his partner suggests moving in together, Callum suddenly forgets their viewing appointments or picks an argument with the estate agent. Callum recalls very strict, shaming childhood routines as a toddler and reports a recurring dream in which he is locked inside a tidy glass box while people knock outside.') +
-    String.raw`<h4>Step-by-step Psychodynamic Formulation</h4>
+    String.raw`` + figure(
+      'as-psych-l2-p13-case.png',
+      'Four-step 2D textbook flowchart of Psychodynamic Case Formulation: 1. Childhood Stage Fixation -> 2. Unconscious Ego Anxiety -> 3. Defence and Dream Symbols -> 4. Therapeutic Insight.',
+      'Translating everyday relationship and behavioural struggles into rigorous psychodynamic terminology for WJEC application scenarios.'
+    ) + String.raw`<h4>Step-by-step Psychodynamic Formulation</h4>
 <ol>
 <li><strong>Childhood psychosexual fixation:</strong> Callum immaculate colour-coded neatness and need for control reflect an <strong>anal-retentive fixation</strong> stemming from harsh, shaming parental control during the anal stage (ages 1 to 3).</li>
 <li><strong>Unconscious conflict and parapraxes:</strong> "Suddenly forgetting" flat-viewing appointments is not accidental forgetfulness; in psychodynamic theory it is a motivated unconscious slip protecting his Ego from the anxiety of losing autonomy in close intimacy.</li>
