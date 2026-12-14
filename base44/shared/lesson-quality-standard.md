@@ -131,9 +131,10 @@ across every subject, curriculum and qualification level.
   Full Units 3 & 4 Exam Practice).
 - Every lesson has 15 substantive pages (7,000–8,700 words per lesson),
   interactive `.tutor-checkpoint` blocks, hidden-answer practice questions, and
-  3 custom Canvas-rendered PNG diagrams in `public/lesson-assets/wjec-a2-psychology/`
-  (42 PNGs in total, rendered via `scripts/wjec-a2-psych/render-unit3-l1..9.cjs`
-  and `render-unit4-l10..14.cjs`).
+  3 publication-grade 2D textbook diagrams per lesson (42 verified PNGs in
+  total, mapped in `src/scripts/wjec-a2-psych/lesson-markup.cjs` under
+  `TEXTBOOK_ASSET_URLS` and vision-audited for accurate arrows, British English
+  spelling and zero duplicate labels).
 
 ## Course plan: WJEC A2 Criminology (Diploma Extension, from Sept 2026)
 - Qualification: WJEC Level 3 Applied Diploma in Criminology, Diploma
