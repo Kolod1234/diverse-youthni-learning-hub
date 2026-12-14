@@ -199,8 +199,8 @@ module.exports = [
 <li><strong>Lactation (breastfeeding):</strong> higher extra energy demand than pregnancy (~$+330\text{ to }400\text{ kcal/day}$), extra HBV protein, elevated <strong>calcium ($1250\text{ mg/day}$ RNI!)</strong> + $10\text{ }\mu\text{g}$ Vitamin D, omega-3 DHA and abundant water ($2.5\text{ L+}$) to replace milk volume.</li>
 </ul>` +
     practice(
-      'Explain why a woman planning a pregnancy must begin taking 400 micrograms of folic acid daily BEFORE conception rather than waiting until her first 10-week midwife booking appointment.',
-      '<p>The embryonic neural tube (which develops into the baby\'s brain and spinal cord) folds and closes completely between <strong>Days 21 and 28 post-conception</strong> — often before a woman even realises she has missed a menstrual period, and six weeks before a 10-week booking scan! Starting $400\text{ }\mu\text{g/day}$ folic acid at least one month pre-conception ensures maternal red-cell folate levels are optimal during that critical fourth week, preventing neural tube defects such as spina bifida by over 70%.</p>'
+      String.raw`Explain why a woman planning a pregnancy must begin taking 400 micrograms of folic acid daily BEFORE conception rather than waiting until her first 10-week midwife booking appointment.`,
+      String.raw`<p>The embryonic neural tube (which develops into the baby's brain and spinal cord) folds and closes completely between <strong>Days 21 and 28 post-conception</strong>, often before a woman even realises she has missed a menstrual period, and six weeks before a 10-week booking scan! Starting $400\text{ }\mu\text{g/day}$ folic acid at least one month pre-conception ensures maternal red-cell folate levels are optimal during that critical fourth week, preventing neural tube defects such as spina bifida by over 70%.</p>`
     )
   },
 

@@ -48,7 +48,17 @@ function addHooks() {
 
 export function sanitizeHtml(html) {
   addHooks();
-  return DOMPurify.sanitize(String(html ?? ''), {
+  
+  let safeHtml = String(html ?? '');
+  
+  // Protect pure inline/display LaTeX math spans from DOMPurify stripping "<letter" (e.g. $0<k<1$).
+  // Skip any span that crosses an actual HTML tag so markup is never escaped.
+  safeHtml = safeHtml.replace(/(\$\$[\s\S]*?\$\$|\$[^$\n]+\$)/g, (match) => {
+    if (/<\/?[a-z][a-z0-9]*[\s/>]/i.test(match)) return match;
+    return match.replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  });
+
+  return DOMPurify.sanitize(safeHtml, {
     USE_PROFILES: { html: true, svg: true, svgFilters: true, mathMl: true },
     ADD_TAGS: ['iframe'],
     ADD_ATTR: ['allow', 'allowfullscreen', 'frameborder', 'target', 'loading'],

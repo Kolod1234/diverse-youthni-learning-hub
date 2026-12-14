@@ -1382,7 +1382,7 @@ export default function EnhancedLessonPlayer({
         >
           <BookOpen className="mt-0.5 h-5 w-5 shrink-0 text-orange-400" />
           <span>
-            <span className="block text-[11px] uppercase tracking-[0.16em] text-slate-400">CCEA course</span>
+            <span className="block text-[11px] uppercase tracking-[0.16em] text-slate-400">{course?.exam_board ? `${course.exam_board} course` : 'Course'}</span>
             <span className="mt-1 block text-sm font-semibold leading-5 text-white">{course?.title || 'Course'}</span>
             {selectedMathPathwayLabel && (
               <span className="mt-2 inline-flex rounded-md border border-orange-400/40 bg-orange-400/10 px-2 py-1 text-[11px] font-bold text-orange-300">
