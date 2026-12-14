@@ -115,7 +115,7 @@ module.exports = [
   <ul>
   <li><strong>C — Circumstances:</strong> practically improve objective real-world conditions (e.g. joining a choir to build friendships, negotiating flexible work hours).</li>
   <li><strong>A — Attitude:</strong> reframe how the client perceives and interprets the situation when objective circumstances cannot immediately change.</li>
-  <li><strong>S — Standards of fulfilment:</strong> set realistic, achievable personal goals rather thanperfectionistic social comparisons.</li>
+  <li><strong>S — Standards of fulfilment:</strong> set realistic, achievable personal goals rather than perfectionistic social comparisons.</li>
   <li><strong>I — Importance (re-prioritising):</strong> consciously place higher weight on thriving, controllable areas of life (such as family, learning or helping others) and lower weight on blocked areas.</li>
   <li><strong>O — Overall satisfaction in OTHER areas:</strong> boost neglected domains that need no crisis to enjoy (such as play, nature and creativity) so overall subjective well-being rises even while one tough problem is still being solved!</li>
   </ul>

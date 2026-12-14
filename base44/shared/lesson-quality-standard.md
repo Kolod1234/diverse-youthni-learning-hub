@@ -114,6 +114,10 @@ across every subject, curriculum and qualification level.
   src/components/lesson/tutorCheckpoint.js. New lessons in all subsequent
   courses must include checkpoints in this format from the start.
 
+## Course status: WJEC AS Psychology (Units 1 & 2 — Complete, 10 lessons)
+- Qualification: WJEC GCE AS Psychology (1290) (Unit 1: Psychology: Past to Present; Unit 2: Psychology: Using Psychological Concepts). Course ID: `6aaafa7af29e87f59815dcb4`.
+- Outline and lessons live in `src/scripts/wjec-as-psych/` (10 lessons × 15 pages = 150 pages, ~50,000 words): Lessons 1–5 cover all five Unit 1 approaches (Biological, Psychodynamic, Behaviourist, Cognitive, Positive), relationship-formation applications, therapies and classic studies (Raine et al., 1997; Bowlby, 1944; Watson & Rayner, 1920; Loftus & Palmer, 1974; Myers & Diener, 1995); Lessons 6–7 cover all five Unit 2 Section A Contemporary Debates across ethical, social and economic implications; Lessons 8–10 cover Unit 2 Section B Principles of Research (Milgram, 1963; Kohlberg, 1968) and full Research Methods, accompanied by 14 vision-audited 2D schematic textbook figures (`lesson-markup.cjs`) and 10 ten-question unit quizzes (`quizzes.cjs`).
+
 ## Course status: WJEC A2 Psychology (Units 3 & 4 — Complete, 14 lessons)
 - Qualification: WJEC GCE A2 Psychology (Unit 3: Implications in the Real World;
   Unit 4: Applied Research Methods). Course ID: `6aaafa7af2774c68d1a04fb1`.

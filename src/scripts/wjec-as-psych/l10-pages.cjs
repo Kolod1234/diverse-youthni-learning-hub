@@ -143,8 +143,8 @@ $$\text{Angle in degrees} = \frac{\text{Category frequency}}{\text{Total sample 
 </ul>
 <p><em>Memory trick that never fails:</em> Look where the skinny <strong>LONG TAIL</strong> points on the number line! Tail points toward <strong>$+$</strong> high right numbers = <strong>Positive skew</strong>; tail points toward <strong>$-$</strong> low left numbers = <strong>Negative skew</strong>!</p>` +
     practice(
-      'In a memory test out of 30, the Mode is 28, the Median is 26 and the Mean is 21.4. State what type of skewed distribution this dataset shows, explain why the test produced it, and state which average is best to report.',
-      '<p>Because $\text{Mean }(21.4) < \text{Median }(26) < \text{Mode }(28)$, the distribution is <strong>negatively skewed</strong> (bulk of scores bunched at the high end around 26–28 with a long tail stretching left toward low outliers). This occurred because the memory test was <strong>too easy</strong> for most participants (a ceiling cluster), while a few low outliers pulled the mean down. The <strong>median ($26$)</strong> is the best central tendency measure to report because it resists distortion from the skewed low tail.</p>'
+      String.raw`In a memory test out of 30, the Mode is 28, the Median is 26 and the Mean is 21.4. State what type of skewed distribution this dataset shows, explain why the test produced it, and state which average is best to report.`,
+      String.raw`<p>Because $\text{Mean }(21.4) < \text{Median }(26) < \text{Mode }(28)$, the distribution is <strong>negatively skewed</strong> (bulk of scores bunched at the high end around 26 to 28 with a long tail stretching left toward low outliers). This occurred because the memory test was <strong>too easy</strong> for most participants (a ceiling cluster), while a few low outliers pulled the mean down. The <strong>median ($26$)</strong> is the best central tendency measure to report because it resists distortion from the skewed low tail.</p>`
     )
   },
 

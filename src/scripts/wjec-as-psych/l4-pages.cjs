@@ -302,8 +302,8 @@ $$\frac{16}{50} \times 100 = 32\% \quad\text{versus}\quad \frac{6}{50} \times 10
 That is $\frac{16}{6} \approx 2.67$ times as many false broken-glass memories when a single verb changed one week earlier!</p>
 </div>` +
     practice(
-      'In Experiment 2 of Loftus and Palmer (1974), 150 participants took part across 3 equal groups. How many participants across ALL THREE groups combined accurately answered "No" to seeing broken glass, and what percentage of the total sample ($N = 150$) is that (to 1 d.p.)?',
-      '<p><strong>Step 1:</strong> Sum the "No" responses across the three groups of 50: $34\text{ (smashed)} + 43\text{ (hit)} + 44\text{ (control)} = 121\text{ participants}$ (check: $16 + 7 + 6 = 29\text{ Yes}$, and $150 - 29 = 121$).<br><strong>Step 2:</strong> Express as a percentage of $N = 150$: $\frac{121}{150} \times 100 = 80.666...\% = \mathbf{80.7\%}$ (to 1 d.p.). Notice how useful that figure is in evaluation: $80.7\%$ of the total sample resisted reporting false broken glass!</p>'
+      String.raw`In Experiment 2 of Loftus and Palmer (1974), 150 participants took part across 3 equal groups. How many participants across ALL THREE groups combined accurately answered "No" to seeing broken glass, and what percentage of the total sample ($N = 150$) is that (to 1 d.p.)?`,
+      String.raw`<p><strong>Step 1:</strong> Sum the "No" responses across the three groups of 50: $34\text{ (smashed)} + 43\text{ (hit)} + 44\text{ (control)} = 121\text{ participants}$ (check: $16 + 7 + 6 = 29\text{ Yes}$, and $150 - 29 = 121$).<br><strong>Step 2:</strong> Express as a percentage of $N = 150$: $\frac{121}{150} \times 100 = 80.666...\% = \mathbf{80.7\%}$ (to 1 d.p.). Notice how useful that figure is in evaluation: $80.7\%$ of the total sample resisted reporting false broken glass!</p>`
     )
   },
 

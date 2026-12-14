@@ -238,8 +238,8 @@ $$\text{Number from stratum} = \frac{\text{Stratum population}}{\text{Total targ
 <p><span class="step-number">3</span><strong>Check your total and state HOW they are chosen:</strong> $33 + 18 + 9 = 60$ (exact!). Finally—crucial final mark on WJEC!—state that those 33, 18 and 9 students are drawn from each subject register using a <strong>random number generator</strong> (otherwise it is quota sampling, not stratified!).</p>
 </div>` +
     practice(
-      'Try one yourself! A youth club has 250 members: 100 aged 11–13, 90 aged 14–16, and 60 aged 17–18. Calculate how many members from each age bracket should be randomly selected for a stratified sample of 50.',
-      '<p><ul><li><strong>Ages 11–13:</strong> $\frac{100}{250} \times 50 = 0.40 \times 50 = \mathbf{20\text{ members}}$</li><li><strong>Ages 14–16:</strong> $\frac{90}{250} \times 50 = 0.36 \times 50 = \mathbf{18\text{ members}}$</li><li><strong>Ages 17–18:</strong> $\frac{60}{250} \times 50 = 0.24 \times 50 = \mathbf{12\text{ members}}$</li></ul>Check: $20 + 18 + 12 = 50$ members, selected via random number generator within each age list!</p>'
+      String.raw`Try one yourself! A youth club has 250 members: 100 aged 11 to 13, 90 aged 14 to 16, and 60 aged 17 to 18. Calculate how many members from each age bracket should be randomly selected for a stratified sample of 50.`,
+      String.raw`<p><ul><li><strong>Ages 11 to 13:</strong> $\frac{100}{250} \times 50 = 0.40 \times 50 = \mathbf{20\text{ members}}$</li><li><strong>Ages 14 to 16:</strong> $\frac{90}{250} \times 50 = 0.36 \times 50 = \mathbf{18\text{ members}}$</li><li><strong>Ages 17 to 18:</strong> $\frac{60}{250} \times 50 = 0.24 \times 50 = \mathbf{12\text{ members}}$</li></ul>Check: $20 + 18 + 12 = 50$ members, selected via random number generator within each age list!</p>`
     )
   },
 

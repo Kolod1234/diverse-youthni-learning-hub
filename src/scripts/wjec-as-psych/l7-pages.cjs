@@ -174,7 +174,7 @@ module.exports = [
 <li><strong>Synoptic Resolution (Second Wave Positive Psychology, Ivtzan et al., 2016):</strong> Contemporary positive psychology has matured beyond naive "smile-only" optimism to embrace the <strong>dialectical interplay of light and dark</strong>—post-traumatic growth, tragic optimism (Viktor Frankl, 1946) and pairing personal resilience <em>alongside</em> structural social justice!</li>
 </ul>` +
     practice(
-      'ExplainJulie Norem (2001) research on "defensive pessimism" and why it challenges one-size-fits-all positive psychology interventions in schools.',
+      'Explain Julie Norem (2001) research on "defensive pessimism" and why it challenges one-size-fits-all positive psychology interventions in schools.',
       '<p>Julie Norem (2001) identified <strong>defensive pessimism</strong> as an adaptive cognitive strategy used by many anxious, conscientious students: before an exam or presentation, they deliberately anticipate every possible problem (forgotten pens, tough questions, timing slips) and rehearse concrete plans to prevent them, harnessing mild anxiety constructively. When experimenters forced defensive pessimists to think optimistically and distracted them from worrying, their performance dropped significantly! Consequently, blanket school programmes demanding upbeat optimism from every pupil ignore individual differences and can undermine an effective coping style.</p>'
     )
   },
