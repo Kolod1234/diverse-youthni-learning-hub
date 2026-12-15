@@ -1,9 +1,38 @@
 import { base44 } from '@/api/base44Client';
 
+// Higher-reasoning model for deeper, specification-accurate explanations while keeping language plain.
+export const EXPLAIN_MODEL = 'gemini_3_1_pro';
+
+export function stripSlideContext(html, maxChars = 2200) {
+  if (!html) return '';
+  return String(html)
+    .replace(/<div class="tutor-checkpoint[\s\S]*?<\/div>\s*<\/div>/gi, ' ')
+    .replace(/<style[\s\S]*?<\/style>|<script[\s\S]*?<\/script>/gi, ' ')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&nbsp;/gi, ' ')
+    .replace(/&amp;/gi, '&')
+    .replace(/&lt;/gi, '<')
+    .replace(/&gt;/gi, '>')
+    .replace(/&quot;/gi, '"')
+    .replace(/&#39;/gi, "'")
+    .replace(/\s+/g, ' ')
+    .trim()
+    .slice(0, maxChars);
+}
+
 export const LEVELS = [
-  { label: 'Very simple English', instruction: 'Explain it so a 10-year-old could understand: short everyday words, very short sentences, one idea at a time. Explain the real thing directly in plain words. If you must use a subject word, explain it straight away in simple brackets. Never assume any school knowledge.' },
-  { label: 'Simpler still', instruction: 'The learner found the last explanation too hard. Explain it again for a 10-year-old using even smaller steps and the simplest words possible. Use a subject word only if it is needed, and explain it in brackets straight away.' },
-  { label: 'Assume nothing', instruction: 'Assume the learner has no prior knowledge at all. Start from the very first idea and build up slowly in words a 10-year-old knows, defining every single word that is not everyday English.' }
+  {
+    label: 'Clear step-by-step explanation',
+    instruction: 'Use plain, everyday words that even a bright 10-year-old can follow effortlessly, while keeping the full academic accuracy, logic and exact distinctions of the course. Whenever you use a technical term or symbol, explain what it means straight away in simple words, then show WHY the rule or mechanism works and HOW it applies on a concrete real example from the topic.'
+  },
+  {
+    label: 'Simpler & smaller steps',
+    instruction: 'The learner found the previous explanation hard to follow. Break the logic into even smaller micro-steps using simpler everyday words and one concrete worked example with real values or a real situation from the lesson. Never repeat the exact wording of a textbook definition without unpacking every piece.'
+  },
+  {
+    label: 'Build from zero',
+    instruction: 'Assume zero prior knowledge. Start from the most basic everyday idea first, define every single specialist word or symbol in plain English before using it, and build up step by step to the full lesson concept.'
+  }
 ];
 
 export const MATHS_SOLVER_LEVELS = [
@@ -75,10 +104,37 @@ const EXPLANATION_SCHEMA = {
   required: ['steps', 'summary']
 };
 
-export function requestExplanation({ text, lessonTitle, level, conciseMaths = false, questionContext = '' }) {
+function buildCourseContextBlock({ courseTitle, qualification, subject, pageTitle, pageContext, questionContext }) {
+  const meta = [
+    courseTitle && `Course: ${courseTitle}`,
+    qualification && `Qualification: ${qualification}`,
+    subject && `Subject: ${subject}`,
+    pageTitle && `Current page: ${pageTitle}`,
+  ].filter(Boolean).join(' | ');
+  const cleanSlide = stripSlideContext(pageContext);
+  return [
+    meta && `Context (${meta})`,
+    questionContext && `Original question:\n"""${questionContext.slice(0, 1200)}"""`,
+    cleanSlide && `Surrounding lesson page text (use this to resolve symbols, variables and exact curriculum context, while focusing your explanation on what the learner highlighted):\n"""${cleanSlide}"""`
+  ].filter(Boolean).join('\n\n');
+}
+
+export function requestExplanation({
+  text,
+  lessonTitle,
+  pageTitle = '',
+  pageContext = '',
+  courseTitle = '',
+  subject = '',
+  qualification = '',
+  level = 0,
+  conciseMaths = false,
+  questionContext = ''
+}) {
   if (conciseMaths) {
     const mathsLevel = MATHS_SOLVER_LEVELS[level] || MATHS_SOLVER_LEVELS[0];
     return base44.integrations.Core.InvokeLLM({
+      model: EXPLAIN_MODEL,
       prompt: `You are explaining a Mathematics past paper solution step or full solution for "${lessonTitle}".
 
 ${questionContext ? `Original question:\n"""${questionContext.slice(0, 1200)}"""\n\n` : ''}Highlighted maths to explain:
@@ -103,35 +159,44 @@ Rules — FOLLOW STRICTLY:
     });
   }
 
-  return base44.integrations.Core.InvokeLLM({
-    prompt: `You are a patient tutor helping a learner with the lesson "${lessonTitle}".
+  const contextBlock = buildCourseContextBlock({ courseTitle, qualification, subject, pageTitle, pageContext, questionContext });
 
-They highlighted this text and want it explained:
+  return base44.integrations.Core.InvokeLLM({
+    model: EXPLAIN_MODEL,
+    prompt: `You are an expert, deeply insightful subject tutor helping a learner master the lesson "${lessonTitle}".
+
+${contextBlock ? `${contextBlock}\n\n` : ''}The learner highlighted this exact part and wants it explained properly:
 """${text}"""
 
-${LEVELS[level].instruction}
+${(LEVELS[level] || LEVELS[0]).instruction}
 
 Rules:
 - British English spelling throughout.
 ${PLAIN_LANGUAGE_RULES}
-- Explain the ENTIRE highlighted text, even if it is long — do not stop after the first sentence or idea. Use up to eight steps if the highlight needs them.
-- The highlighted text may contain LaTeX maths written between single dollar signs, such as $8-(-3)$. Keep all maths in that same $...$ LaTeX form in your steps, summary and key terms. Never write maths as plain text like "x^2" or "1/2" when a proper LaTeX form exists.
-- Your reply is JSON: inside every JSON string, write each LaTeX backslash as a double backslash (for example \\\\frac, \\\\times, \\\\theta) so the commands survive.
-- Break the explanation into short micro-steps: one single action or idea per step.
-- State the reason BEFORE any algebra, calculation or technical move.
-- Never chain two calculations into one step.
-- Keep each step to one or two short sentences.
-- Finish with a one-line plain-English summary.
-- If the highlighted text contains an equation, formula, calculation or any mathematical notation, also fill in maths_breakdown:
-  - equation: the main equation or formula only, written in LaTeX and wrapped in single dollar signs, for example $T = \\frac{1}{f}$. No words outside the dollar signs.
-  - symbol_meanings: EVERY symbol or term in that equation, each with its meaning in plain everyday words. The "symbol" field is the bare LaTeX symbol with no dollar signs around it (for example "\\theta" or "v"); the "meaning" field explains it in plain words.
-  - worked_steps: work the maths through in tiny steps. Each step states ONE single move in plain words first (why you do it), then shows the result in LaTeX between single dollar signs. Show EVERY intermediate line — never skip, merge or jump ahead. If the highlight only states a formula, apply it to one simple worked example using values consistent with the highlight, saying each substitution separately.
+- Teach with genuine intellectual depth, never vague one-line paraphrases or empty truisms:
+  1. Unpack WHAT each concept, rule or symbol in the highlight actually means in plain English.
+  2. Explain WHY it works that way or WHEN a student must choose/apply it (the exact condition, cause-and-effect link, or decision rule).
+  3. Show HOW it works on a concrete, specific example from the highlighted text or lesson topic (with real variables, numbers, or a real scenario — never abstract placeholders).
+  4. If the highlight contrasts two or more terms (for example $H_0$ vs $H_1$, directional vs non-directional, reliability vs validity, mitosis vs meiosis), explicitly pinpoint the exact difference and the classic mistake learners must avoid.
+- Explain the ENTIRE highlighted text, even if it is long — do not stop after the first sentence or idea. Use 3 to 8 crisp, logical steps as needed.
+- Every mathematical or statistical symbol, subscript, superscript, variable, inequality, fraction or equation MUST be written in LaTeX wrapped in single dollar signs (for example $H_0$, $H_1$, $p \\le 0.05$, $r_s$, $8 - (-3)$, $\\frac{a}{b}$) across steps, summary and key_terms. Never write raw plain-text notation like "H_0", "x^2" or "1/2".
+- Your reply is JSON: inside every JSON string, write each LaTeX backslash as a double backslash (for example \\\\frac, \\\\times, \\\\le, \\\\theta) so the commands survive JSON parsing intact.
+- Break the explanation into clear, numbered-list steps: one distinct idea, causal link, or calculation move per step (1 to 3 short, clear sentences per step).
+- State the reason BEFORE any algebra, calculation or technical move, and never chain two calculations into one step.
+- summary ("In short"): Write one or two sharp, memorable sentences that capture the exact core rule or takeaway (not a vague restatement).
+- key_terms: Include the 2 to 5 most important specialist terms or symbols from the highlight. For each:
+  - term: the term or LaTeX symbol (wrap symbols in $...$, e.g. "$H_0$ (Null hypothesis)" or "Directional hypothesis").
+  - meaning: a precise, plain-English definition stating both what it is and what it does in this topic (not a truncated fragment).
+- If the highlighted text contains an equation, formula, calculation or quantitative working (not merely a standalone symbol label like $H_0$), also fill in maths_breakdown:
+  - equation: the main equation or formula only, written in LaTeX and wrapped in single dollar signs, for example $T = \\\\frac{1}{f}$. No words outside the dollar signs.
+  - symbol_meanings: EVERY symbol or term in that equation, each with its meaning in plain everyday words. The "symbol" field is the bare LaTeX symbol with no dollar signs around it (for example "\\\\theta" or "v"); the "meaning" field explains it in plain words.
+  - worked_steps: work the maths through in tiny steps. Each step states ONE single move in plain words first (why you do it), then shows the result in LaTeX between single dollar signs. Show EVERY intermediate line — never skip, merge or jump ahead. If the highlight only states a formula, apply it to one simple worked example using realistic values from the lesson, saying each substitution separately.
   - check_line: one plain-English sentence checking the final result makes sense (right size, right units, sensible).
-  - If there is no equation or formula, leave maths_breakdown out entirely.
+  - If there is no equation, formula or calculation, omit maths_breakdown.
 - Then decide whether a picture would make this much easier to understand:
-  - If a graph or chart of numbers would help (for example a trend, a relationship between two things, or a comparison), set visual.kind to "graph" and provide a small chart: chart_type ("line", "bar" or "scatter"), x_label, y_label, and series with 3-6 numbered points each. Use realistic values consistent with the highlighted text.
-  - Otherwise, if a labelled diagram or sketch would help the learner see what is happening (an object, a process, a structure or a cycle), set visual.kind to "diagram" and write a detailed drawing_brief describing exactly what to draw, what to label and any arrows.
-  - If no picture would genuinely help, set visual.kind to "none". Do not force a picture onto a purely word-based idea.`,
+  - If a graph or chart of numbers would help (for example a trend, distribution, correlation, or group comparison), set visual.kind to "graph" and provide chart_type ("line", "bar" or "scatter"), plain-text x_label and y_label, and series with 3-6 numbered points each using realistic values consistent with the lesson.
+  - Otherwise, if a labelled 2D textbook diagram or flowchart would help the learner see a structure, mechanism or decision tree, set visual.kind to "diagram" and write a detailed drawing_brief describing the exact boxes/structures, British English labels and arrow directions.
+  - If no picture would genuinely help, set visual.kind to "none".`,
     response_json_schema: EXPLANATION_SCHEMA
   });
 }
@@ -160,7 +225,21 @@ function describeExplanation(explanation) {
 }
 
 // One tutor reply in the follow-up discussion. Plain text (not JSON), so LaTeX backslashes stay intact.
-export async function requestFollowUp({ selectionText, lessonTitle, explanation, level, focus, history, question, conciseMaths = false }) {
+export async function requestFollowUp({
+  selectionText,
+  lessonTitle,
+  pageTitle = '',
+  pageContext = '',
+  courseTitle = '',
+  subject = '',
+  qualification = '',
+  explanation,
+  level,
+  focus,
+  history,
+  question,
+  conciseMaths = false
+}) {
   const conversation = history
     .slice(-10)
     .map(m => `${m.role === 'user' ? 'Learner' : 'Tutor'}${m.about ? ` (about ${m.about})` : ''}: ${m.text}`)
@@ -187,10 +266,13 @@ ${PLAIN_LANGUAGE_RULES}
 - Finish with one short question that checks they followed, unless they have said they understand.
 - Plain text only: no Markdown headings, no bold markers, no code blocks.`;
 
-  const reply = await base44.integrations.Core.InvokeLLM({
-    prompt: `You are a patient, clear tutor continuing a conversation with a learner about "${lessonTitle}".
+  const contextBlock = buildCourseContextBlock({ courseTitle, qualification, subject, pageTitle, pageContext });
 
-The learner highlighted this part:
+  const reply = await base44.integrations.Core.InvokeLLM({
+    model: EXPLAIN_MODEL,
+    prompt: `You are an expert, patient subject tutor continuing a conversation with a learner about "${lessonTitle}".
+
+${contextBlock ? `${contextBlock}\n\n` : ''}The learner highlighted this part:
 """${selectionText}"""
 
 You already explained it like this:

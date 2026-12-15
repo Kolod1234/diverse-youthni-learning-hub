@@ -1866,6 +1866,11 @@ export default function EnhancedLessonPlayer({
         <HighlightAssistPopup
           selection={highlightSelection}
           lessonTitle={lesson.title}
+          pageTitle={activeContentSlide?.title || ''}
+          pageContext={activeContentSlide?.content || ''}
+          courseTitle={course?.title || ''}
+          subject={course?.category || ''}
+          qualification={[course?.exam_board, course?.qualification_type?.toUpperCase(), course?.alevel_stage?.toUpperCase()].filter(Boolean).join(' ')}
           onClose={clearSelection}
           onSaveToNotes={(text) => saveNote(currentPageKey, [notes[currentPageKey], text].filter(Boolean).join('\n\n'))}
         />

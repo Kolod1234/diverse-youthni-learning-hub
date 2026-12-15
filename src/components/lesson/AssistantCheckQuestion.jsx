@@ -2,13 +2,14 @@ import React, { useState } from 'react';
 import { base44 } from '@/api/base44Client';
 import { Loader2, HelpCircle, RotateCcw } from 'lucide-react';
 import MathText from '@/components/lesson/MathText';
+import { EXPLAIN_MODEL } from '@/components/lesson/explainHighlight';
 
 /**
  * Two short multiple-choice questions that check whether the learner truly
  * understood the explanation they were just given. They answer themselves,
  * and get immediate feedback explaining their choice either way.
  */
-export default function AssistantCheckQuestion({ selectedText, lessonTitle, taughtExplanation }) {
+export default function AssistantCheckQuestion({ selectedText, lessonTitle, courseTitle = '', qualification = '', taughtExplanation }) {
   const [questions, setQuestions] = useState(null);
   const [answers, setAnswers] = useState({});
   const [loading, setLoading] = useState(false);
@@ -21,18 +22,20 @@ export default function AssistantCheckQuestion({ selectedText, lessonTitle, taug
       const taught = taughtExplanation
         ? `\n\nThe tutor explained it to them like this:\n"""${taughtExplanation}"""\n\nBase both questions on what that explanation actually said, not on outside knowledge.`
         : '';
+      const courseMeta = [courseTitle, qualification].filter(Boolean).join(' — ');
       const result = await base44.integrations.Core.InvokeLLM({
-        prompt: `A learner has just had this part of the lesson "${lessonTitle}" explained to them:
+        model: EXPLAIN_MODEL,
+        prompt: `A learner${courseMeta ? ` studying ${courseMeta}` : ''} has just had this part of the lesson "${lessonTitle}" explained to them:
 
 """${selectedText}"""${taught}
 
-Write TWO very short multiple-choice questions that check whether they truly understood it:
-- Each question tests a DIFFERENT idea from the explanation.
-- Include one option that is a common misconception or a near-miss, so guessing will not work.
-- Question text and every option stay short (one or two sentences each).
-- The explanation field tells the learner, in one or two plain sentences, why the right answer is right — and, if it helps, why the tempting wrong answer is wrong.
-Use British English and plain, everyday wording.
-Any mathematics must be written in LaTeX between single dollar signs, such as $8+3$; never as plain text like "x^2".`,
+Write TWO short, thoughtful multiple-choice questions that check whether they truly understood the concept and how to apply it (not surface word-matching):
+- Question 1 checks the core meaning, rule or distinction; Question 2 checks applying that rule to a tiny concrete example or spotting a classic mistake.
+- Include plausible near-miss distractors targeting real student misconceptions so guessing will not work.
+- Question text and every option stay concise (one or two short sentences each).
+- The explanation field tells the learner clearly why the right answer is right and why the main trap option is wrong.
+- Use British English and plain, clear wording.
+- Write every mathematical or statistical symbol in LaTeX between single dollar signs (e.g. $H_0$, $H_1$, $p \\le 0.05$, $8+3$), escaping backslashes as double backslashes (\\\\le, \\\\frac) inside JSON strings.`,
         response_json_schema: {
           type: 'object',
           properties: {

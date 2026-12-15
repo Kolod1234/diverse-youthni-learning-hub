@@ -31,7 +31,8 @@ const BROKEN_N_COMMAND = /\n(?=(?:u|eq|abla|ot|leq|geq|mid|parallel|subseteq|exi
 const BARE_COMMAND = /(?:\b[A-Za-z0-9]{1,3}\s*[=<>]\s*)?\\[a-zA-Z]+(?:\{(?:[^{}]|\{[^{}]*\})*\})*(?:\s*[\^_]\s*(?:\{[^{}]*\}|[A-Za-z0-9]))*/g;
 
 export function normaliseMath(value) {
-  const text = normaliseDelimiters(repairControlCharacters(value));
+  const text = normaliseDelimiters(repairControlCharacters(value))
+    .replace(/\*\*([^*]+)\*\*/g, '$1');
   return text
     .split(MATH_SEGMENT)
     .map((segment, index) =>

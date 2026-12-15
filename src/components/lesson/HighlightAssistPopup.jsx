@@ -21,6 +21,9 @@ import { LEVELS, MATHS_SOLVER_LEVELS, requestExplanation } from '@/components/le
 export default function HighlightAssistPopup({
   selection,
   lessonTitle,
+  pageTitle = '',
+  pageContext = '',
+  courseTitle = '',
   onClose,
   onSaveToNotes,
   enableVisualise = false,
@@ -66,6 +69,11 @@ export default function HighlightAssistPopup({
       const result = await requestExplanation({
         text: selection.text,
         lessonTitle,
+        pageTitle,
+        pageContext,
+        courseTitle,
+        subject,
+        qualification,
         level: nextLevel,
         conciseMaths: isConciseMaths,
         questionContext,
@@ -239,13 +247,13 @@ export default function HighlightAssistPopup({
 
             {(hasChart || (!isConciseMaths && wantsDiagram)) && (
               <div className="rounded-lg border border-slate-200 bg-white p-2">
-                <p className="mb-1 text-xs font-bold text-slate-700">{visual.title || 'Picture to help you see it'}</p>
+                <p className="mb-1 text-xs font-bold text-slate-700"><MathText inline text={visual.title || 'Picture to help you see it'} /></p>
                 {hasChart ? (
                   <>
                     <ExplainVisualChart chart={visual} />
                     <p className="mt-1 text-[11px] leading-5 text-slate-500">
-                      {visual.x_label && <span>Across (x): {visual.x_label} · </span>}
-                      {visual.y_label && <span>Up (y): {visual.y_label}</span>}
+                      {visual.x_label && <span>Across (x): <MathText inline text={visual.x_label} /> · </span>}
+                      {visual.y_label && <span>Up (y): <MathText inline text={visual.y_label} /></span>}
                     </p>
                   </>
                 ) : image ? (
@@ -269,9 +277,12 @@ export default function HighlightAssistPopup({
               <span className="font-semibold">{isConciseMaths ? 'Result: ' : 'In short: '}</span><MathText inline text={explanation.summary} />
             </div>
             {!isConciseMaths && explanation.key_terms?.length > 0 && (
-              <ul className="space-y-1 text-xs leading-6 text-slate-600">
-                {explanation.key_terms.map(term => (
-                  <li key={term.term}><span className="font-semibold text-slate-800">{term.term}: </span><MathText inline text={term.meaning} /></li>
+              <ul className="space-y-1.5 text-xs leading-6 text-slate-600">
+                {explanation.key_terms.map((term, index) => (
+                  <li key={`${term.term}-${index}`}>
+                    <span className="font-semibold text-slate-800"><MathText inline text={term.term} />: </span>
+                    <MathText inline text={term.meaning} />
+                  </li>
                 ))}
               </ul>
             )}
@@ -298,6 +309,8 @@ export default function HighlightAssistPopup({
               <AssistantCheckQuestion
                 selectedText={selection.text}
                 lessonTitle={lessonTitle}
+                courseTitle={courseTitle}
+                qualification={qualification}
                 taughtExplanation={explanation ? [explanation.summary, ...explanation.steps].join(' ') : null}
               />
               {onSaveToNotes && (
@@ -320,6 +333,11 @@ export default function HighlightAssistPopup({
               key={selection.text}
               selectionText={selection.text}
               lessonTitle={lessonTitle}
+              pageTitle={pageTitle}
+              pageContext={pageContext}
+              courseTitle={courseTitle}
+              subject={subject}
+              qualification={qualification}
               explanation={explanation}
               level={level}
               focus={focus}
